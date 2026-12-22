@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from common import DATA, Prices, load_model, read_csv
 from ai_losses import check as check_ai, counted
+from analyze import scope_tests
 from build import losses
 from tail import alpha_mle, poisson_ci
 
@@ -18,8 +19,8 @@ def inc(**k):
     return {**r, **k}
 
 
-def comp(name, v, year="2025", cur="USD"):
-    return {"incident_id": "x-2025", "component": name, "low": v, "central": v, "high": v, "currency": cur, "price_year": year}
+def comp(name, v, year="2025", cur="USD", share="1", nature="resource"):
+    return {"incident_id": "x-2025", "component": name, "nature": nature, "society_share": share, "low": v, "central": v, "high": v, "currency": cur, "price_year": year}
 
 
 class Model(unittest.TestCase):
@@ -45,17 +46,33 @@ class Model(unittest.TestCase):
         self.assertIsNone(losses([inc(deaths_central="1")], [comp("death_injury_compensation", 9e6)])[0]["economic_central"])
 
     def test_induced_response_is_not_a_loss(self):
-        r = losses([inc()], [comp("property_damage", 1e6), comp("induced_response", 5e9)])[0]
+        r = losses([inc()], [comp("property_damage", 1e6), comp("induced_response", 5e9), comp("time_loss", 3e6)])[0]
         self.assertAlmostEqual(r["economic_central"], 1e6)
         self.assertAlmostEqual(r["induced_response_central"], 5e9)
+        self.assertAlmostEqual(r["time_loss_central"], 3e6)
 
     def test_no_figure_is_blank_not_zero(self):
         self.assertIsNone(losses([inc()], [])[0]["economic_central"])
 
-    def test_transfers_are_flagged(self):
-        r = losses([inc()], [{**comp("victim_financial_loss", 7e6), "nature": "transfer"}, {**comp("response_cleanup", 1e6), "nature": "resource"}])[0]
-        self.assertAlmostEqual(r["economic_central"], 8e6)
-        self.assertAlmostEqual(r["resource_loss_central"], 1e6)
+    def test_loss_to_society_leaves_out_what_others_gained(self):
+        r = losses([inc()], [comp("victim_financial_loss", 7e6, share="0", nature="taken"), comp("business_interruption", 4e6, share="0.25"), comp("response_cleanup", 1e6),
+                             comp("victim_financial_loss", 2e6, share="0", nature="moved")])[0]
+        self.assertAlmostEqual(r["economic_central"], 14e6)
+        self.assertAlmostEqual(r["society_central"], 2e6)
+        self.assertAlmostEqual(r["welfare_central"], 9e6)
+
+    def test_unmeasured_cost_is_listed(self):
+        r = losses([inc()], [comp("property_damage", 1e6), comp("health_care", ""), comp("business_interruption", 1e6, share="")])[0]
+        self.assertAlmostEqual(r["economic_central"], 2e6)
+        self.assertEqual(r["missing_parts"], "health_care; society share of business_interruption")
+
+    def test_only_an_unmeasured_cost_means_loss_unknown(self):
+        self.assertIsNone(losses([inc()], [comp("health_care", "")])[0]["economic_central"])
+
+    def test_unknown_deaths_are_not_zero(self):
+        r = losses([inc(serious_injuries_central="0")], [comp("property_damage", 1e6)])[0]
+        self.assertIsNone(r["deaths_central"]); self.assertEqual(r["lives_complete"], "false")
+        self.assertEqual(losses([inc(deaths_central="0", serious_injuries_central="0")], [])[0]["lives_complete"], "true")
 
     def test_central_life_value(self):
         m = load_model()
@@ -66,6 +83,10 @@ class Model(unittest.TestCase):
         self.assertAlmostEqual(alpha_mle(xs, 1.0)["alpha"], 1.2, delta=.03)
         self.assertAlmostEqual(poisson_ci(0)[1], 2.996, delta=.01)
 
+    def test_scope_tests_change_something(self):
+        t = scope_tests()
+        self.assertEqual(len({frozenset((r["id"], r["economic_central"]) for r in v) for v in t.values()}), len(t))
+
     def test_ai_table_is_consistent(self):
         self.assertEqual(check_ai(*AI_TABLES), [])
 
@@ -75,8 +96,9 @@ class Model(unittest.TestCase):
 
     def test_ai_counts_leave_out_models_ventures_and_rules(self):
         base = {"loss_central_2025usd": 5e6, "unit": "event", "loss_evidence": "counted", "loss_type": "fraud_theft", "ai_role": "tool", "ai_evidence": "reported", "technology": "generative"}
+        self.assertTrue(counted({**base, "loss_central_2025usd": 0.0}), "a loss of zero is an amount")
         self.assertTrue(counted(base))
-        for k, v in (("loss_evidence", "modelled"), ("loss_type", "venture_closure"), ("technology", "fixed_rules"), ("ai_role", "claimed_only"), ("ai_evidence", "inferred"), ("unit", "annual_aggregate"), ("loss_central_2025usd", None)):
+        for k, v in (("loss_evidence", "modelled"), ("loss_type", "venture_closure"), ("technology", "fixed_rules"), ("ai_role", "claimed_only"), ("ai_evidence", "inferred"), ("ai_evidence", "victim_or_press"), ("unit", "annual_aggregate"), ("loss_central_2025usd", None)):
             self.assertFalse(counted({**base, k: v}), k)
 
 

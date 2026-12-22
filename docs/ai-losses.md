@@ -9,19 +9,22 @@ Computed results: [output/ai_analysis.md](../output/ai_analysis.md). All amounts
 
 **Most AI incidents have no loss amount.** 175 of the 1,899 (9%) have one. In another 244 somebody lost money or property and no source says how much.
 
-**Known losses are small, and a few are large.** The table has 140 single losses where a court, the police, the company or a technical analysis says that AI was involved.
-The median is about $90,000. 22 reach $10M, 7 reach $100M and 2 reach $1B.
+**Known losses are small, and a few are large.** The table has 88 single losses where a court, the police, a regulator, the company or a technical analysis says that machine learning or generative AI was involved.
+The median is about $325,000. 35 reach $1M, 23 reach $10M, 8 reach $100M and 2 reach $1B.
 
-**Neither of the two largest was mainly caused by AI.**
+**No loss with a central estimate above $1B is shown to have depended mainly on AI.** Two that large involved it:
 
-- **Dutch childcare benefits, $8.9B.** A self-learning model chose which applications to check. Harsh rules and the staff who applied them did most of the harm.
-- **Binance, October 2026, $3.3B after recoveries.** Attackers who were already inside used an internal AI tool to reach more computers. The amount is firm. The AI tool's share is not known.
+- **Binance, October 2026, $6.1B.** The attackers used a tampered copy of an internal AI tool to reach more computers. An ordinary internal tool would probably have served as well, and no source says that the behaviour of a model caused the theft. About $2.6B of the money was frozen by December 2026 and had not been returned.
+- **Dutch childcare benefits, $2.8B.** A self-learning model chose which applications to check. It had picked about 5,500 of the 44,045 parents later recognised as victims, 12 percent at most. Most of the harm came from a rule that reclaimed the whole benefit and from fraud investigations run by people.
 
-**The largest losses from an AI system's own error are $120M to $490M.** They are Zillow's house-buying model ($485M), Cruise's service halt after a robotaxi dragged a pedestrian
-($158M, a judgement) and Unity's advertising model ($121M). None of them involved generative AI.
+**The largest losses from an AI system's own error are $82M to $674M.** They are Zillow's house-buying model ($674M, part of which home sellers gained), Cruise's service halt after a robotaxi dragged a
+pedestrian ($561M), IBM's cancer adviser at a Texas hospital ($83M) and Unity's advertising model ($82M). None of them involved generative AI.
 
-**By count, generative AI losses are mostly fraud.** The largest single operation is a ring accused of using cloned executives' voices to take $125M. No loss caused by an
-error of a generative model has passed $25M. The largest is the review OpenAI ran after its test agents broke into other companies' systems, about $21M by our arithmetic.
+**In most cases nobody can say whether AI made the difference.** We judge that more than half of the money depended on the AI in 23 of the 88 losses ($686M together) and that it did not in 16. For the other 49 it cannot be told.
+One judgement carries most of the first figure: Cruise is 82% of it, and part of that loss came from how the company dealt with the regulator afterwards. For generative AI alone, 16 losses depended mainly on it, $33M together, the largest $21M.
+
+**By count, generative AI losses are mostly fraud.** The largest are two US Medicare billing schemes with AI-made recordings of patients' consent ($418M and $232M), which would have worked without AI, and a ring accused of using cloned executives'
+voices to take $125M. No loss caused by an error of a generative model has passed $25M. The largest is the review OpenAI ran after its test agents broke into other companies' systems, about $21M by our arithmetic.
 
 **Nobody has counted a yearly total.** Official and survey figures that separate AI:
 
@@ -38,30 +41,31 @@ The often repeated "$67.4 billion lost to AI hallucinations in 2024" has no stud
 
 ## What is counted
 
-A loss is real money or resources lost because of the incident, as in [method.md](method.md). Fines, settlements, verdicts, lawsuit demands, prevented theft and falls in share price are
-recorded in `ai_loss_amounts.csv` and never counted. If a payment to victims is the only evidence of the harm, it stands in, and `loss_evidence` says `stand_in`.
+The rules in [method.md](method.md) apply. The amount is the loss to those harmed, and `society_central_2025usd` in the output leaves out what somebody else gained. Fines, verdicts, lawsuit demands, prevented theft, falls in share price
+and payments for distress or injury are recorded in `ai_loss_amounts.csv` and never counted. If a refund or settlement for lost money is the only evidence of the harm, it stands in, and `loss_evidence` says `stand_in`.
+An incident that is also in the main table takes its amounts from there, so the two tables cannot disagree.
 
-The counts leave out five groups, which stay in the table with their amounts:
+The counts leave out these groups, which stay in the table:
 
 | Group | Example |
 |---|---|
-| AI use only suspected | Crédit Mutuel Arkéa payment theft, $109M |
-| Fixed rules, or unknown type of system | Australia's Robodebt, $523M; Southwest's crew scheduling, $880M |
+| AI use only suspected | Opendoor's home-buying losses, $811M |
+| Only the victim, the person imitated, a consumer group or the press says that AI was used | A call centre in Tbilisi, $35M: journalists read its leaked files, and victims named deepfake adverts |
+| Fixed rules, or unknown type of system | Boeing 737 MAX, $22.6B; Australia's Robodebt, $689M |
 | AI only claimed, or irrelevant | The DAO |
-| Cancelled investments | Argo AI, $2.8B |
+| Cancelled investments | Argo AI, $2.8B; the Cruise robotaxi programme, $1.2B |
 | Yearly totals, sums of unrelated cases, and model estimates | FBI total; RealPage rents, $4.0B in 2023, a government model that the defendants dispute |
 
-Two columns answer the question that a loss figure alone does not:
+A fraud ring that used AI as a regular tool is counted whole. If it used AI only now and then, it is not counted. We do not guess what share of a campaign was due to AI. That question has its own columns:
 
-- `ai_evidence`: how well AI use is supported (established, reported or inferred).
-- `without_ai`: whether about the same loss would have happened without AI (unlikely, possible or likely). This is our judgement, with a reason for each.
-
-When a fraud ring used AI on an unknown share of its victims, low is zero, high is the whole amount and central is half. If the source says that share was small, central is
-zero. A single event is recorded whole, and the doubt is in the two columns above.
+- `ai_evidence`: who says that AI was used. `established`: proved in court, admitted or technically shown. `reported`: police, a court filing, a regulator or the company says so. `victim_or_press`: only the victim, the person imitated, a consumer group or the press does. `inferred`: only suspected.
+- `coverage`, for a campaign: `whole` if the amount is meant to cover all victims, `part` if only some of them are known. A `part` amount is too low.
+- `majority_from_ai`: whether more than half of the money depended on the AI (yes, unknown or no), compared with the best way to do the same thing without it. This is our judgement, with a reason for each. "Unknown" is the honest answer for most fraud, because
+  the same schemes also work without AI.
 
 ## Limits
 
-- **Do not read the counts as frequencies.** The table holds what journalists, police, courts and companies made public. Small losses are badly under-recorded, so the tail exponents in the analysis are too low.
+- **Do not read the counts as frequencies.** The table holds what journalists, police, courts and companies made public. Small losses are badly under-recorded, which pulls the tail exponents in the analysis down. Missing large losses would pull them the other way.
 - **Big legal and privacy costs are missing on purpose.** Copyright and biometric settlements run to billions and are payments, not measured losses.
 - **Social media harm is not here.** Ranking algorithms play a part in it, but no source separates their share.
 - **Languages.** Large losses outside AIID were searched mainly in English, with some Chinese, Korean, Dutch, French and Italian. Fraud in Latin America, Africa and the Gulf is probably missing.
@@ -76,13 +80,14 @@ zero. A single event is recorded whole, and the doubt is in the two columns abov
 | Column | Meaning |
 |---|---|
 | `loss_id`, `aiid_ids` | `aiid-` plus the lowest AIID incident number, or `other-` if AIID has no entry. `aiid_ids` lists every entry for the same event |
-| `incident_id` | The same event in `data/incidents.csv`, where it has a fuller record |
+| `incident_id` | The same event in `data/incidents.csv`. Its amounts are in `data/components.csv`, and the loss columns here are blank |
 | `loss_type` | fraud_theft, cyber_intrusion, physical_damage, wrong_decision, faulty_output, agent_action, service_failure, ip_privacy, venture_closure, other |
 | `technology` | generative, other_machine_learning, fixed_rules, unknown, none |
 | `ai_role` | cause (the system's own error or action), tool (people used it), target (it was attacked), claimed_only |
-| `ai_evidence`, `without_ai` | See above. Each has a note with the reason |
-| `unit` | event, campaign (one operator, many victims), many_cases, annual_aggregate |
-| `loss_low/central/high`, `currency`, `price_year`, `basis` | Our loss, net of recoveries. Blank means unknown |
+| `ai_evidence`, `majority_from_ai` | See above. Each has a note with the reason |
+| `unit`, `coverage` | event, campaign (one operator, many victims), many_cases, annual_aggregate. For a campaign with an amount: whole or part |
+| `loss_low/central/high`, `currency`, `price_year`, `basis` | Loss to those harmed, less what was returned. Blank means unknown |
+| `society_share` | Share of it that is a loss to society. 0 for theft and for payments between parties |
 | `loss_evidence` | counted, stand_in, modelled |
 | `deaths`, `serious_injuries` | Counted, never priced. Entries can overlap, so do not add them up |
 

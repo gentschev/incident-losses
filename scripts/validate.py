@@ -24,11 +24,12 @@ def main():
 
     for r in inc:
         if not re.fullmatch(r"[a-z0-9-]+-(1[89]|20)\d\d", r["id"]):
-            errs.append(f"{r['id']}: id must be kebab-case ending in the start year")
+            errs.append(f"{r['id']}: id must be kebab-case ending in a year")
         if not re.fullmatch(r"\d{4}(-\d\d(-\d\d)?)?", r["start_date"]):
             errs.append(f"{r['id']}: start_date")
         allowed(r, "category", CATEGORIES); allowed(r, "cause", CAUSES)
         allowed(r, "record_type", RECORD_TYPES); allowed(r, "unit", UNITS)
+        allowed(r, "natural_trigger", ("true", "false"))
         for k in ("deaths", "serious_injuries"):
             v = [num(r[f"{k}_{q}"]) for q in ("low", "central", "high")]
             got = [x for x in v if x is not None]
@@ -55,10 +56,18 @@ def main():
         if i not in idset: errs.append(f"component for unknown incident {i}")
         allowed(c, "component", COMPONENTS); allowed(c, "nature", NATURES)
         v = [num(c[q]) for q in ("low", "central", "high")]
-        if None in v or v != sorted(v): errs.append(f"{i}: {c['component']} not low <= central <= high")
+        if any(x is not None for x in v):                               # all three blank: the cost exists and is not measured
+            if None in v or v != sorted(v): errs.append(f"{i}: {c['component']} not low <= central <= high")
+            allowed(c, "origin", ORIGINS)
+        s = num(c["society_share"])
+        if s is not None and not 0 <= s <= 1: errs.append(f"{i}: {c['component']} society_share outside 0 to 1")
+        if c["nature"] != "resource" and s: errs.append(f"{i}: {c['component']} is a transfer with a society_share above 0; make the resource part its own row")
         if not c["basis"]: errs.append(f"{i}: {c['component']} without basis")
         try: prices.to_target(1.0, c["currency"], c["price_year"])
         except (KeyError, ValueError) as x: errs.append(f"{i}: component {c['component']}: {x}")
+    for t in read_csv(DATA / "scope_tests.csv"):
+        hit = sum((c["incident_id"], c["component"], c["central"]) == (t["incident_id"], t["component"], t["central"]) for c in comp)
+        if t["incident_id"] not in idset or (hit != 1 and not t["start_year"]): errs.append(f"scope test for {t['incident_id']} matches {hit} components")
     ai = [read_csv(DATA / "ai" / f) for f in ("ai_losses.csv", "ai_loss_amounts.csv", "aiid_screen.csv")]
     errs += check_ai(*ai)
     errs += [f"{r['loss_id']}: unknown incident_id {r['incident_id']}" for r in ai[0] if r["incident_id"] and r["incident_id"] not in {i["id"] for i in inc}]

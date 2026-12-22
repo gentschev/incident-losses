@@ -1,0 +1,12 @@
+test,incident_id,component,central,replace_with,start_year,reason
+Payments by banks and advisers to victims of fraud taken off,madoff-2008,victim_financial_loss,1700000000,0,,JPMorgan's payment treated as a return of stolen money
+Payments by banks and advisers to victims of fraud taken off,stanford-financial-2009,victim_financial_loss,1898000000,0,,Payments by banks and advisers treated as a return
+Payments by banks and advisers to victims of fraud taken off,enron-2001,victim_financial_loss,1365000000,0,,The half that is counted treated as a return
+Payments by banks and advisers to victims of fraud taken off,1mdb-2009,victim_financial_loss,2500000000,0,,Goldman's payment treated as a return
+September 11 without the wider loss of output,september-11-attacks-2001,output_loss,75000000000,12000000000,,Keeps only the interruption of World Trade Center tenants
+NotPetya with a quarter less lost by customers of the victims,notpetya-2017,business_interruption,7300000000,5475000000,,Well inside the error range of the one study
+Long-running frauds dated by their start,madoff-2008,,,,1990,Ran for decades before it was found
+Long-running frauds dated by their start,enron-2001,,,,1997,False accounts from 1997
+Long-running frauds dated by their start,parmalat-2003,,,,1990,False accounts for more than a decade
+Long-running frauds dated by their start,worldcom-2002,,,,1999,False accounts from 1999
+Long-running frauds dated by their start,stanford-financial-2009,,,,1990,Certificates sold for about two decades

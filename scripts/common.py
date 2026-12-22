@@ -13,8 +13,9 @@ RECORD_TYPES = "loss near_miss mitigated_nonevent overestimated_threat modelled_
 UNITS = "event programme many_cases annual_aggregate part_of_other".split()
 COMPONENTS = """property_damage business_interruption output_loss response_cleanup health_care victim_financial_loss
 environmental_damage legal_admin relocation other_loss
-death_injury_compensation induced_response""".split()   # last two are treated specially, see build.py
-NATURES = "resource transfer mixed".split()
+death_injury_compensation induced_response time_loss""".split()   # last three are shown beside the loss, see build.py
+NATURES = "resource taken moved".split()
+ORIGINS = "calculated adjusted adopted assumed".split()
 KINDS = """total_economic insured direct_damage business_interruption response_cleanup health victim_financial_loss
 fine_penalty settlement_compensation market_cap gdp_output mitigation_pre mitigation_post policy_induced predicted_loss other""".split()
 SOURCE_TYPES = "gov court company_filing insurer academic modeler ngo news wiki".split()

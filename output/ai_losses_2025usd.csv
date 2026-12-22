@@ -1,307 +1,307 @@
-loss_id,aiid_ids,incident_id,name,date,country,loss_type,technology,ai_role,ai_evidence,without_ai,unit,loss_evidence,confidence,deaths,serious_injuries,year,loss_low_2025usd,loss_central_2025usd,loss_high_2025usd
-aiid-101,101,dutch-childcare-benefits-2013,Dutch childcare benefits scandal,2013,Netherlands,wrong_decision,other_machine_learning,tool,established,likely,campaign,stand_in,low,0,0,2013,5621733279,8886886445,13108157506
-aiid-376,376,,RealPage rent-setting software,2016-09,United States,wrong_decision,other_machine_learning,tool,reported,possible,annual_aggregate,modelled,low,0,0,2016,380290691,4015015983,4015015983
-aiid-1817,1817,binance-theft-2026,Binance theft through a compromised internal AI tool,2026-10-29,multiple,cyber_intrusion,generative,target,established,possible,event,counted,medium,0,0,2026,3189784338,3334774535,6128252334
-other-argo-ai-self-driving-venture-closed-ford-sha-2022,,,Argo AI self-driving venture closed (Ford and Volkswagen),2022-10-26,multiple,venture_closure,other_machine_learning,cause,inferred,possible,event,counted,medium,0,0,2022,2750192206,2750192206,5170361347
-other-cruise-robotaxi-programme-closed-by-general-2024,,,Cruise robotaxi programme closed by General Motors,2024-12-10,United States,venture_closure,other_machine_learning,cause,inferred,possible,event,counted,low,0,0,2024,535735222,1183338526,10263126855
-other-fbi-internet-crime-complaint-center-ai-relat-2025,,ic3-ai-complaints-2025,"FBI Internet Crime Complaint Center: AI-related complaints, 2025",2025,United States,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,low,0,0,2025,0,893346472,893346472
-aiid-432,432,,Southwest December 2022 scheduling meltdown,2022-12,United States,service_failure,fixed_rules,cause,reported,likely,event,counted,medium,0,0,2022,797555740,880061506,907563428
-other-opendoor-home-buying-losses-2022,,,Opendoor home-buying losses,2022-07,United States,wrong_decision,other_machine_learning,cause,inferred,likely,event,counted,low,0,0,2022,306921450,810756662,810756662
-aiid-57,57,robodebt-2015,Australian Robodebt automated welfare debts,2015-07,Australia,wrong_decision,fixed_rules,cause,established,possible,campaign,stand_in,medium,0,0,2015,474871781,523196589,742269052
-aiid-149,149,zillow-offers-2021,Zillow Offers home-buying model,2021-07,United States,wrong_decision,other_machine_learning,cause,established,possible,event,counted,high,0,0,2021,484631323,484631323,1047278904
-other-two-sigma-trading-models-altered-by-an-emplo-2021,,two-sigma-model-tampering-2021,Two Sigma trading models altered by an employee,2021-11,United States,wrong_decision,other_machine_learning,target,established,unlikely,event,counted,medium,0,0,2021,174336220,174336220,174336220
-aiid-726,726,cruise-pedestrian-2023,Cruise robotaxi drags a pedestrian; service halted,2023-10-02,United States,physical_damage,other_machine_learning,cause,established,unlikely,event,counted,medium,0,1,2023,0,158487473,558932488
-aiid-536,536,,"NJ Transit storm surge forecast misuse, Sandy",2012-10,United States,physical_damage,none,claimed_only,established,likely,event,counted,medium,0,0,2012,140222741,140222741,168267289
-aiid-1798,1798,sdny-ai-impersonation-ring-2024,Fake chief executive and lawyer calls to companies (New York indictment),2024-07,multiple,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2024,30834582,124691570,124691570
-other-unity-audience-pinpointer-advertising-model-2022,,,Unity Audience Pinpointer advertising model fault,2022-02,United States,wrong_decision,other_machine_learning,cause,established,unlikely,event,counted,medium,0,0,2022,121008457,121008457,121008457
-other-coldcard-hardware-wallet-thefts-2026,,,Coldcard hardware-wallet thefts,2026-07-29,multiple,cyber_intrusion,generative,tool,inferred,possible,campaign,counted,medium,0,0,2026,110869171,110869171,125658171
-other-credit-mutuel-arkea-instant-payment-theft-2026,,credit-mutuel-arkea-2026,Credit Mutuel Arkea instant-payment theft,2026-11-01,France,cyber_intrusion,generative,tool,inferred,likely,event,counted,medium,0,0,2026,54612159,109224319,240293501
-other-ibm-watson-cancer-adviser-at-md-anderson-2012,,,IBM Watson cancer adviser at MD Anderson,2012,United States,service_failure,other_machine_learning,cause,reported,possible,event,counted,medium,0,0,2012,83300322,83300322,83300322
-other-hong-kong-police-fraud-cases-involving-deepf-2024,,,"Hong Kong Police: fraud cases involving deepfakes, 2024",2024,Hong Kong,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,medium,0,0,2024,32089396,79434406,79434406
-other-dutch-student-grant-fraud-checks-duo-2012,,,Dutch student grant fraud checks (DUO),2012,Netherlands,wrong_decision,fixed_rules,cause,established,possible,campaign,stand_in,medium,0,0,2012,52210458,67762509,67762509
-other-china-ministry-of-public-security-solved-ai-2026,,,China Ministry of Public Security: solved AI face-swap fraud cases (to September 2026),2026,China,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,low,0,0,2026,0,67219877,67219877
-aiid-206,206,,Tinder age-based pricing settlements,2015-03,United States,wrong_decision,fixed_rules,cause,reported,likely,campaign,stand_in,low,0,0,2015,0,58479380,58479380
-other-hong-kong-deepfake-romance-and-crypto-ring-2-2023,,,Hong Kong deepfake romance and crypto ring (27 arrested),2023-10,multiple,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2023,0,47345010,47345010
-aiid-373,373,midas-michigan-2013,Michigan MiDAS unemployment fraud system,2013-10,United States,wrong_decision,fixed_rules,cause,established,unlikely,campaign,stand_in,low,0,0,2013,22001538,44883137,110007688
-aiid-147,147,,UAE bank branch manager deceived by a cloned director's voice,2020-01,multiple,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2020,43537581,43537581,43537581
-aiid-1749,1749,fideuram-deepfake-2026,Fideuram (Intesa Sanpaolo) fake chief executive and cloned lawyer voice,2026-02-23,Italy,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,39320755,43143606,45874214
-aiid-162,162,,ETS voice-match cheating accusations (TOEIC),2014,United Kingdom,wrong_decision,other_machine_learning,cause,reported,likely,campaign,counted,low,0,0,2014,32793969,32793969,35498626
-other-uk-report-fraud-ai-enabled-investment-endors-2026,,,"UK Report Fraud: AI-enabled investment endorsements, January to August 2026",2026,United Kingdom,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,medium,0,0,2026,30927212,30927212,30927212
-other-tyndaris-k1-automated-trading-fund-2018,,,Tyndaris K1 automated trading fund,2018-02-14,Hong Kong,wrong_decision,other_machine_learning,cause,reported,possible,event,counted,medium,0,0,2018,26282945,28206087,28206087
-aiid-634,634;800,arup-deepfake-2024,Arup video-call fraud,2024-01,Hong Kong,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2024,26302783,26302783,31563340
-aiid-1256,1256,,"Sweden pump and dump share fraud using faked finance commentators, 2025",2025,Sweden,fraud_theft,generative,tool,reported,possible,many_cases,counted,low,0,0,2025,0,25456419,50912838
-aiid-1017,1017,,Spain crypto investment ring using AI-made celebrity adverts (Coinblack-Wendimine),2023,multiple,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2023,21469680,21469680,21469680
-aiid-1604,1604,openai-huggingface-agent-incident-2026,OpenAI test agents break into Hugging Face and others,2026-06,multiple,agent_action,generative,cause,established,unlikely,event,counted,low,0,0,2026,3866405,21265229,69111994
-aiid-379,379,,Pepsi Number Fever winning number error,1992-05,Philippines,other,none,cause,inferred,possible,event,stand_in,medium,5,0,1992,17829016,17829016,19834780
-aiid-962,962,,Tbilisi call centre with deepfake celebrity adverts,2022-05,multiple,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2022,0,17500000,35000000
-other-india-attacks-on-lenders-payment-interfaces-2026,,,"India: attacks on lenders' payment interfaces, some with an AI hacking tool",2026-08,India,cyber_intrusion,generative,tool,reported,possible,many_cases,counted,low,0,0,2026,332705,16635243,33270486
-aiid-126,126,,Ocado warehouse fire after robots collided,2021-07-16,United Kingdom,physical_damage,unknown,cause,reported,possible,event,counted,medium,0,0,2021,16504636,16504636,73698918
-other-upstart-lending-model-over-tightened-credit-2025,,,Upstart lending model over-tightened credit (Model 22),2025-07,United States,wrong_decision,other_machine_learning,cause,established,unlikely,event,counted,medium,0,0,2025,3000000,16000000,44000000
-aiid-567,567,,Fortress Trust crypto theft through the Retool voice-clone breach,2023-08-27,United States,cyber_intrusion,generative,tool,reported,likely,event,counted,medium,0,0,2023,12678998,14263873,15848747
-aiid-1824,1824,,Taipei romance ring with voice-changing software,2022,Taiwan,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2022,0,13956440,27912880
-other-uk-report-fraud-reports-naming-ai-as-an-enab-2025,,,"UK Report Fraud: reports naming AI as an enabler, year to March 2026",2025,United Kingdom,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,medium,0,0,2025,12218158,12218158,12218158
-other-banxso-and-immediate-matrix-deepfake-musk-an-2024,,,Banxso and Immediate Matrix: deepfake Musk and Rupert adverts,2024-01,South Africa,fraud_theft,generative,tool,reported,possible,campaign,counted,low,0,0,2024,0,11131012,54034036
-other-uxlink-wallet-takeover-after-deepfake-video-2025,,,UXLINK wallet takeover after deepfake video meetings,2025-09-22,multiple,cyber_intrusion,generative,tool,reported,possible,event,counted,medium,0,0,2025,11000000,11000000,11000000
-aiid-779,779,,Streaming royalty fraud with AI-generated songs,2018,United States,fraud_theft,generative,tool,established,possible,campaign,stand_in,high,0,0,2018,7821587,7821587,9666013
-other-cambodia-based-deepfake-romance-and-investme-2024,,,Cambodia-based deepfake romance and investment ring (Ulsan case),2024-03,South Korea,fraud_theft,generative,tool,established,possible,campaign,counted,high,0,0,2024,6863325,6863325,8154445
-other-digital-yuan-wallet-thefts-with-deepfake-fac-2025,,,Digital yuan wallet thefts with deepfake face checks (Taiwan ring),2025,China,fraud_theft,generative,tool,reported,unlikely,campaign,counted,medium,0,0,2025,6202862,6202862,6202862
-aiid-738,738,,DWP housing benefit fraud-risk algorithm,2020,United Kingdom,wrong_decision,unknown,cause,established,unlikely,event,counted,medium,0,0,2020,5778423,5778423,5778423
-aiid-1067,1067,,Sale of false FTX bankruptcy claims with a possibly face-swapped seller,2024-06,multiple,fraud_theft,generative,tool,inferred,likely,campaign,counted,medium,0,0,2024,5747351,5747351,5747351
-other-face-swap-sim-replacement-and-okx-account-th-2026,,,Face-swap SIM replacement and OKX account theft (suspect held in Thailand),2026,China,fraud_theft,generative,tool,reported,unlikely,campaign,counted,medium,0,0,2026,4762045,4762045,4762045
-other-poipet-police-impersonation-call-centre-with-2025,,,Poipet police-impersonation call centre with an 'AI room',2025,Japan,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2025,0,4677333,9354667
-aiid-921,921,,Hong Kong deepfake romance investment syndicate,2024,multiple,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2024,4471473,4471473,4471473
-other-banca-ifis-fake-executive-payment-fraud-2026,,,Banca Ifis fake executive payment fraud,2026-05,Italy,fraud_theft,generative,tool,inferred,possible,event,counted,medium,0,0,2026,4368973,4368973,4368973
-aiid-655,655,,Fake famous-investor ads leading to pump-and-dump groups,2023,United States,fraud_theft,generative,tool,inferred,likely,many_cases,counted,low,0,0,2023,3284201,3284201,4664591
-aiid-793,793,,Los Angeles schools chatbot Ed abandoned,2024-06,United States,service_failure,none,claimed_only,established,possible,event,counted,medium,0,0,2024,3078938,3078938,3078938
-aiid-715,715,,"Australia Scamwatch: fake news and deepfake trading-platform scams, 2023",2023,Australia,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,low,0,0,2023,0,2807838,5615676
-aiid-157,157,,Amazon delivery van crash blamed on driver monitoring software,2021-03,United States,physical_damage,other_machine_learning,cause,reported,possible,event,counted,low,0,1,2021,2376226,2376226,2376226
-aiid-844,844,,SafeRent tenant screening settlement,2024-11,United States,wrong_decision,unknown,cause,reported,possible,many_cases,stand_in,low,0,0,2024,2334861,2334861,2334861
-other-moonwell-price-feed-error-in-ai-co-written-c-2026,,moonwell-ai-oracle-bug-2026,Moonwell price feed error in AI co-written code,2026-02-15,multiple,faulty_output,generative,cause,reported,possible,event,counted,medium,0,0,2026,1719627,1719627,1719627
-aiid-1325,1325,,Two Canadians lose savings to deepfake crypto scam,2025,Canada,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2025,1645083,1645083,1645083
-aiid-28,28,,2010 Flash Crash and spoofing trader,2010-05-06,United States,fraud_theft,generative,tool,established,possible,event,counted,low,0,0,2010,1297803,1297803,1297803
-aiid-1648,1648,,Cloned-voice WhatsApp scam on Hong Kong man,2026-07,Hong Kong,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,1239696,1239696,1239696
-aiid-1596,1596,,Starmangalsutra deepfake director fraud,2026-07,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,1186647,1186647,1186647
-aiid-1748,1748,,Greek voice-clone collector ring,2026,Greece,fraud_theft,generative,tool,reported,likely,campaign,counted,medium,0,0,2026,32767,1092243,1092243
-aiid-1291,1291,,Korean deepfake romance and trafficking ring in Cambodia,2024-08,multiple,fraud_theft,generative,tool,reported,likely,campaign,counted,medium,0,0,2024,1026313,1026313,1026313
-aiid-901,901,,Brad Pitt impersonation romance scam on a French woman,2023,France,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2023,937886,937886,937886
-aiid-74,74;288;439;515;630;815;896;1416,,Wrongful arrests from face recognition: known US cases,2019-02,United States,wrong_decision,other_machine_learning,cause,established,possible,many_cases,stand_in,low,0,0,2019,910000,910000,910000
-other-invented-court-citations-all-known-cases-2023,,,Invented court citations: all known cases,2023,multiple,faulty_output,generative,cause,established,unlikely,many_cases,stand_in,medium,0,0,2023,807661,807661,1554598
-aiid-1681,1681,,Georgia couple crypto ghost-site scam,2025,United States,fraud_theft,generative,tool,reported,likely,event,counted,high,0,0,2025,800000,800000,800000
-aiid-795,795,,Deepfake Elon Musk investment scams,2023,United States,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2023,745103,755366,755366
-aiid-937,937,,Deepfake education minister voice job scam,2025-02,Bolivia,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2025,723589,723589,723589
-other-railway-breach-stolen-ai-keys-run-up-a-bill-2026,,,Railway breach: stolen AI keys run up a bill,2026-10,multiple,cyber_intrusion,generative,target,established,possible,event,counted,medium,0,0,2026,715285,715285,715285
-aiid-1115,1115,,David Rosenberg impersonation investment scam,2025,Canada,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2025,690935,715254,715254
-aiid-1532,1532,,Deepfake Carney crypto scam on Ontario retiree,2025-07,Canada,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,704525,704525,704525
-other-intrusions-at-37-south-korean-financial-firm-2026,,,"Intrusions at 37 South Korean financial firms, some with AI agents",2026-09-30,South Korea,cyber_intrusion,generative,tool,reported,possible,campaign,counted,medium,0,0,2026,679537,679537,679537
-aiid-1285,1285,,Jason Momoa deepfake romance scam on British widow,2025-07,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,658350,658350,658350
-aiid-1136,1136,,Malaysian deepfake leader investment scams,2024,Malaysia,fraud_theft,generative,tool,reported,likely,annual_aggregate,counted,low,0,0,2024,257,634858,634858
-other-malaysia-police-fraud-cases-involving-deepfa-2024,,,"Malaysia police: fraud cases involving deepfakes, 2024",2024,Malaysia,fraud_theft,generative,tool,reported,possible,annual_aggregate,counted,medium,0,0,2024,609989,609989,609989
-aiid-706,706,,AI-assisted copycat listings hit small US makers,2023,United States,fraud_theft,generative,tool,inferred,likely,many_cases,counted,low,0,0,2023,410525,513156,513156
-aiid-1194,1194,,"Deepfake soap actor romance scam, Los Angeles",2024-10,United States,fraud_theft,generative,tool,reported,possible,event,counted,low,0,0,2024,81304,431304,431304
-aiid-1206,1206,,"Sadhguru deepfake investment fraud, Bengaluru",2025-02,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,431078,431078,431078
-aiid-1788,1788,,"AI voice bank-warning calls, Netherlands",2026-10,Netherlands,fraud_theft,generative,tool,established,likely,campaign,counted,high,0,0,2026,415052,415052,415052
-aiid-1589,1589,,Scam victim loses retirement savings (007TG report),2025-01,United States,fraud_theft,generative,tool,inferred,likely,event,counted,medium,0,0,2025,400000,400000,400000
-aiid-1638,1638,,"AI video fraud ring, Yozgat",2026-01,Turkey,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2026,367484,367484,367484
-aiid-1712,1712,,Northern Ireland AI video investment scam,2026,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,318181,318181,318181
-aiid-200,200,,Voice-clone CEO fraud at UK energy firm,2019-03,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2019,310140,310140,310140
-aiid-1855,1855,,Cloned streamer voice crypto fraud,2025,United States,fraud_theft,generative,tool,established,possible,event,counted,high,0,0,2025,260084,260084,260084
-other-lobstar-wilde-trading-agent-gives-away-its-t-2026,,,Lobstar Wilde trading agent gives away its tokens,2026-02-22,multiple,agent_action,generative,cause,established,unlikely,event,counted,low,0,0,2026,38664,241650,427025
-aiid-608,608,,UnitedHealth nH Predict care denials (two named plaintiffs),2022-05,United States,wrong_decision,unknown,cause,inferred,possible,campaign,counted,low,0,0,2022,232448,232448,232448
-aiid-1509,1509,,Somerset Martin Lewis deepfake crypto scam,2020,United Kingdom,fraud_theft,generative,tool,inferred,possible,event,counted,medium,0,0,2020,223270,223270,223270
-aiid-938,938,,Fake Martin Henderson romance scam,2023,New Zealand,fraud_theft,generative,tool,reported,likely,event,counted,medium,0,0,2023,218010,218010,218010
-aiid-1293,1293,,Cyprus president deepfake investment scam,2025,Cyprus,fraud_theft,generative,tool,reported,possible,campaign,counted,medium,0,0,2025,169497,211872,254246
-aiid-950,950,,Malware in AI tool costs Disney employee bonuses,2024-07,United States,cyber_intrusion,generative,tool,reported,likely,event,counted,low,0,0,2024,0,200000,200000
-aiid-1314,1314,,"Deepfake doctor investment scam, Florida grandmother",2025,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,200000,200000,200000
-aiid-1843,1843,,Voice imitation investment scam on retiree near Munich,2026,Germany,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,163836,163836,163836
-aiid-1121,1121,,Simcoe County deepfake crypto ads,2025,Canada,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2025,143051,143051,143051
-aiid-907,907,,Deepfake Prime Minister crypto scam on a Taranaki pensioner,2024-07,New Zealand,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2024,139135,139135,139135
-aiid-1276,1276,,Deepfake Musk investment scam against Ottawa couple,2023-10,Canada,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2023,138557,138557,138557
-aiid-992,992,,Deepfake video call to Chinese businessman,2023-04,China,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2023,134236,134236,134236
-aiid-912,912,,Artificial Patriot military romance scams,2023,multiple,fraud_theft,generative,tool,reported,likely,campaign,counted,low,1,0,2023,133421,133421,133421
-aiid-918,918,,"Poipet police-impersonation call scam, AI aided",2025,Thailand,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2025,121644,121644,121644
-aiid-1771,1771,,Kenya health insurer AI claim checks,2025,Kenya,wrong_decision,other_machine_learning,cause,inferred,possible,event,counted,low,0,0,2025,0,119608,119608
-aiid-1154,1154,,Deepfake-promoted OST pump and dump in Israel,2025-04,Israel,fraud_theft,generative,tool,reported,possible,campaign,counted,low,0,0,2025,115878,115878,115878
-aiid-864,864,,"Spoofed title lawyer email, home down payment",2024-08,United States,fraud_theft,generative,tool,inferred,likely,event,counted,high,0,0,2024,114947,114947,114947
-aiid-1066,1066,,Hong Kong ring opens bank accounts with AI face composites,2025,Hong Kong,fraud_theft,generative,tool,reported,unlikely,campaign,counted,medium,0,0,2025,110298,110298,110298
-aiid-1003,1003,,AIXBT trading agent tricked into sending crypto,2025-03-18,multiple,cyber_intrusion,generative,target,reported,possible,event,counted,medium,0,0,2025,106200,106200,106200
-aiid-1236,1236,,Quantum AI deepfake investment scams,2023,multiple,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2023,100019,100019,100019
-aiid-1379,1379,,Fabricated text messages led to nurse being jailed,2024-11,United States,other,generative,tool,reported,possible,event,counted,low,0,0,2024,96660,96660,289980
-aiid-1859,1859,,Adelphi AI detector accusation legal costs,2024-11,United States,wrong_decision,other_machine_learning,cause,reported,unlikely,event,counted,medium,0,0,2024,96660,96660,96660
-aiid-337,337,,"Fatal Tesla crash and fire in Spring, Texas",2021-04-17,United States,physical_damage,none,claimed_only,established,likely,event,counted,low,2,0,2021,95049,95049,95049
-aiid-739,739,,Andy Lau deepfake romance fraud in New Taipei,2024,Taiwan,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2024,84390,84390,84390
-aiid-1862,1862,,Salzburg deepfake investment ad victim,2026,Austria,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,65535,65535,65535
-aiid-431,431,,Drugged bar patrons robbed via phone face unlock,2020-03,United States,fraud_theft,generative,target,reported,likely,campaign,counted,medium,2,0,2020,63804,63804,85806
-aiid-1193,1193,,Deloitte report for Australian employment department,2025-07,Australia,faulty_output,generative,cause,established,possible,event,stand_in,medium,0,0,2025,62878,62878,283506
-aiid-1289,1289,,Deepfake Maltese PM crypto scam,2025,Malta,fraud_theft,generative,tool,reported,likely,campaign,counted,medium,0,0,2025,60172,60172,60172
-aiid-1328,1328,,Fake Elon Musk gift card romance scam,2025,United States,fraud_theft,generative,tool,inferred,possible,event,counted,medium,0,0,2025,50000,50000,50000
-aiid-220,220,,Facebook wrongly blocks small business ads,2020,United States,wrong_decision,other_machine_learning,cause,reported,unlikely,campaign,counted,low,0,0,2020,49757,49757,49757
-aiid-1388,1388,,Sudha Murty deepfake investment scam victim,2025,India,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,49335,49335,49335
-aiid-1063,1063,,Deepfake officials investment scam in Cyprus,2025-01,Cyprus,fraud_theft,generative,tool,reported,possible,campaign,counted,low,0,0,2025,45199,45199,45199
-aiid-1306,1306,,Deepfake Musk car giveaway scam against Florida couple,2025,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,45000,45000,45000
-aiid-1240,1240,,Deepfake trading scam against retired woman in Bengaluru,2025,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,39698,39698,39698
-aiid-1319,1319,,"Deepfake investment video, Samsun couple",2025-12,Turkey,fraud_theft,generative,tool,reported,likely,event,counted,medium,0,0,2025,38018,38018,38018
-aiid-1717,1717,,Toledo motorist stopped at gunpoint after plate misread,2024-04,United States,wrong_decision,other_machine_learning,cause,established,unlikely,event,stand_in,medium,0,0,2024,35000,35000,35000
-aiid-1556,1556,,Grok and Bankrbot tricked into sending tokens,2026-05-04,multiple,agent_action,generative,target,established,unlikely,event,counted,medium,0,0,2026,28998,33638,38664
-aiid-1073,1073,,Lacey v. State Farm AI citation sanction,2025-04,United States,faulty_output,generative,cause,established,unlikely,event,stand_in,high,0,0,2025,31000,31000,31100
-aiid-1268,1268,,Hijacked account crypto scam on former army officer,2025,Canada,fraud_theft,generative,tool,inferred,likely,event,counted,medium,0,0,2025,28610,28610,28610
-aiid-1105,1105,,Tinder romance scam on Michigan woman,2024,United States,fraud_theft,generative,tool,reported,likely,event,counted,high,0,0,2024,26684,26684,26684
-aiid-872,872,,Fake Ari Melber voice-message romance scam,2024-08,United States,fraud_theft,generative,tool,reported,likely,event,counted,medium,0,0,2024,20526,20526,20526
-aiid-1654,1654,,AI herbicide advice destroys sesame crop in Anhui,2026-07-10,China,faulty_output,generative,cause,reported,unlikely,event,counted,medium,0,0,2026,20166,20166,20166
-aiid-492,492,,Cloned-voice call to Canadian parents,2023-01,Canada,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2023,16437,16437,16437
-aiid-1217,1217,,"Cloned daughter voice bail scam, Florida",2025-07,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,15000,15000,15000
-aiid-908,908,,Deepfake porn victim investigation costs,2022,Australia,other,generative,tool,established,unlikely,event,counted,high,0,0,2022,13545,13545,13545
-aiid-878,878,,Deepfake romance scam on 77-year-old in Scotland,2024,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2024,13117,13117,13117
-aiid-1592,1592,,Catfishing damages with AI images,2021,United Kingdom,other,other_machine_learning,tool,established,likely,event,stand_in,high,0,0,2021,12727,12727,12727
-aiid-1482,1482,,"Cloned daughter voice extortion, Washington man",2026-03,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,12566,12566,12566
-aiid-152,152,,Pepper home robot subscription spend,2018,Japan,service_failure,other_machine_learning,cause,reported,unlikely,event,counted,low,0,0,2018,0,11539,11539
-aiid-1384,1384,,Deepfake Elton John online store scam in Ohio,2025-10,United States,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,10600,10600,10600
-aiid-1142,1142,,Fake Elon Musk crypto scam on veteran,2025,United States,fraud_theft,generative,tool,inferred,possible,event,counted,high,0,0,2025,10000,10000,10000
-aiid-1485,1485,,Guelph MrBeast deepfake crypto scam,2026,Canada,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,9679,9679,9679
-aiid-1903,1903,,Dispatch data hack feeding funeral overcharging in Taoyuan,2026-04,Taiwan,cyber_intrusion,generative,tool,established,possible,campaign,counted,medium,0,0,2026,9005,9005,9005
-aiid-1396,1396,,Betfair risk model rated a problem gambler low risk,2021,United Kingdom,wrong_decision,unknown,cause,established,likely,event,counted,low,1,0,2021,8171,8171,8171
-aiid-1820,1820,,Snowland Panama AI-image event refunds,2025-12,Panama,fraud_theft,generative,tool,inferred,likely,campaign,stand_in,low,0,0,2025,7097,7097,7097
-aiid-509,509,,Deepfake video-call loan scams in Ho Chi Minh City,2023-03,Vietnam,fraud_theft,generative,tool,reported,possible,many_cases,counted,medium,0,0,2023,6663,6663,6663
-aiid-1588,1588,,Trafficked scam worker pays ransom in Myanmar compound,2025,India,fraud_theft,generative,tool,reported,likely,event,counted,low,0,0,2025,5737,5737,5737
-aiid-1505,1505,,"Cloned voice fake kidnapping, Martinez CA",2026-05,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,5220,5220,5220
-aiid-1772,1772,,BMW dealer honours chatbot buyback figure,2026-06,Canada,faulty_output,generative,cause,reported,possible,event,counted,low,0,0,2026,0,4952,4952
-aiid-1660,1660,,Deepfake immigration attorney scam on Bronx resident,2026-08,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,4659,4659,4659
-aiid-196,196,,Pakistani ID authority fined for blocking a woman's card,2019,Pakistan,wrong_decision,unknown,cause,inferred,possible,event,stand_in,low,0,0,2019,4197,4197,4197
-aiid-959,959,,Deepfake Prabowo financial aid scam,2025-01,Indonesia,fraud_theft,generative,tool,established,possible,campaign,counted,medium,0,0,2025,3945,3945,3945
-aiid-923,923,,Deepfake Pierce Brosnan gallery scam,2023,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2023,3940,3940,43338
-aiid-224,224,,WeChat Pay face check bypassed with GIFs,2020-07,China,cyber_intrusion,other_machine_learning,tool,reported,possible,event,counted,medium,0,0,2020,3605,3605,3605
-aiid-1765,1765,,Duplicate Claude subscription charge and support chatbot,2026,Canada,other,none,claimed_only,reported,likely,event,counted,low,0,0,2026,3383,3383,3383
-aiid-71,71,,Google self-driving car collides with a Mountain View bus,2016-02-14,United States,physical_damage,other_machine_learning,cause,established,unlikely,event,counted,high,0,0,2016,2683,3353,4024
-aiid-111,111,,Amazon Flex driver deactivated by automated rating,2020,United States,wrong_decision,unknown,cause,reported,possible,event,counted,low,0,0,2020,3327,3327,3327
-aiid-289,289,,Delivery robot damages car bumper in Texas,2020-06,United States,physical_damage,other_machine_learning,cause,established,unlikely,event,counted,high,0,0,2020,3234,3234,3234
-aiid-1083,1083,,Texas homeowner tree pruning after aerial AI flag,2024,United States,wrong_decision,other_machine_learning,cause,reported,possible,event,counted,low,0,0,2024,3079,3079,3079
-aiid-425,425,,State Farm slow roof claim,2021-06,United States,wrong_decision,other_machine_learning,cause,inferred,likely,event,counted,low,0,0,2021,0,2544,2544
-aiid-1153,1153,,Deepfake Trump crypto giveaway livestream,2025-07,multiple,fraud_theft,generative,tool,reported,possible,event,counted,low,0,0,2025,2371,2371,2371
-aiid-1163,1163,,"Face-swap bypass of payment platform, Nanjing",2024,China,cyber_intrusion,generative,tool,established,unlikely,campaign,counted,high,0,0,2024,2281,2281,2281
-aiid-1634,1634,,Nonexistent cable car video trip,2025-06,Malaysia,other,generative,tool,reported,unlikely,event,counted,low,0,0,2025,0,2101,2101
-aiid-1566,1566,,"Cloned relative voice fraud, Indore",2025-11,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,2100,2100,2100
-aiid-1564,1564,,"Deepfake honey cure ad, buyer report",2025-10,United States,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,2003,2003,2003
-aiid-1008,1008,,"Cloned daughter voice kidnapping scam, Colorado",2025-02,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,2000,2000,2000
-aiid-920,920,,Fake Trump gold coin scheme,2025-01,United States,fraud_theft,generative,tool,inferred,possible,event,counted,high,0,0,2025,1900,1900,1900
-aiid-1570,1570,,Fake Dubai crown prince video call scam,2026,Philippines,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2026,1681,1681,1681
-aiid-1001,1001,,AI crawlers bandwidth cost at Read the Docs,2025,United States,other,generative,cause,reported,unlikely,campaign,counted,low,0,0,2025,1500,1500,1500
-aiid-1711,1711,,Deepfake Chief Minister WhatsApp aid scam in Bengaluru,2026-09,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,1153,1153,1153
-aiid-422,422,,Deepfake Bankman-Fried recovery scam,2022-11,multiple,fraud_theft,generative,tool,reported,possible,campaign,counted,low,0,0,2022,0,1107,1107
-aiid-1339,1339,,Voice clone cousin fraud on Indore play school owner,2026-01,India,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2026,1081,1081,1081
-aiid-1053,1053,,Mumbai voice clone of son scam,2024-04,India,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2024,981,981,981
-aiid-1577,1577,,Tenth Circuit sanction in Amarsingh v. Frontier,2025-01,United States,faulty_output,generative,cause,established,unlikely,event,stand_in,high,0,0,2025,967,967,967
-aiid-905,905,,Fake Princess Leonor advance-fee scam,2024,Guatemala,fraud_theft,generative,tool,reported,likely,event,counted,medium,0,0,2024,767,952,952
-aiid-1818,1818,,Danish tenant eviction after ChatGPT rent advice,2025-05,Denmark,faulty_output,generative,cause,reported,possible,event,counted,low,0,0,2025,839,839,839
-aiid-1187,1187,,Fake cruise hotline surfaced by AI Overview,2025,United States,fraud_theft,generative,tool,reported,likely,event,counted,medium,0,0,2025,0,768,768
-aiid-100,100,,French welfare software overpayment claim,2021,France,wrong_decision,fixed_rules,cause,reported,possible,event,counted,low,0,0,2021,0,762,762
-aiid-33,33,,Alexa late-night music leads police to break in,2017-11,Germany,other,other_machine_learning,cause,reported,unlikely,event,counted,medium,0,0,2017,742,742,742
-aiid-639,639,air-canada-chatbot-2022,Air Canada chatbot bereavement fare error,2022-11,Canada,faulty_output,generative,cause,established,unlikely,event,counted,high,0,0,2022,550,550,550
-aiid-1313,1313,,Claude vending machine at WSJ,2025-11,United States,agent_action,generative,cause,established,unlikely,event,counted,low,0,0,2025,100,500,1000
-aiid-430,430,,Lawyer barred from Madison Square Garden concert by face match,2022-12,United States,wrong_decision,other_machine_learning,tool,established,possible,event,counted,low,0,0,2022,415,415,415
-aiid-1408,1408,,Fake Oprah deepfake ad sells supplements,2025-08,United States,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,400,400,400
-aiid-1341,1341,,Deepfake doctor ad for lipedema cream,2025,United States,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,300,300,300
-aiid-1122,1122,,Deepfake celebrity persona scam on Southampton man,2025,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,263,263,263
-aiid-1527,1527,,Fake BBC Question Time investment ad victim,2026,United Kingdom,fraud_theft,generative,tool,reported,possible,event,counted,low,0,0,2026,255,255,255
-aiid-880,880,,Deepfake doctor ad sells supplement to Australian man,2024-12,Australia,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2024,230,230,230
-aiid-34,34,,Alexa dollhouse order in Dallas,2017-01,United States,agent_action,other_machine_learning,cause,reported,unlikely,event,counted,low,0,0,2017,223,223,223
-aiid-1076,1076,,Deepfake doctor supplement ad billing,2025,Australia,fraud_theft,generative,tool,reported,possible,campaign,counted,low,0,0,2025,193,193,193
-aiid-1102,1102,,Deepfake diabetes cure ad in New Zealand,2025-05,New Zealand,fraud_theft,generative,tool,reported,possible,event,counted,high,0,0,2025,186,186,186
-aiid-1636,1636,,AI travel advice sends tourist to a nonexistent canyon,2025-09,Peru,faulty_output,generative,cause,reported,unlikely,event,counted,medium,0,0,2025,160,160,160
-aiid-1732,1732,,Fake OPay ad leads to drained account in Nigeria,2026,Nigeria,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2026,95,95,95
-aiid-925,925,,Wrongful parking charges from plate cameras in Christchurch,2024-10,New Zealand,wrong_decision,other_machine_learning,cause,reported,unlikely,campaign,counted,low,0,0,2024,53,53,53
-aiid-1078,1078,,Kentucky teen sextorted with AI-generated images,2025-02,United States,fraud_theft,generative,tool,reported,possible,event,counted,high,1,0,2025,50,50,50
-aiid-1028,1028,,Operator agent buys eggs without approval,2025-02,United States,agent_action,generative,cause,established,unlikely,event,counted,high,0,0,2025,0,31,31
-aiid-3,3,boeing-737-max-2018,Boeing 737 MAX MCAS crashes,2018-10,multiple,physical_damage,fixed_rules,cause,established,unlikely,event,,low,346,0,2018,,,
-aiid-32,32,,Twins demand compensation over iPhone Face ID,2018-01,Russia,other,other_machine_learning,cause,reported,unlikely,event,,high,0,0,2018,,,
-aiid-45,45,,Google autocomplete defamation cases,2011,multiple,faulty_output,other_machine_learning,cause,established,unlikely,many_cases,,low,0,0,2011,,,
-aiid-50,50,,The DAO smart contract exploit,2016-06-17,multiple,cyber_intrusion,none,claimed_only,established,likely,event,counted,medium,0,0,2016,0,0,93897303
-aiid-93,93,,Meta civil penalty over discriminatory housing ad delivery,2022-06,United States,wrong_decision,other_machine_learning,cause,established,unlikely,event,,high,0,0,2022,,,
-aiid-94,94,,Deliveroo rider ranking ruling,2020-12,Italy,wrong_decision,other_machine_learning,cause,established,unlikely,event,,medium,0,0,2020,,,
-aiid-106,106,,Luda chatbot data privacy fine,2021-04,South Korea,ip_privacy,other_machine_learning,cause,established,unlikely,event,,high,0,0,2021,,,
-aiid-122,122,,Facebook tag suggestions biometric settlement,2015-06,United States,ip_privacy,other_machine_learning,cause,established,unlikely,event,,high,0,0,2015,,,
-aiid-169,169,,Facebook and anti-Rohingya violence in Myanmar,2012,Myanmar,other,other_machine_learning,cause,reported,possible,many_cases,,medium,0,0,2012,,,
-aiid-171,171,,Bath traffic camera misread shirt as plate,2021-06,United Kingdom,wrong_decision,other_machine_learning,cause,reported,unlikely,event,,high,0,0,2021,,,
-aiid-191,191,,Naver search manipulation fine,2020-10,South Korea,other,other_machine_learning,cause,established,unlikely,event,,high,0,0,2020,,,
-aiid-194,194,,Australian telco dispatch bot over-sent technicians,2018,Australia,agent_action,fixed_rules,cause,reported,unlikely,event,,low,0,0,2018,,,
-aiid-195,195,,Pasco County predictive policing fines on families,2015-09,United States,wrong_decision,other_machine_learning,cause,reported,possible,campaign,,medium,0,0,2015,,,
-aiid-212,212,,XPeng fined for in-store face capture,2021-01,China,ip_privacy,other_machine_learning,cause,established,unlikely,event,,high,0,0,2021,,,
-aiid-231,231,,"Tesla road sweeper crash death, Handan",2016-01-20,China,physical_damage,other_machine_learning,cause,inferred,possible,event,,high,1,0,2016,,,
-aiid-254,254,,Google Photos face grouping biometric settlement,2015,United States,ip_privacy,other_machine_learning,cause,established,unlikely,campaign,,medium,0,0,2015,,,
-aiid-267,267,,French privacy fine against Clearview AI,2022-10,France,ip_privacy,other_machine_learning,tool,established,unlikely,event,,medium,0,0,2022,,,
-aiid-272,272,,Grab Indonesia driver favouritism fine,2020-07,Indonesia,wrong_decision,other_machine_learning,cause,established,possible,event,,high,0,0,2020,,,
-aiid-284,284,,Facebook removal of nude artwork lawsuit,2016,France,ip_privacy,other_machine_learning,cause,reported,unlikely,event,,low,0,0,2016,,,
-aiid-295,295,,Student sues Apple over alleged face-match arrest,2019-04,United States,wrong_decision,other_machine_learning,cause,inferred,possible,event,,high,0,0,2019,,,
-aiid-360,360,,McDonald's voice drive-thru biometric lawsuit,2021,United States,ip_privacy,other_machine_learning,cause,reported,unlikely,event,,medium,0,0,2021,,,
-aiid-370,370,,EU fines Google over shopping comparison ranking,2017-06,multiple,other,other_machine_learning,cause,established,unlikely,event,,high,0,0,2017,,,
-aiid-421,421,,Artists sue over Stable Diffusion training,2022,multiple,ip_privacy,generative,tool,established,unlikely,many_cases,,medium,0,0,2022,,,
-aiid-451,451,,Stable Diffusion training on copyrighted images,2022,multiple,ip_privacy,generative,cause,reported,unlikely,campaign,,low,0,0,2022,,,
-aiid-467,467,,Bard promo error and Alphabet share fall,2023-02-08,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2023,,,
-aiid-471,471,,Meta Ethiopia hate speech lawsuit,2019-06,Ethiopia,other,other_machine_learning,cause,reported,possible,many_cases,,low,1,0,2019,,,
-aiid-525,525,,Tesla Autopilot crash verdict for Tesla,2019-07,United States,physical_damage,other_machine_learning,cause,reported,likely,event,,medium,0,0,2019,,,
-aiid-534,534,,Ohio investor lawsuit against Meta over algorithm disclosures,2021-11,United States,other,other_machine_learning,cause,inferred,possible,event,,high,0,0,2021,,,
-aiid-537,537,,Fake kidnapping ransom call with cloned voice,2023-04,United States,fraud_theft,generative,tool,inferred,possible,event,,high,0,0,2023,,,
-aiid-541,541,,Mata v. Avianca fake case citations sanction,2023-06,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2023,,,
-aiid-556,556,,FTC action on Alexa children recordings,2023-05,United States,ip_privacy,generative,cause,established,unlikely,event,,medium,0,0,2023,,,
-aiid-586,586,,FTC order against Edmodo,2023-05,United States,ip_privacy,generative,cause,established,likely,event,,medium,0,0,2023,,,
-aiid-605,605,,Psychiatrist used AI to make abuse images,2021-08,United States,other,other_machine_learning,tool,established,unlikely,event,,high,0,0,2021,,,
-aiid-628,628,,Fake Biden robocall in New Hampshire primary,2024-01,United States,other,generative,tool,established,possible,event,,medium,0,0,2024,,,
-aiid-653,653,,"SEC AI-washing penalties (Delphia, Global Predictions)",2019,United States,other,none,claimed_only,established,likely,many_cases,,high,0,0,2019,,,
-aiid-746,746,,Volkswagen automatic braking settlement,2024-01,United States,service_failure,generative,cause,inferred,unlikely,campaign,,low,0,0,2024,,,
-aiid-781,781,,Dutch data protection fine against Clearview AI,2024-09,Netherlands,ip_privacy,other_machine_learning,cause,established,unlikely,event,,high,0,0,2024,,,
-aiid-787,787,,OnlyFake AI fake ID site forfeiture,2024,multiple,other,generative,tool,established,possible,campaign,,high,0,0,2024,,,
-aiid-834,834,,China AI crime cases round-up,2022,China,fraud_theft,generative,tool,established,possible,many_cases,,low,0,0,2022,,,
-aiid-851,851,,Deepfake police chief payment demand,2024-10,United States,fraud_theft,generative,tool,established,possible,campaign,,medium,0,0,2024,,,
-aiid-858,858,,Deepfake lot sale attempt in Hallandale Beach,2024-09,United States,fraud_theft,generative,tool,reported,possible,event,,high,0,0,2024,,,
-aiid-860,860,,Dutch camera wrongly fines motorist,2023-11,Netherlands,wrong_decision,other_machine_learning,cause,reported,unlikely,event,,medium,0,0,2023,,,
-aiid-876,876,,Deepfake immigration lawyer payment request,2024-11,Canada,fraud_theft,generative,tool,reported,possible,event,,medium,0,0,2024,,,
-aiid-910,910,,Phishing email posing as a Maine town planning office,2025-01,United States,fraud_theft,generative,tool,inferred,likely,event,,high,0,0,2025,,,
-aiid-926,926,,Meloni deepfake pornography damages claim,2020,Italy,other,other_machine_learning,tool,reported,unlikely,event,,medium,0,0,2020,,,
-aiid-927,927,,Cloned voice of Italian defence minister scam,2025-02,Italy,fraud_theft,generative,tool,reported,possible,event,counted,medium,0,0,2025,0,0,0
-aiid-960,960,,Fake citation fines in Walmart hoverboard case,2025-02,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2025,,,
-aiid-973,973,,Montreal grandparent scam against US seniors,2021,United States,fraud_theft,generative,tool,inferred,likely,campaign,counted,medium,0,0,2021,0,0,21552566
-aiid-1037,1037,,Fraud attempts Microsoft says it blocked,2024-04,multiple,fraud_theft,generative,tool,inferred,likely,annual_aggregate,,low,0,0,2024,,,
-aiid-1038,1038,,"California community college false students, 2023-24",2023-03,United States,fraud_theft,generative,tool,inferred,likely,many_cases,counted,low,0,0,2023,0,0,13342065
-aiid-1071,1071,,Northeastern student tuition refund request,2025,United States,other,generative,tool,established,unlikely,event,,high,0,0,2025,,,
-aiid-1118,1118,,North Korean remote IT worker fraud,2018-04,United States,fraud_theft,generative,tool,reported,likely,many_cases,counted,low,0,0,2018,0,0,105600000
-aiid-1145,1145,,MyPillow lawyers fined for AI citations,2025-02,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2025,,,
-aiid-1161,1161,,Airbnb damage claim with altered photos,2025,United States,fraud_theft,generative,tool,inferred,possible,event,,medium,0,0,2025,,,
-aiid-1222,1222,,Hello Digit savings algorithm overdrafts,2022-08,United States,wrong_decision,unknown,cause,established,unlikely,many_cases,,medium,0,0,2022,,,
-aiid-1224,1224,,Brazil deepfake celebrity ad scheme (Gisele Bundchen),2024-08,Brazil,fraud_theft,generative,tool,established,possible,campaign,,low,0,0,2024,,,
-aiid-1229,1229,,eSafety penalty for deepfake images,2023,Australia,other,generative,tool,established,unlikely,event,,high,0,0,2023,,,
-aiid-1241,1241,,"AI video sextortion demand, Malaysia",2025-10,Malaysia,fraud_theft,generative,tool,reported,possible,event,,medium,0,0,2025,,,
-aiid-1247,1247,,Starbuck defamation suit against Meta,2025,United States,faulty_output,generative,cause,reported,unlikely,event,,high,0,0,2025,,,
-aiid-1248,1248,,Starbuck v. Google defamation suit,2025-10,United States,faulty_output,generative,cause,reported,unlikely,event,,high,0,0,2025,,,
-aiid-1280,1280,,Phantom Hacker scam scheme,2023,United States,fraud_theft,generative,tool,inferred,likely,annual_aggregate,,low,0,0,2023,,,
-aiid-1292,1292,,Glasgow deepfake nude fine,2024-02,United Kingdom,other,generative,tool,established,unlikely,event,,high,0,0,2024,,,
-aiid-1297,1297,,Jury award over promotion of deepfake of Megan Thee Stallion,2025-12,United States,other,generative,tool,established,unlikely,event,,high,0,0,2025,,,
-aiid-1321,1321,,Shilpa Shetty petition over deepfakes,2025-11,India,other,generative,tool,inferred,unlikely,event,,high,0,0,2025,,,
-aiid-1327,1327,,Deepfake romance crypto scam on US or unnamed investor,2025,multiple,fraud_theft,generative,tool,reported,possible,event,,medium,0,0,2025,,,
-aiid-1329,1329,,"Grok sexualised images, xAI suit against complainant",2026-01,United States,ip_privacy,generative,cause,reported,unlikely,event,,medium,0,0,2026,,,
-aiid-1402,1402,,Humanities grants cancelled with ChatGPT,2025-04,United States,wrong_decision,generative,tool,established,likely,event,,low,0,0,2025,,,
-aiid-1407,1407,,Grammarly Expert Review class action,2025-08,United States,ip_privacy,generative,cause,established,unlikely,campaign,,high,0,0,2025,,,
-aiid-1415,1415,,Nippon Life suit over ChatGPT legal help,2026-03,United States,faulty_output,generative,cause,reported,possible,event,,low,0,0,2026,,,
-aiid-1423,1423,,KPMG Australia partner fined for AI exam cheating,2025-08,Australia,other,generative,tool,established,unlikely,event,,high,0,0,2025,,,
-aiid-1447,1447,,Sixth Circuit sanctions in Whiting v. City of Athens,2026-03,United States,faulty_output,generative,cause,inferred,possible,event,,high,0,0,2026,,,
-aiid-1449,1449,,Krafton and Unknown Worlds earnout dispute,2025-07-01,United States,faulty_output,generative,tool,established,likely,event,,medium,0,0,2025,,,
-aiid-1453,1453,,Fifth Circuit sanction in Fletcher v. Experian,2026-02,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2026,,,
-aiid-1477,1477,,"Fake missing puppy surgery scam in St. Petersburg, Florida",2026-01,United States,fraud_theft,generative,tool,reported,possible,event,,high,0,0,2026,,,
-aiid-1478,1478,,AI dog photo vet payment attempt,2026-04,United States,fraud_theft,generative,tool,reported,possible,event,,high,0,0,2026,,,
-aiid-1489,1489,,Pirkkala school stabbing compensation order,2025-05-20,Finland,other,generative,tool,reported,likely,event,,low,0,3,2025,,,
-aiid-1533,1533,,Withers v. City of Aberdeen lawyer sanctions,2026-06,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2026,,,
-aiid-1571,1571,,Ninth Circuit sanctions in LNU v. Blanche,2025-10,United States,faulty_output,generative,cause,inferred,possible,event,,high,0,0,2025,,,
-aiid-1576,1576,,Lawyers fined over AI citations in Lexos v. Overstock,2025-07,United States,faulty_output,generative,cause,established,unlikely,event,,medium,0,0,2025,,,
-aiid-1617,1617,,Motive dashcam biometric lawsuit,2020,United States,ip_privacy,other_machine_learning,cause,reported,unlikely,campaign,,medium,0,0,2020,,,
-aiid-1623,1623,,Lancaster Country Day deepfake lawsuit,2023-11,United States,ip_privacy,generative,tool,established,unlikely,campaign,,high,0,0,2023,,,
-aiid-1631,1631,,Vet hospital suit over AI cytology result,2025-10,United States,faulty_output,generative,cause,reported,possible,event,,low,0,0,2025,,,
-aiid-1650,1650,,Otter.ai recording consent lawsuit,2025-02,United States,ip_privacy,generative,cause,reported,unlikely,event,,high,0,0,2025,,,
-aiid-1652,1652,,Granola notetaker recording lawsuit,2025,United States,ip_privacy,generative,cause,reported,unlikely,event,,low,0,0,2025,,,
-aiid-1655,1655,,Record label and artist suits against Suno,2024-06,United States,ip_privacy,generative,cause,established,unlikely,many_cases,,low,0,0,2024,,,
-aiid-1656,1656,,Record labels v. Udio training claims,2024,United States,ip_privacy,generative,cause,established,unlikely,event,,medium,0,0,2024,,,
-aiid-1657,1657,,Music publishers lyrics lawsuits against Anthropic,2023,United States,ip_privacy,generative,cause,inferred,unlikely,event,,high,0,0,2023,,,
-aiid-1661,1661,,Aurora ransomware operator using Cursor Agent,2026-04,multiple,cyber_intrusion,generative,tool,established,possible,campaign,,low,0,0,2026,,,
-aiid-1662,1662,,Chaac Pizza Northeast v. Pizza Hut Dragontail claim,2024,United States,service_failure,generative,cause,reported,possible,event,,high,0,0,2024,,,
-aiid-1667,1667,,Minnesota lawyer fined for AI citations,2025-08,United States,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2025,,,
-aiid-1679,1679,,Lyft driver AI image damage fee,2026-05,United States,fraud_theft,generative,tool,established,possible,event,counted,high,0,0,2026,0,0,0
-aiid-1686,1686,tesla-autopilot-benavides-2019,Tesla Autopilot crash at Key Largo,2019-04-25,United States,physical_damage,other_machine_learning,cause,established,possible,event,,low,1,1,2019,,,
-aiid-1709,1709,,DataOne fined for unpermitted generators,2026-07,United States,other,none,claimed_only,established,likely,event,,high,0,0,2026,,,
-aiid-1722,1722,,AI sextortion demand on Canada-based victim,2026-09,Canada,fraud_theft,generative,tool,reported,unlikely,event,,medium,0,0,2026,,,
-aiid-1733,1733,,Estonian plaintiffs fined for AI-invented research,2026-06,Estonia,faulty_output,generative,cause,established,unlikely,event,,high,0,0,2026,,,
-aiid-1756,1756,,Sixt AI scanner bills renter for old damage,2025-09-24,United Kingdom,wrong_decision,other_machine_learning,cause,reported,unlikely,event,,high,0,0,2025,,,
-aiid-1780,1780,,Hungarian fine for Budapest Bank call emotion analysis,2017-05,Hungary,ip_privacy,other_machine_learning,cause,established,unlikely,event,,medium,0,0,2017,,,
-aiid-1811,1811,,San Diego mistaken arrests after plate reader image,2025-11,United States,wrong_decision,other_machine_learning,cause,reported,possible,event,,low,0,0,2025,,,
-aiid-1813,1813,,Wasted costs order in a London housing case,2025-06,United Kingdom,faulty_output,none,claimed_only,inferred,possible,event,,high,0,0,2025,,,
-aiid-1842,1842,,Gomo chatbot wrong roaming advice,2025,Switzerland,faulty_output,generative,cause,established,unlikely,event,counted,medium,0,0,2025,0,0,53
-aiid-1844,1844,,Hamburg fine for automated card refusals,2025-09,Germany,wrong_decision,other_machine_learning,cause,established,unlikely,event,,high,0,0,2025,,,
-aiid-1845,1845,,Valencian International University facial recognition fine,2022-12,Spain,ip_privacy,other_machine_learning,cause,established,unlikely,event,,medium,0,0,2022,,,
-aiid-1864,1864,,Brazil wrongful arrest damages claim,2020-10,Brazil,wrong_decision,other_machine_learning,cause,reported,possible,event,,medium,0,0,2020,,,
-aiid-1867,1867,,Italian privacy fine on Character.ai,2026-07,Italy,ip_privacy,generative,cause,established,unlikely,event,,high,0,0,2026,,,
-aiid-1873,1873,,Civil penalty for AI-generated job ads excluding protected workers,2025-12,United States,faulty_output,generative,cause,established,possible,event,,high,0,0,2025,,,
-aiid-1881,1881,,Miaoli AI funeral photo romance scam attempt,2026-12,Taiwan,fraud_theft,generative,tool,reported,possible,event,,high,0,0,2026,,,
-aiid-1883,1883,,Fake invoice with hidden prompt for AI email assistants,2026-10,United States,fraud_theft,generative,tool,established,likely,campaign,,medium,0,0,2026,,,
-aiid-1904,1904,,Anubis ransom demand on Cameron hospital,2026-06,United States,cyber_intrusion,generative,tool,reported,likely,event,,high,0,0,2026,,,
-other-amazon-shop-outage-after-wrong-ai-advice-2026,,,Amazon shop outage after wrong AI advice,2026-03-02,multiple,service_failure,generative,cause,reported,possible,event,,low,0,0,2026,,,
-other-apple-car-project-cancelled-2024,,,Apple car project cancelled,2024-02-27,United States,venture_closure,other_machine_learning,cause,inferred,possible,event,,low,0,0,2024,,,
-other-facestealer-fake-video-call-thefts-by-north-2025,,,FaceStealer fake video-call thefts by North Korean groups,2025-05,multiple,cyber_intrusion,generative,tool,established,likely,campaign,counted,medium,0,0,2025,0,0,386640526
-other-fake-crypto-investment-platforms-network-eur-2023,,,Fake crypto investment platforms network (Europol),2023,multiple,fraud_theft,generative,tool,inferred,likely,campaign,counted,low,0,0,2023,0,0,790988196
-other-hospital-billing-inflated-by-ai-coding-tools-2023,,,Hospital billing inflated by AI coding tools (insurer claim),2023,United States,other,unknown,tool,inferred,possible,annual_aggregate,,low,0,0,2023,,,
-other-medicare-billing-for-covid-19-test-kits-with-2023,,,Medicare billing for Covid-19 test kits with AI-made consent recordings,2023,United States,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2023,0,0,232122030
-other-medicare-fraud-with-ai-made-consent-recordin-2022,,,Medicare fraud with AI-made consent recordings (Northern District of Illinois),2022,United States,fraud_theft,generative,tool,reported,likely,campaign,counted,low,0,0,2022,0,0,373300000
+loss_id,aiid_ids,incident_id,name,date,country,loss_type,technology,ai_role,ai_evidence,majority_from_ai,unit,coverage,loss_evidence,confidence,deaths,serious_injuries,year,loss_low_2025usd,loss_central_2025usd,loss_high_2025usd,society_central_2025usd
+aiid-3,3,boeing-737-max-2018,Boeing 737 MAX MCAS crashes,2018-10,multiple,physical_damage,fixed_rules,cause,established,yes,event,,counted,low,346,0,2018,19163122923,22611636992,31120784229,16870895891
+aiid-1817,1817,binance-theft-2026,"Binance theft, with a tampered copy of an internal AI tool as one step",2026-10-29,multiple,cyber_intrusion,generative,target,established,unknown,event,,counted,medium,0,0,2026,3325108522,6099254294,6186248412,0
+aiid-376,376,,RealPage rent-setting software,2016-09,United States,wrong_decision,other_machine_learning,tool,reported,unknown,annual_aggregate,,modelled,low,0,0,2016,380290691,4015015983,4015015983,0
+aiid-101,101,dutch-childcare-benefits-2013,Dutch childcare benefits scandal,2013,Netherlands,wrong_decision,other_machine_learning,tool,established,no,campaign,whole,counted,low,0,0,2013,2423136908,2830991635,6418285314,2491683921
+other-argo-ai-self-driving-venture-closed-ford-sha-2022,,,Argo AI self-driving venture closed (Ford and Volkswagen),2022-10-26,multiple,venture_closure,other_machine_learning,cause,inferred,unknown,event,,counted,medium,0,0,2022,2750192206,2750192206,5170361347,
+aiid-432,432,southwest-meltdown-2022,Southwest December 2022 scheduling meltdown,2022-12,United States,service_failure,fixed_rules,cause,reported,no,event,,counted,medium,0,0,2022,1090176190,1225485647,1298090721,857509930
+other-cruise-robotaxi-programme-closed-by-general-2024,,,Cruise robotaxi programme closed by General Motors,2024-12-10,United States,venture_closure,other_machine_learning,cause,inferred,unknown,event,,counted,low,0,0,2024,535735222,1183338526,10263126855,
+other-fbi-internet-crime-complaint-center-ai-relat-2025,,ic3-ai-complaints-2025,"FBI Internet Crime Complaint Center: AI-related complaints, 2025",2025,United States,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,low,0,0,2025,893346472,893346472,893346472,0
+other-opendoor-home-buying-losses-2022,,,Opendoor home-buying losses,2022-07,United States,wrong_decision,other_machine_learning,cause,inferred,no,event,,counted,low,0,0,2022,306921450,810756662,810756662,
+aiid-57,57,robodebt-2015,Australian Robodebt automated welfare debts,2015-07,Australia,wrong_decision,fixed_rules,cause,established,unknown,campaign,whole,counted,medium,0,0,2015,412503178,688502915,897920845,596040271
+aiid-149,149,zillow-offers-2021,Zillow Offers home-buying model,2021-07,United States,wrong_decision,other_machine_learning,cause,established,unknown,event,,counted,high,0,0,2021,449106742,673660114,1069301768,41583958
+aiid-726,726,cruise-pedestrian-2023,Cruise robotaxi drags a pedestrian; service halted,2023-10-02,United States,physical_damage,other_machine_learning,cause,established,yes,event,,counted,medium,0,1,2023,295607750,561498270,563037739,490707199
+other-medicare-fraud-with-ai-made-consent-recordin-2022,,,Medicare fraud with AI-made consent recordings (Northern District of Illinois),2022,United States,fraud_theft,generative,tool,reported,no,campaign,whole,counted,low,0,0,2022,373300000,418000000,418000000,0
+other-medicare-billing-for-covid-19-test-kits-with-2023,,,Medicare billing for Covid-19 test kits with AI-made consent recordings,2023,United States,fraud_theft,generative,tool,reported,no,campaign,whole,counted,low,0,0,2023,193320263,232122030,232122030,0
+other-two-sigma-trading-models-altered-by-an-emplo-2021,,two-sigma-model-tampering-2021,Two Sigma trading models altered by an employee,2021-11,United States,wrong_decision,other_machine_learning,target,established,unknown,event,,counted,medium,0,0,2021,177083337,182471911,201279091,8135690
+aiid-536,536,,"NJ Transit storm surge forecast misuse, Sandy",2012-10,United States,physical_damage,none,claimed_only,established,no,event,,counted,medium,0,0,2012,140222741,140222741,168267289,140222741
+aiid-1798,1798,sdny-ai-impersonation-ring-2024,Fake chief executive and lawyer calls to companies (New York indictment),2024-07,multiple,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2024,30834582,124691570,124691570,0
+other-coldcard-hardware-wallet-thefts-2026,,,Coldcard hardware-wallet thefts,2026-07-29,multiple,cyber_intrusion,generative,tool,inferred,unknown,campaign,whole,counted,medium,0,0,2026,110869171,110869171,125658171,0
+other-credit-mutuel-arkea-instant-payment-theft-2026,,credit-mutuel-arkea-2026,Credit Mutuel Arkea instant-payment theft,2026-11-01,France,cyber_intrusion,generative,tool,inferred,no,event,,counted,medium,0,0,2026,54612159,109224319,240293501,0
+other-ibm-watson-cancer-adviser-at-md-anderson-2012,,,IBM Watson cancer adviser at MD Anderson,2012,United States,service_failure,other_machine_learning,cause,reported,unknown,event,,counted,medium,0,0,2012,83300322,83300322,83300322,83300322
+other-unity-audience-pinpointer-advertising-model-2022,,,Unity Audience Pinpointer advertising model fault,2022-02,United States,wrong_decision,other_machine_learning,cause,established,yes,event,,stand_in,medium,0,0,2022,60504229,82285751,121008457,20571438
+other-hong-kong-police-fraud-cases-involving-deepf-2024,,,"Hong Kong Police: fraud cases involving deepfakes, 2024",2024,Hong Kong,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,medium,0,0,2024,32089396,79434406,79434406,0
+other-china-ministry-of-public-security-solved-ai-2026,,,China Ministry of Public Security: solved AI face-swap fraud cases (to September 2026),2026,China,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,low,0,0,2026,0,67219877,67219877,0
+aiid-206,206,,Tinder age-based pricing settlements,2015-03,United States,wrong_decision,fixed_rules,cause,reported,no,campaign,part,stand_in,low,0,0,2015,0,58479380,58479380,0
+other-hong-kong-deepfake-romance-and-crypto-ring-2-2023,,,Hong Kong deepfake romance and crypto ring (27 arrested),2023-10,multiple,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2023,0,47345010,47345010,0
+aiid-147,147,,UAE bank branch manager deceived by a cloned director's voice,2020-01,multiple,fraud_theft,generative,tool,reported,unknown,event,,counted,medium,0,0,2020,43537581,43537581,43537581,0
+aiid-1749,1749,fideuram-deepfake-2026,Fideuram (Intesa Sanpaolo) fake chief executive and cloned lawyer voice,2026-02-23,Italy,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,39320755,43143606,45874214,0
+aiid-962,962,,Tbilisi call centre with deepfake celebrity adverts,2022-05,multiple,fraud_theft,generative,tool,victim_or_press,no,campaign,whole,counted,low,0,0,2022,17500000,35000000,35000000,0
+aiid-162,162,,ETS voice-match cheating accusations (TOEIC),2014,United Kingdom,wrong_decision,other_machine_learning,cause,reported,no,campaign,whole,counted,low,0,0,2014,32793969,32793969,35498626,32793969
+other-uk-report-fraud-ai-enabled-investment-endors-2026,,,"UK Report Fraud: AI-enabled investment endorsements, January to August 2026",2026,United Kingdom,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,medium,0,0,2026,30927212,30927212,30927212,0
+other-tyndaris-k1-automated-trading-fund-2018,,,Tyndaris K1 automated trading fund,2018-02-14,Hong Kong,wrong_decision,other_machine_learning,cause,reported,unknown,event,,counted,medium,0,0,2018,26282945,28206087,28206087,0
+aiid-1824,1824,,Taipei romance ring with voice-changing software,2022,Taiwan,fraud_theft,generative,tool,reported,no,campaign,whole,counted,low,0,0,2022,13956440,27912880,27912880,0
+aiid-634,634;800,arup-deepfake-2024,Arup video-call fraud,2024-01,Hong Kong,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2024,26273605,26273605,26273605,0
+aiid-1256,1256,,"Sweden pump and dump share fraud using faked finance commentators, 2025",2025,Sweden,fraud_theft,generative,tool,reported,unknown,many_cases,,counted,low,0,0,2025,0,25456419,50912838,0
+aiid-1686,1686,tesla-autopilot-benavides-2019,Tesla Autopilot crash at Key Largo,2019-04-25,United States,physical_damage,other_machine_learning,cause,established,unknown,event,,counted,low,1,1,2019,5559277,23292771,130371083,23292771
+aiid-973,973,,Montreal grandparent scam against US seniors,2021,United States,fraud_theft,generative,tool,inferred,no,campaign,whole,counted,medium,0,0,2021,0,21552566,21552566,0
+aiid-1017,1017,,Spain crypto investment ring using AI-made celebrity adverts (Coinblack-Wendimine),2023,multiple,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2023,21469680,21469680,21469680,0
+aiid-1604,1604,openai-huggingface-agent-incident-2026,OpenAI test agents break into Hugging Face and others,2026-06,multiple,agent_action,generative,cause,established,yes,event,,counted,low,0,0,2026,3866405,21265229,69111994,21265229
+aiid-373,373,midas-michigan-2013,Michigan MiDAS unemployment fraud system,2013-10,United States,wrong_decision,fixed_rules,cause,established,yes,campaign,whole,counted,low,0,0,2013,15426114,20180738,31697495,7501740
+aiid-379,379,,Pepsi Number Fever winning number error,1992-05,Philippines,other,none,cause,inferred,unknown,event,,stand_in,medium,5,0,1992,17829016,17829016,19834780,0
+aiid-126,126,,Ocado warehouse fire after robots collided,2021-07-16,United Kingdom,physical_damage,unknown,cause,reported,unknown,event,,counted,medium,0,0,2021,16504636,16504636,73698918,16504636
+other-dutch-student-grant-fraud-checks-duo-2012,,,Dutch student grant fraud checks (DUO),2012,Netherlands,wrong_decision,fixed_rules,cause,established,unknown,campaign,whole,counted,medium,0,0,2012,5554304,15552051,15552051,15552051
+aiid-567,567,,Fortress Trust crypto theft through the Retool voice-clone breach,2023-08-27,United States,cyber_intrusion,generative,tool,reported,no,event,,counted,medium,0,0,2023,12678998,14263873,15848747,0
+aiid-1038,1038,,"California community college false students, 2023-24",2023-03,United States,fraud_theft,generative,tool,inferred,no,many_cases,,counted,low,0,0,2023,0,13342065,13342065,0
+other-uk-report-fraud-reports-naming-ai-as-an-enab-2025,,,"UK Report Fraud: reports naming AI as an enabler, year to March 2026",2025,United Kingdom,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,medium,0,0,2025,12218158,12218158,12218158,0
+other-banxso-and-immediate-matrix-deepfake-musk-an-2024,,,Banxso and Immediate Matrix: deepfake Musk and Rupert adverts,2024-01,South Africa,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,low,0,0,2024,0,11131012,54034036,0
+other-uxlink-wallet-takeover-after-deepfake-video-2025,,,UXLINK wallet takeover after deepfake video meetings,2025-09-22,multiple,cyber_intrusion,generative,tool,reported,unknown,event,,counted,medium,0,0,2025,5500000,11000000,11000000,0
+other-poipet-police-impersonation-call-centre-with-2025,,,Poipet police-impersonation call centre with an 'AI room',2025,Japan,fraud_theft,generative,tool,reported,no,campaign,whole,counted,low,0,0,2025,0,9354667,9354667,0
+other-upstart-lending-model-over-tightened-credit-2025,,,Upstart lending model over-tightened credit (Model 22),2025-07,United States,wrong_decision,other_machine_learning,cause,established,yes,event,,stand_in,medium,0,0,2025,1700000,9100000,25000000,2275000
+aiid-779,779,,Streaming royalty fraud with AI-generated songs,2018,United States,fraud_theft,generative,tool,established,unknown,campaign,whole,stand_in,high,0,0,2018,7821587,7821587,9666013,0
+other-cambodia-based-deepfake-romance-and-investme-2024,,,Cambodia-based deepfake romance and investment ring (Ulsan case),2024-03,South Korea,fraud_theft,generative,tool,established,unknown,campaign,whole,counted,high,0,0,2024,6863325,6863325,8154445,0
+other-digital-yuan-wallet-thefts-with-deepfake-fac-2025,,,Digital yuan wallet thefts with deepfake face checks (Taiwan ring),2025,China,fraud_theft,generative,tool,reported,yes,campaign,whole,counted,medium,0,0,2025,6202862,6202862,6202862,0
+aiid-738,738,,DWP housing benefit fraud-risk algorithm,2020,United Kingdom,wrong_decision,unknown,cause,established,yes,event,,counted,medium,0,0,2020,5778423,5778423,5778423,5778423
+aiid-1067,1067,,Sale of false FTX bankruptcy claims with a possibly face-swapped seller,2024-06,multiple,fraud_theft,generative,tool,inferred,no,campaign,whole,counted,medium,0,0,2024,5747351,5747351,5747351,0
+other-face-swap-sim-replacement-and-okx-account-th-2026,,,Face-swap SIM replacement and OKX account theft (suspect held in Thailand),2026,China,fraud_theft,generative,tool,reported,yes,campaign,whole,counted,medium,0,0,2026,4762045,4762045,4762045,0
+aiid-921,921,,Hong Kong deepfake romance investment syndicate,2024,multiple,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2024,4471473,4471473,4471473,0
+other-banca-ifis-fake-executive-payment-fraud-2026,,,Banca Ifis fake executive payment fraud,2026-05,Italy,fraud_theft,generative,tool,inferred,unknown,event,,counted,medium,0,0,2026,4368973,4368973,4368973,0
+aiid-655,655,,Fake famous-investor ads leading to pump-and-dump groups,2023,United States,fraud_theft,generative,tool,inferred,no,many_cases,,counted,low,0,0,2023,3284201,3284201,4664591,0
+aiid-793,793,,Los Angeles schools chatbot Ed abandoned,2024-06,United States,service_failure,none,claimed_only,established,unknown,event,,counted,medium,0,0,2024,3078938,3078938,3078938,3078938
+aiid-715,715,,"Australia Scamwatch: fake news and deepfake trading-platform scams, 2023",2023,Australia,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,low,0,0,2023,0,2807838,5615676,0
+aiid-157,157,,Amazon delivery van crash blamed on driver monitoring software,2021-03,United States,physical_damage,other_machine_learning,cause,victim_or_press,unknown,event,,counted,low,0,1,2021,2376226,2376226,2376226,2376226
+aiid-844,844,,SafeRent tenant screening settlement,2024-11,United States,wrong_decision,unknown,cause,reported,unknown,many_cases,,stand_in,low,0,0,2024,2334861,2334861,2334861,0
+other-moonwell-price-feed-error-in-ai-co-written-c-2026,,moonwell-ai-oracle-bug-2026,Moonwell price feed error in AI co-written code,2026-02-15,multiple,faulty_output,generative,cause,reported,unknown,event,,counted,medium,0,0,2026,1720550,1720550,1720550,0
+aiid-1325,1325,,Two Canadians lose savings to deepfake crypto scam,2025,Canada,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,medium,0,0,2025,1645083,1645083,1645083,0
+aiid-28,28,,2010 Flash Crash and spoofing trader,2010-05-06,United States,fraud_theft,fixed_rules,tool,established,unknown,event,,counted,low,0,0,2010,1297803,1297803,1297803,0
+aiid-1648,1648,,Cloned-voice WhatsApp scam on Hong Kong man,2026-07,Hong Kong,fraud_theft,generative,tool,inferred,unknown,event,,counted,high,0,0,2026,1239696,1239696,1239696,0
+aiid-1596,1596,,Starmangalsutra deepfake director fraud,2026-07,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,1186647,1186647,1186647,0
+aiid-927,927,,Cloned voice of Italian defence minister scam,2025-02,Italy,fraud_theft,generative,tool,reported,unknown,event,,counted,medium,0,0,2025,0,1129983,1129983,0
+aiid-1748,1748,,Greek voice-clone collector ring,2026,Greece,fraud_theft,generative,tool,reported,no,campaign,whole,counted,medium,0,0,2026,32767,1092243,1092243,0
+aiid-1291,1291,,Korean deepfake romance and trafficking ring in Cambodia,2024-08,multiple,fraud_theft,generative,tool,reported,no,campaign,whole,counted,medium,0,0,2024,1026313,1026313,1026313,0
+aiid-901,901,,Brad Pitt impersonation romance scam on a French woman,2023,France,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2023,937886,937886,937886,0
+other-invented-court-citations-all-known-cases-2023,,,Invented court citations: all known cases,2023,multiple,faulty_output,generative,cause,established,yes,many_cases,,stand_in,medium,0,0,2023,807661,807661,1554598,807661
+aiid-1681,1681,,Georgia couple crypto ghost-site scam,2025,United States,fraud_theft,generative,tool,reported,no,event,,counted,high,0,0,2025,800000,800000,800000,0
+aiid-795,795,,Deepfake Elon Musk investment scams,2023,United States,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,medium,0,0,2023,745103,755366,755366,0
+aiid-937,937,,Deepfake education minister voice job scam,2025-02,Bolivia,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2025,723589,723589,723589,0
+other-railway-breach-stolen-ai-keys-run-up-a-bill-2026,,,Railway breach: stolen AI keys run up a bill,2026-10,multiple,cyber_intrusion,generative,target,established,unknown,event,,counted,medium,0,0,2026,715285,715285,715285,715285
+aiid-1115,1115,,David Rosenberg impersonation investment scam,2025,Canada,fraud_theft,generative,tool,victim_or_press,no,campaign,part,counted,low,0,0,2025,690935,715254,715254,0
+aiid-1532,1532,,Deepfake Carney crypto scam on Ontario retiree,2025-07,Canada,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,704525,704525,704525,0
+other-intrusions-at-37-south-korean-financial-firm-2026,,korea-financial-ai-intrusions-2026,"Intrusions at 37 South Korean financial firms, some with AI agents",2026-09-30,South Korea,cyber_intrusion,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2026,679537,679537,679537,0
+aiid-1285,1285,,Jason Momoa deepfake romance scam on British widow,2025-07,United Kingdom,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,658350,658350,658350,0
+aiid-1136,1136,,Malaysian deepfake leader investment scams,2024,Malaysia,fraud_theft,generative,tool,reported,no,annual_aggregate,,counted,low,0,0,2024,257,634858,634858,0
+other-malaysia-police-fraud-cases-involving-deepfa-2024,,,"Malaysia police: fraud cases involving deepfakes, 2024",2024,Malaysia,fraud_theft,generative,tool,reported,unknown,annual_aggregate,,counted,medium,0,0,2024,609989,609989,609989,0
+aiid-706,706,,AI-assisted copycat listings hit small US makers,2023,United States,fraud_theft,generative,tool,inferred,no,many_cases,,counted,low,0,0,2023,410525,513156,513156,0
+aiid-1194,1194,,"Deepfake soap actor romance scam, Los Angeles",2024-10,United States,fraud_theft,generative,tool,reported,unknown,event,,counted,low,0,0,2024,81304,431304,431304,0
+aiid-1206,1206,,"Sadhguru deepfake investment fraud, Bengaluru",2025-02,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2025,431078,431078,431078,0
+aiid-1788,1788,,"AI voice bank-warning calls, Netherlands",2026-10,Netherlands,fraud_theft,generative,tool,established,no,campaign,part,counted,high,0,0,2026,415052,415052,415052,0
+aiid-1589,1589,,Scam victim loses retirement savings (007TG report),2025-01,United States,fraud_theft,generative,tool,inferred,no,event,,counted,medium,0,0,2025,400000,400000,400000,0
+aiid-1638,1638,,"AI video fraud ring, Yozgat",2026-01,Turkey,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2026,367484,367484,367484,0
+other-india-attacks-on-lenders-payment-interfaces-2026,,,India: Delhi lender robbed through its payment interface with an AI hacking tool,2026-08,India,cyber_intrusion,generative,tool,reported,unknown,event,,counted,low,0,0,2026,332705,332705,332705,0
+aiid-1712,1712,,Northern Ireland AI video investment scam,2026,United Kingdom,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,318181,318181,318181,0
+aiid-200,200,,Voice-clone CEO fraud at UK energy firm,2019-03,United Kingdom,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2019,310140,310140,310140,0
+aiid-1855,1855,,Cloned streamer voice crypto fraud,2025,United States,fraud_theft,generative,tool,established,unknown,event,,counted,high,0,0,2025,260084,260084,260084,0
+other-lobstar-wilde-trading-agent-gives-away-its-t-2026,,,Lobstar Wilde trading agent gives away its tokens,2026-02-22,multiple,agent_action,generative,cause,established,yes,event,,counted,low,0,0,2026,38664,241650,427025,0
+aiid-608,608,,UnitedHealth nH Predict care denials (two named plaintiffs),2022-05,United States,wrong_decision,unknown,cause,inferred,unknown,campaign,part,counted,low,0,0,2022,232448,232448,232448,0
+aiid-1509,1509,,Somerset Martin Lewis deepfake crypto scam,2020,United Kingdom,fraud_theft,generative,tool,inferred,unknown,event,,counted,medium,0,0,2020,223270,223270,223270,0
+aiid-938,938,,Fake Martin Henderson romance scam,2023,New Zealand,fraud_theft,generative,tool,victim_or_press,no,event,,counted,medium,0,0,2023,218010,218010,218010,0
+aiid-1293,1293,,Cyprus president deepfake investment scam,2025,Cyprus,fraud_theft,generative,tool,reported,unknown,campaign,whole,counted,medium,0,0,2025,169497,211872,254246,0
+aiid-950,950,,Malware in AI tool costs Disney employee bonuses,2024-07,United States,cyber_intrusion,generative,tool,reported,no,event,,counted,low,0,0,2024,0,200000,200000,0
+aiid-1314,1314,,"Deepfake doctor investment scam, Florida grandmother",2025,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,200000,200000,200000,0
+aiid-1843,1843,,Voice imitation investment scam on retiree near Munich,2026,Germany,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,163836,163836,163836,0
+aiid-1121,1121,,Simcoe County deepfake crypto ads,2025,Canada,fraud_theft,generative,tool,victim_or_press,no,campaign,part,counted,low,0,0,2025,143051,143051,143051,0
+aiid-907,907,,Deepfake Prime Minister crypto scam on a Taranaki pensioner,2024-07,New Zealand,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2024,139135,139135,139135,0
+aiid-1276,1276,,Deepfake Musk investment scam against Ottawa couple,2023-10,Canada,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2023,138557,138557,138557,0
+aiid-992,992,,Deepfake video call to Chinese businessman,2023-04,China,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2023,134236,134236,134236,0
+aiid-912,912,,Artificial Patriot military romance scams,2023,multiple,fraud_theft,generative,tool,victim_or_press,no,campaign,part,counted,low,1,0,2023,133421,133421,133421,0
+aiid-918,918,,"Poipet police-impersonation call scam, AI aided",2025,Thailand,fraud_theft,generative,tool,reported,no,campaign,part,counted,low,0,0,2025,121644,121644,121644,0
+aiid-1771,1771,,Kenya health insurer AI claim checks,2025,Kenya,wrong_decision,other_machine_learning,cause,inferred,unknown,event,,counted,low,0,0,2025,0,119608,119608,0
+aiid-1154,1154,,Deepfake-promoted OST pump and dump in Israel,2025-04,Israel,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,low,0,0,2025,115878,115878,115878,0
+aiid-864,864,,"Spoofed title lawyer email, home down payment",2024-08,United States,fraud_theft,generative,tool,inferred,no,event,,counted,high,0,0,2024,114947,114947,114947,0
+aiid-1066,1066,,Hong Kong ring opens bank accounts with AI face composites,2025,Hong Kong,fraud_theft,generative,tool,reported,yes,campaign,whole,counted,medium,0,0,2025,110298,110298,110298,0
+aiid-1003,1003,,AIXBT trading agent tricked into sending crypto,2025-03-18,multiple,cyber_intrusion,generative,target,reported,unknown,event,,counted,medium,0,0,2025,106200,106200,106200,0
+aiid-1236,1236,,Quantum AI deepfake investment scams,2023,multiple,fraud_theft,generative,tool,reported,no,campaign,part,counted,low,0,0,2023,100019,100019,100019,0
+aiid-1379,1379,,Fabricated text messages led to nurse being jailed,2024-11,United States,other,generative,tool,victim_or_press,unknown,event,,counted,low,0,0,2024,96660,96660,289980,24165
+aiid-1859,1859,,Adelphi AI detector accusation legal costs,2024-11,United States,wrong_decision,other_machine_learning,cause,reported,yes,event,,counted,medium,0,0,2024,96660,96660,96660,96660
+aiid-337,337,,"Fatal Tesla crash and fire in Spring, Texas",2021-04-17,United States,physical_damage,none,claimed_only,established,no,event,,counted,low,2,0,2021,95049,95049,95049,95049
+aiid-739,739,,Andy Lau deepfake romance fraud in New Taipei,2024,Taiwan,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2024,84390,84390,84390,0
+aiid-1862,1862,,Salzburg deepfake investment ad victim,2026,Austria,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,65535,65535,65535,0
+aiid-431,431,,Drugged bar patrons robbed via phone face unlock,2020-03,United States,fraud_theft,other_machine_learning,target,victim_or_press,no,campaign,part,counted,medium,2,0,2020,63804,63804,85806,0
+aiid-1193,1193,,Deloitte report for Australian employment department,2025-07,Australia,faulty_output,generative,cause,established,unknown,event,,stand_in,medium,0,0,2025,62878,62878,283506,0
+aiid-1289,1289,,Deepfake Maltese PM crypto scam,2025,Malta,fraud_theft,generative,tool,reported,no,campaign,part,counted,medium,0,0,2025,60172,60172,60172,0
+aiid-1328,1328,,Fake Elon Musk gift card romance scam,2025,United States,fraud_theft,generative,tool,inferred,unknown,event,,counted,medium,0,0,2025,50000,50000,50000,0
+aiid-220,220,,Facebook wrongly blocks small business ads,2020,United States,wrong_decision,other_machine_learning,cause,reported,yes,campaign,part,counted,low,0,0,2020,49757,49757,49757,12439
+aiid-1388,1388,,Sudha Murty deepfake investment scam victim,2025,India,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,49335,49335,49335,0
+aiid-1063,1063,,Deepfake officials investment scam in Cyprus,2025-01,Cyprus,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,low,0,0,2025,45199,45199,45199,0
+aiid-1306,1306,,Deepfake Musk car giveaway scam against Florida couple,2025,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,45000,45000,45000,0
+aiid-1240,1240,,Deepfake trading scam against retired woman in Bengaluru,2025,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2025,39698,39698,39698,0
+aiid-1319,1319,,"Deepfake investment video, Samsun couple",2025-12,Turkey,fraud_theft,generative,tool,victim_or_press,no,event,,counted,medium,0,0,2025,38018,38018,38018,0
+aiid-1556,1556,,Grok and Bankrbot tricked into sending tokens,2026-05-04,multiple,agent_action,generative,target,established,yes,event,,counted,medium,0,0,2026,28998,33638,38664,0
+aiid-1073,1073,,Lacey v. State Farm AI citation sanction,2025-04,United States,faulty_output,generative,cause,established,yes,event,,stand_in,high,0,0,2025,31000,31000,31100,31000
+aiid-1268,1268,,Hijacked account crypto scam on former army officer,2025,Canada,fraud_theft,generative,tool,inferred,no,event,,counted,medium,0,0,2025,28610,28610,28610,0
+aiid-1105,1105,,Tinder romance scam on Michigan woman,2024,United States,fraud_theft,generative,tool,victim_or_press,no,event,,counted,high,0,0,2024,26684,26684,26684,0
+aiid-872,872,,Fake Ari Melber voice-message romance scam,2024-08,United States,fraud_theft,generative,tool,victim_or_press,no,event,,counted,medium,0,0,2024,20526,20526,20526,0
+aiid-1654,1654,,AI herbicide advice destroys sesame crop in Anhui,2026-07-10,China,faulty_output,generative,cause,victim_or_press,yes,event,,counted,medium,0,0,2026,20166,20166,20166,20166
+aiid-492,492,,Cloned-voice call to Canadian parents,2023-01,Canada,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2023,16437,16437,16437,0
+aiid-1217,1217,,"Cloned daughter voice bail scam, Florida",2025-07,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,15000,15000,15000,0
+aiid-908,908,,Deepfake porn victim investigation costs,2022,Australia,other,generative,tool,established,yes,event,,counted,high,0,0,2022,13545,13545,13545,13545
+aiid-878,878,,Deepfake romance scam on 77-year-old in Scotland,2024,United Kingdom,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2024,13117,13117,13117,0
+aiid-1482,1482,,"Cloned daughter voice extortion, Washington man",2026-03,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2026,12566,12566,12566,0
+aiid-152,152,,Pepper home robot subscription spend,2018,Japan,service_failure,other_machine_learning,cause,victim_or_press,yes,event,,counted,low,0,0,2018,0,11539,11539,11539
+aiid-1384,1384,,Deepfake Elton John online store scam in Ohio,2025-10,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,10600,10600,10600,0
+aiid-1142,1142,,Fake Elon Musk crypto scam on veteran,2025,United States,fraud_theft,generative,tool,inferred,unknown,event,,counted,high,0,0,2025,10000,10000,10000,0
+aiid-1485,1485,,Guelph MrBeast deepfake crypto scam,2026,Canada,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,9679,9679,9679,0
+aiid-1903,1903,,Dispatch data hack feeding funeral overcharging in Taoyuan,2026-04,Taiwan,cyber_intrusion,generative,tool,established,unknown,campaign,part,counted,medium,0,0,2026,9005,9005,9005,0
+aiid-1396,1396,,Betfair risk model rated a problem gambler low risk,2021,United Kingdom,wrong_decision,unknown,cause,established,no,event,,counted,low,1,0,2021,8171,8171,8171,0
+aiid-1820,1820,,Snowland Panama AI-image event refunds,2025-12,Panama,fraud_theft,generative,tool,inferred,no,campaign,part,stand_in,low,0,0,2025,7097,7097,7097,0
+aiid-509,509,,Deepfake video-call loan scams in Ho Chi Minh City,2023-03,Vietnam,fraud_theft,generative,tool,reported,unknown,many_cases,,counted,medium,0,0,2023,6663,6663,6663,0
+aiid-1588,1588,,Trafficked scam worker pays ransom in Myanmar compound,2025,India,fraud_theft,generative,tool,reported,no,event,,counted,low,0,0,2025,5737,5737,5737,0
+aiid-1505,1505,,"Cloned voice fake kidnapping, Martinez CA",2026-05,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2026,5220,5220,5220,0
+aiid-1772,1772,,BMW dealer honours chatbot buyback figure,2026-06,Canada,faulty_output,generative,cause,reported,unknown,event,,counted,low,0,0,2026,0,4952,4952,0
+aiid-1660,1660,,Deepfake immigration attorney scam on Bronx resident,2026-08,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2026,4659,4659,4659,0
+aiid-959,959,,Deepfake Prabowo financial aid scam,2025-01,Indonesia,fraud_theft,generative,tool,established,unknown,campaign,part,counted,medium,0,0,2025,3945,3945,3945,0
+aiid-923,923,,Deepfake Pierce Brosnan gallery scam,2023,United Kingdom,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2023,3940,3940,43338,0
+aiid-224,224,,WeChat Pay face check bypassed with GIFs,2020-07,China,cyber_intrusion,other_machine_learning,tool,reported,unknown,event,,counted,medium,0,0,2020,3605,3605,3605,0
+aiid-1765,1765,,Duplicate Claude subscription charge and support chatbot,2026,Canada,other,none,claimed_only,reported,no,event,,counted,low,0,0,2026,3383,3383,3383,0
+aiid-71,71,,Google self-driving car collides with a Mountain View bus,2016-02-14,United States,physical_damage,other_machine_learning,cause,established,yes,event,,counted,high,0,0,2016,2683,3353,4024,3353
+aiid-111,111,,Amazon Flex driver deactivated by automated rating,2020,United States,wrong_decision,unknown,cause,reported,unknown,event,,counted,low,0,0,2020,3327,3327,3327,3327
+aiid-289,289,,Delivery robot damages car bumper in Texas,2020-06,United States,physical_damage,other_machine_learning,cause,established,yes,event,,counted,high,0,0,2020,3234,3234,3234,3234
+aiid-1083,1083,,Texas homeowner tree pruning after aerial AI flag,2024,United States,wrong_decision,other_machine_learning,cause,reported,unknown,event,,counted,low,0,0,2024,3079,3079,3079,3079
+aiid-425,425,,State Farm slow roof claim,2021-06,United States,wrong_decision,other_machine_learning,cause,inferred,no,event,,counted,low,0,0,2021,0,2544,2544,2544
+aiid-1153,1153,,Deepfake Trump crypto giveaway livestream,2025-07,multiple,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,low,0,0,2025,2371,2371,2371,0
+aiid-1163,1163,,"Face-swap bypass of payment platform, Nanjing",2024,China,cyber_intrusion,generative,tool,established,yes,campaign,part,counted,high,0,0,2024,2281,2281,2281,0
+aiid-1634,1634,,Nonexistent cable car video trip,2025-06,Malaysia,other,generative,tool,reported,yes,event,,counted,low,0,0,2025,0,2101,2101,2101
+aiid-1566,1566,,"Cloned relative voice fraud, Indore",2025-11,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2025,2100,2100,2100,0
+aiid-1564,1564,,"Deepfake honey cure ad, buyer report",2025-10,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,2003,2003,2003,0
+aiid-1008,1008,,"Cloned daughter voice kidnapping scam, Colorado",2025-02,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,2000,2000,2000,0
+aiid-920,920,,Fake Trump gold coin scheme,2025-01,United States,fraud_theft,generative,tool,inferred,unknown,event,,counted,high,0,0,2025,1900,1900,1900,0
+aiid-1570,1570,,Fake Dubai crown prince video call scam,2026,Philippines,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2026,1681,1681,1681,0
+aiid-1001,1001,,AI crawlers bandwidth cost at Read the Docs,2025,United States,other,generative,cause,reported,yes,campaign,part,counted,low,0,0,2025,1500,1500,1500,1500
+aiid-1711,1711,,Deepfake Chief Minister WhatsApp aid scam in Bengaluru,2026-09,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,1153,1153,1153,0
+aiid-422,422,,Deepfake Bankman-Fried recovery scam,2022-11,multiple,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,low,0,0,2022,0,1107,1107,0
+aiid-1339,1339,,Voice clone cousin fraud on Indore play school owner,2026-01,India,fraud_theft,generative,tool,reported,unknown,event,,counted,high,0,0,2026,1081,1081,1081,0
+aiid-1053,1053,,Mumbai voice clone of son scam,2024-04,India,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2024,981,981,981,0
+aiid-1577,1577,,Tenth Circuit sanction in Amarsingh v. Frontier,2025-01,United States,faulty_output,generative,cause,established,yes,event,,stand_in,high,0,0,2025,967,967,967,967
+aiid-905,905,,Fake Princess Leonor advance-fee scam,2024,Guatemala,fraud_theft,generative,tool,victim_or_press,no,event,,counted,medium,0,0,2024,767,952,952,0
+aiid-1818,1818,,Danish tenant eviction after ChatGPT rent advice,2025-05,Denmark,faulty_output,generative,cause,victim_or_press,unknown,event,,counted,low,0,0,2025,839,839,839,839
+aiid-1187,1187,,Fake cruise hotline surfaced by AI Overview,2025,United States,fraud_theft,generative,tool,victim_or_press,no,event,,counted,medium,0,0,2025,0,768,768,0
+aiid-100,100,,French welfare software overpayment claim,2021,France,wrong_decision,fixed_rules,cause,reported,unknown,event,,counted,low,0,0,2021,0,762,762,0
+aiid-33,33,,Alexa late-night music leads police to break in,2017-11,Germany,other,other_machine_learning,cause,victim_or_press,yes,event,,counted,medium,0,0,2017,742,742,742,742
+aiid-1313,1313,,Claude vending machine at WSJ,2025-11,United States,agent_action,generative,cause,established,yes,event,,counted,low,0,0,2025,100,500,1000,0
+aiid-430,430,,Lawyer barred from Madison Square Garden concert by face match,2022-12,United States,wrong_decision,other_machine_learning,tool,established,unknown,event,,counted,low,0,0,2022,415,415,415,0
+aiid-1408,1408,,Fake Oprah deepfake ad sells supplements,2025-08,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,400,400,400,0
+aiid-1341,1341,,Deepfake doctor ad for lipedema cream,2025,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2025,300,300,300,0
+aiid-1122,1122,,Deepfake celebrity persona scam on Southampton man,2025,United Kingdom,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,263,263,263,0
+aiid-1527,1527,,Fake BBC Question Time investment ad victim,2026,United Kingdom,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,low,0,0,2026,255,255,255,0
+aiid-880,880,,Deepfake doctor ad sells supplement to Australian man,2024-12,Australia,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2024,230,230,230,0
+aiid-34,34,,Alexa dollhouse order in Dallas,2017-01,United States,agent_action,other_machine_learning,cause,victim_or_press,yes,event,,counted,low,0,0,2017,223,223,223,0
+aiid-1076,1076,,Deepfake doctor supplement ad billing,2025,Australia,fraud_theft,generative,tool,victim_or_press,unknown,campaign,part,counted,low,0,0,2025,193,193,193,0
+aiid-1102,1102,,Deepfake diabetes cure ad in New Zealand,2025-05,New Zealand,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,0,0,2025,186,186,186,0
+aiid-1636,1636,,AI travel advice sends tourist to a nonexistent canyon,2025-09,Peru,faulty_output,generative,cause,victim_or_press,yes,event,,counted,medium,0,0,2025,160,160,160,160
+aiid-1732,1732,,Fake OPay ad leads to drained account in Nigeria,2026,Nigeria,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,medium,0,0,2026,95,95,95,0
+aiid-639,639,air-canada-chatbot-2022,Air Canada chatbot bereavement fare error,2022-11,Canada,faulty_output,generative,cause,established,yes,event,,counted,high,0,0,2022,94,94,644,94
+aiid-1078,1078,,Kentucky teen sextorted with AI-generated images,2025-02,United States,fraud_theft,generative,tool,victim_or_press,unknown,event,,counted,high,1,0,2025,50,50,50,0
+aiid-1028,1028,,Operator agent buys eggs without approval,2025-02,United States,agent_action,generative,cause,established,yes,event,,counted,high,0,0,2025,0,31,31,0
+aiid-32,32,,Twins demand compensation over iPhone Face ID,2018-01,Russia,other,other_machine_learning,cause,reported,yes,event,,,high,0,0,2018,,,,
+aiid-45,45,,Google autocomplete defamation cases,2011,multiple,faulty_output,other_machine_learning,cause,established,yes,many_cases,,,low,0,0,2011,,,,
+aiid-50,50,,The DAO smart contract exploit,2016-06-17,multiple,cyber_intrusion,none,claimed_only,established,no,event,,counted,medium,0,0,2016,0,0,93897303,0
+aiid-74,74;288;439;515;630;815;896;1416,,Wrongful arrests from face recognition: known US cases,2019-02,United States,wrong_decision,other_machine_learning,cause,established,unknown,many_cases,,,low,0,0,2019,,,,
+aiid-93,93,,Meta civil penalty over discriminatory housing ad delivery,2022-06,United States,wrong_decision,other_machine_learning,cause,established,yes,event,,,high,0,0,2022,,,,
+aiid-94,94,,Deliveroo rider ranking ruling,2020-12,Italy,wrong_decision,other_machine_learning,cause,established,yes,event,,,medium,0,0,2020,,,,
+aiid-106,106,,Luda chatbot data privacy fine,2021-04,South Korea,ip_privacy,other_machine_learning,cause,established,yes,event,,,high,0,0,2021,,,,
+aiid-122,122,,Facebook tag suggestions biometric settlement,2015-06,United States,ip_privacy,other_machine_learning,cause,established,yes,event,,,high,0,0,2015,,,,
+aiid-169,169,,Facebook and anti-Rohingya violence in Myanmar,2012,Myanmar,other,other_machine_learning,cause,reported,unknown,many_cases,,,medium,0,0,2012,,,,
+aiid-171,171,,Bath traffic camera misread shirt as plate,2021-06,United Kingdom,wrong_decision,other_machine_learning,cause,reported,yes,event,,,high,0,0,2021,,,,
+aiid-191,191,,Naver search manipulation fine,2020-10,South Korea,other,other_machine_learning,cause,established,yes,event,,,high,0,0,2020,,,,
+aiid-194,194,,Australian telco dispatch bot over-sent technicians,2018,Australia,agent_action,fixed_rules,cause,reported,yes,event,,,low,0,0,2018,,,,
+aiid-195,195,,Pasco County predictive policing fines on families,2015-09,United States,wrong_decision,other_machine_learning,cause,reported,unknown,campaign,,,medium,0,0,2015,,,,
+aiid-196,196,,Pakistani ID authority fined for blocking a woman's card,2019,Pakistan,wrong_decision,unknown,cause,inferred,unknown,event,,,low,0,0,2019,,,,
+aiid-212,212,,XPeng fined for in-store face capture,2021-01,China,ip_privacy,other_machine_learning,cause,established,yes,event,,,high,0,0,2021,,,,
+aiid-231,231,,"Tesla road sweeper crash death, Handan",2016-01-20,China,physical_damage,other_machine_learning,cause,inferred,unknown,event,,,high,1,0,2016,,,,
+aiid-254,254,,Google Photos face grouping biometric settlement,2015,United States,ip_privacy,other_machine_learning,cause,established,yes,campaign,,,medium,0,0,2015,,,,
+aiid-267,267,,French privacy fine against Clearview AI,2022-10,France,ip_privacy,other_machine_learning,tool,established,yes,event,,,medium,0,0,2022,,,,
+aiid-272,272,,Grab Indonesia driver favouritism fine,2020-07,Indonesia,wrong_decision,other_machine_learning,cause,established,unknown,event,,,high,0,0,2020,,,,
+aiid-284,284,,Facebook removal of nude artwork lawsuit,2016,France,ip_privacy,other_machine_learning,cause,reported,yes,event,,,low,0,0,2016,,,,
+aiid-295,295,,Student sues Apple over alleged face-match arrest,2019-04,United States,wrong_decision,other_machine_learning,cause,inferred,unknown,event,,,high,0,0,2019,,,,
+aiid-360,360,,McDonald's voice drive-thru biometric lawsuit,2021,United States,ip_privacy,other_machine_learning,cause,reported,yes,event,,,medium,0,0,2021,,,,
+aiid-370,370,,EU fines Google over shopping comparison ranking,2017-06,multiple,other,other_machine_learning,cause,established,yes,event,,,high,0,0,2017,,,,
+aiid-421,421,,Artists sue over Stable Diffusion training,2022,multiple,ip_privacy,generative,tool,established,yes,many_cases,,,medium,0,0,2022,,,,
+aiid-451,451,,Stable Diffusion training on copyrighted images,2022,multiple,ip_privacy,generative,cause,reported,yes,campaign,,,low,0,0,2022,,,,
+aiid-467,467,,Bard promo error and Alphabet share fall,2023-02-08,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2023,,,,
+aiid-471,471,,Meta Ethiopia hate speech lawsuit,2019-06,Ethiopia,other,other_machine_learning,cause,reported,unknown,many_cases,,,low,1,0,2019,,,,
+aiid-525,525,,Tesla Autopilot crash verdict for Tesla,2019-07,United States,physical_damage,other_machine_learning,cause,reported,no,event,,,medium,0,0,2019,,,,
+aiid-534,534,,Ohio investor lawsuit against Meta over algorithm disclosures,2021-11,United States,other,other_machine_learning,cause,inferred,unknown,event,,,high,0,0,2021,,,,
+aiid-537,537,,Fake kidnapping ransom call with cloned voice,2023-04,United States,fraud_theft,generative,tool,inferred,unknown,event,,,high,0,0,2023,,,,
+aiid-541,541,,Mata v. Avianca fake case citations sanction,2023-06,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2023,,,,
+aiid-556,556,,FTC action on Alexa children recordings,2023-05,United States,ip_privacy,generative,cause,established,yes,event,,,medium,0,0,2023,,,,
+aiid-586,586,,FTC order against Edmodo,2023-05,United States,ip_privacy,generative,cause,established,no,event,,,medium,0,0,2023,,,,
+aiid-605,605,,Psychiatrist used AI to make abuse images,2021-08,United States,other,other_machine_learning,tool,established,yes,event,,,high,0,0,2021,,,,
+aiid-628,628,,Fake Biden robocall in New Hampshire primary,2024-01,United States,other,generative,tool,established,unknown,event,,,medium,0,0,2024,,,,
+aiid-653,653,,"SEC AI-washing penalties (Delphia, Global Predictions)",2019,United States,other,none,claimed_only,established,no,many_cases,,,high,0,0,2019,,,,
+aiid-746,746,,Volkswagen automatic braking settlement,2024-01,United States,service_failure,generative,cause,inferred,yes,campaign,,,low,0,0,2024,,,,
+aiid-781,781,,Dutch data protection fine against Clearview AI,2024-09,Netherlands,ip_privacy,other_machine_learning,cause,established,yes,event,,,high,0,0,2024,,,,
+aiid-787,787,,OnlyFake AI fake ID site forfeiture,2024,multiple,other,generative,tool,established,unknown,campaign,,,high,0,0,2024,,,,
+aiid-834,834,,China AI crime cases round-up,2022,China,fraud_theft,generative,tool,established,unknown,many_cases,,,low,0,0,2022,,,,
+aiid-851,851,,Deepfake police chief payment demand,2024-10,United States,fraud_theft,generative,tool,established,unknown,campaign,,,medium,0,0,2024,,,,
+aiid-858,858,,Deepfake lot sale attempt in Hallandale Beach,2024-09,United States,fraud_theft,generative,tool,reported,unknown,event,,,high,0,0,2024,,,,
+aiid-860,860,,Dutch camera wrongly fines motorist,2023-11,Netherlands,wrong_decision,other_machine_learning,cause,reported,yes,event,,,medium,0,0,2023,,,,
+aiid-876,876,,Deepfake immigration lawyer payment request,2024-11,Canada,fraud_theft,generative,tool,reported,unknown,event,,,medium,0,0,2024,,,,
+aiid-910,910,,Phishing email posing as a Maine town planning office,2025-01,United States,fraud_theft,generative,tool,inferred,no,event,,,high,0,0,2025,,,,
+aiid-925,925,,Wrongful parking charges from plate cameras in Christchurch,2024-10,New Zealand,wrong_decision,other_machine_learning,cause,reported,yes,campaign,,,low,0,0,2024,,,,
+aiid-926,926,,Meloni deepfake pornography damages claim,2020,Italy,other,other_machine_learning,tool,reported,yes,event,,,medium,0,0,2020,,,,
+aiid-960,960,,Fake citation fines in Walmart hoverboard case,2025-02,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2025,,,,
+aiid-1037,1037,,Fraud attempts Microsoft says it blocked,2024-04,multiple,fraud_theft,generative,tool,inferred,no,annual_aggregate,,,low,0,0,2024,,,,
+aiid-1071,1071,,Northeastern student tuition refund request,2025,United States,other,generative,tool,established,yes,event,,,high,0,0,2025,,,,
+aiid-1118,1118,,North Korean remote IT worker fraud,2018-04,United States,fraud_theft,generative,tool,reported,no,many_cases,,,low,0,0,2018,,,,
+aiid-1145,1145,,MyPillow lawyers fined for AI citations,2025-02,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2025,,,,
+aiid-1161,1161,,Airbnb damage claim with altered photos,2025,United States,fraud_theft,generative,tool,inferred,unknown,event,,,medium,0,0,2025,,,,
+aiid-1222,1222,,Hello Digit savings algorithm overdrafts,2022-08,United States,wrong_decision,unknown,cause,established,yes,many_cases,,,medium,0,0,2022,,,,
+aiid-1224,1224,,Brazil deepfake celebrity ad scheme (Gisele Bundchen),2024-08,Brazil,fraud_theft,generative,tool,established,unknown,campaign,,,low,0,0,2024,,,,
+aiid-1229,1229,,eSafety penalty for deepfake images,2023,Australia,other,generative,tool,established,yes,event,,,high,0,0,2023,,,,
+aiid-1241,1241,,"AI video sextortion demand, Malaysia",2025-10,Malaysia,fraud_theft,generative,tool,reported,unknown,event,,,medium,0,0,2025,,,,
+aiid-1247,1247,,Starbuck defamation suit against Meta,2025,United States,faulty_output,generative,cause,reported,yes,event,,,high,0,0,2025,,,,
+aiid-1248,1248,,Starbuck v. Google defamation suit,2025-10,United States,faulty_output,generative,cause,reported,yes,event,,,high,0,0,2025,,,,
+aiid-1280,1280,,Phantom Hacker scam scheme,2023,United States,fraud_theft,generative,tool,inferred,no,annual_aggregate,,,low,0,0,2023,,,,
+aiid-1292,1292,,Glasgow deepfake nude fine,2024-02,United Kingdom,other,generative,tool,established,yes,event,,,high,0,0,2024,,,,
+aiid-1297,1297,,Jury award over promotion of deepfake of Megan Thee Stallion,2025-12,United States,other,generative,tool,established,yes,event,,,high,0,0,2025,,,,
+aiid-1321,1321,,Shilpa Shetty petition over deepfakes,2025-11,India,other,generative,tool,inferred,yes,event,,,high,0,0,2025,,,,
+aiid-1327,1327,,Deepfake romance crypto scam on US or unnamed investor,2025,multiple,fraud_theft,generative,tool,reported,unknown,event,,,medium,0,0,2025,,,,
+aiid-1329,1329,,"Grok sexualised images, xAI suit against complainant",2026-01,United States,ip_privacy,generative,cause,reported,yes,event,,,medium,0,0,2026,,,,
+aiid-1402,1402,,Humanities grants cancelled with ChatGPT,2025-04,United States,wrong_decision,generative,tool,established,no,event,,,low,0,0,2025,,,,
+aiid-1407,1407,,Grammarly Expert Review class action,2025-08,United States,ip_privacy,generative,cause,established,yes,campaign,,,high,0,0,2025,,,,
+aiid-1415,1415,,Nippon Life suit over ChatGPT legal help,2026-03,United States,faulty_output,generative,cause,reported,unknown,event,,,low,0,0,2026,,,,
+aiid-1423,1423,,KPMG Australia partner fined for AI exam cheating,2025-08,Australia,other,generative,tool,established,yes,event,,,high,0,0,2025,,,,
+aiid-1447,1447,,Sixth Circuit sanctions in Whiting v. City of Athens,2026-03,United States,faulty_output,generative,cause,inferred,unknown,event,,,high,0,0,2026,,,,
+aiid-1449,1449,,Krafton and Unknown Worlds earnout dispute,2025-07-01,United States,faulty_output,generative,tool,established,no,event,,,medium,0,0,2025,,,,
+aiid-1453,1453,,Fifth Circuit sanction in Fletcher v. Experian,2026-02,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2026,,,,
+aiid-1477,1477,,"Fake missing puppy surgery scam in St. Petersburg, Florida",2026-01,United States,fraud_theft,generative,tool,reported,unknown,event,,,high,0,0,2026,,,,
+aiid-1478,1478,,AI dog photo vet payment attempt,2026-04,United States,fraud_theft,generative,tool,reported,unknown,event,,,high,0,0,2026,,,,
+aiid-1489,1489,,Pirkkala school stabbing compensation order,2025-05-20,Finland,other,generative,tool,reported,no,event,,,low,0,3,2025,,,,
+aiid-1533,1533,,Withers v. City of Aberdeen lawyer sanctions,2026-06,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2026,,,,
+aiid-1571,1571,,Ninth Circuit sanctions in LNU v. Blanche,2025-10,United States,faulty_output,generative,cause,inferred,unknown,event,,,high,0,0,2025,,,,
+aiid-1576,1576,,Lawyers fined over AI citations in Lexos v. Overstock,2025-07,United States,faulty_output,generative,cause,established,yes,event,,,medium,0,0,2025,,,,
+aiid-1592,1592,,Catfishing damages with AI images,2021,United Kingdom,other,other_machine_learning,tool,established,no,event,,,high,0,0,2021,,,,
+aiid-1617,1617,,Motive dashcam biometric lawsuit,2020,United States,ip_privacy,other_machine_learning,cause,reported,yes,campaign,,,medium,0,0,2020,,,,
+aiid-1623,1623,,Lancaster Country Day deepfake lawsuit,2023-11,United States,ip_privacy,generative,tool,established,yes,campaign,,,high,0,0,2023,,,,
+aiid-1631,1631,,Vet hospital suit over AI cytology result,2025-10,United States,faulty_output,generative,cause,reported,unknown,event,,,low,0,0,2025,,,,
+aiid-1650,1650,,Otter.ai recording consent lawsuit,2025-02,United States,ip_privacy,generative,cause,reported,yes,event,,,high,0,0,2025,,,,
+aiid-1652,1652,,Granola notetaker recording lawsuit,2025,United States,ip_privacy,generative,cause,reported,yes,event,,,low,0,0,2025,,,,
+aiid-1655,1655,,Record label and artist suits against Suno,2024-06,United States,ip_privacy,generative,cause,established,yes,many_cases,,,low,0,0,2024,,,,
+aiid-1656,1656,,Record labels v. Udio training claims,2024,United States,ip_privacy,generative,cause,established,yes,event,,,medium,0,0,2024,,,,
+aiid-1657,1657,,Music publishers lyrics lawsuits against Anthropic,2023,United States,ip_privacy,generative,cause,inferred,yes,event,,,high,0,0,2023,,,,
+aiid-1661,1661,,Aurora ransomware operator using Cursor Agent,2026-04,multiple,cyber_intrusion,generative,tool,established,unknown,campaign,,,low,0,0,2026,,,,
+aiid-1662,1662,,Chaac Pizza Northeast v. Pizza Hut Dragontail claim,2024,United States,service_failure,generative,cause,reported,unknown,event,,,high,0,0,2024,,,,
+aiid-1667,1667,,Minnesota lawyer fined for AI citations,2025-08,United States,faulty_output,generative,cause,established,yes,event,,,high,0,0,2025,,,,
+aiid-1679,1679,,Lyft driver AI image damage fee,2026-05,United States,fraud_theft,generative,tool,established,unknown,event,,counted,high,0,0,2026,0,0,0,0
+aiid-1709,1709,,DataOne fined for unpermitted generators,2026-07,United States,other,none,claimed_only,established,no,event,,,high,0,0,2026,,,,
+aiid-1717,1717,,Toledo motorist stopped at gunpoint after plate misread,2024-04,United States,wrong_decision,other_machine_learning,cause,established,yes,event,,,medium,0,0,2024,,,,
+aiid-1722,1722,,AI sextortion demand on Canada-based victim,2026-09,Canada,fraud_theft,generative,tool,reported,yes,event,,,medium,0,0,2026,,,,
+aiid-1733,1733,,Estonian plaintiffs fined for AI-invented research,2026-06,Estonia,faulty_output,generative,cause,established,yes,event,,,high,0,0,2026,,,,
+aiid-1756,1756,,Sixt AI scanner bills renter for old damage,2025-09-24,United Kingdom,wrong_decision,other_machine_learning,cause,reported,yes,event,,,high,0,0,2025,,,,
+aiid-1780,1780,,Hungarian fine for Budapest Bank call emotion analysis,2017-05,Hungary,ip_privacy,other_machine_learning,cause,established,yes,event,,,medium,0,0,2017,,,,
+aiid-1811,1811,,San Diego mistaken arrests after plate reader image,2025-11,United States,wrong_decision,other_machine_learning,cause,reported,unknown,event,,,low,0,0,2025,,,,
+aiid-1813,1813,,Wasted costs order in a London housing case,2025-06,United Kingdom,faulty_output,none,claimed_only,inferred,unknown,event,,,high,0,0,2025,,,,
+aiid-1842,1842,,Gomo chatbot wrong roaming advice,2025,Switzerland,faulty_output,generative,cause,established,yes,event,,counted,medium,0,0,2025,0,0,53,0
+aiid-1844,1844,,Hamburg fine for automated card refusals,2025-09,Germany,wrong_decision,other_machine_learning,cause,established,yes,event,,,high,0,0,2025,,,,
+aiid-1845,1845,,Valencian International University facial recognition fine,2022-12,Spain,ip_privacy,other_machine_learning,cause,established,yes,event,,,medium,0,0,2022,,,,
+aiid-1864,1864,,Brazil wrongful arrest damages claim,2020-10,Brazil,wrong_decision,other_machine_learning,cause,reported,unknown,event,,,medium,0,0,2020,,,,
+aiid-1867,1867,,Italian privacy fine on Character.ai,2026-07,Italy,ip_privacy,generative,cause,established,yes,event,,,high,0,0,2026,,,,
+aiid-1873,1873,,Civil penalty for AI-generated job ads excluding protected workers,2025-12,United States,faulty_output,generative,cause,established,unknown,event,,,high,0,0,2025,,,,
+aiid-1881,1881,,Miaoli AI funeral photo romance scam attempt,2026-12,Taiwan,fraud_theft,generative,tool,reported,unknown,event,,,high,0,0,2026,,,,
+aiid-1883,1883,,Fake invoice with hidden prompt for AI email assistants,2026-10,United States,fraud_theft,generative,tool,established,no,campaign,,,medium,0,0,2026,,,,
+aiid-1904,1904,,Anubis ransom demand on Cameron hospital,2026-06,United States,cyber_intrusion,generative,tool,reported,no,event,,,high,0,0,2026,,,,
+other-amazon-shop-outage-after-wrong-ai-advice-2026,,,Amazon shop outage after wrong AI advice,2026-03-02,multiple,service_failure,generative,cause,reported,unknown,event,,,low,0,0,2026,,,,
+other-apple-car-project-cancelled-2024,,,Apple car project cancelled,2024-02-27,United States,venture_closure,other_machine_learning,cause,inferred,unknown,event,,,low,0,0,2024,,,,
+other-facestealer-fake-video-call-thefts-by-north-2025,,,FaceStealer fake video-call thefts by North Korean groups,2025-05,multiple,cyber_intrusion,generative,tool,established,no,campaign,,,medium,0,0,2025,,,,
+other-fake-crypto-investment-platforms-network-eur-2023,,,Fake crypto investment platforms network (Europol),2023,multiple,fraud_theft,generative,tool,inferred,no,campaign,,,low,0,0,2023,,,,
+other-hospital-billing-inflated-by-ai-coding-tools-2023,,,Hospital billing inflated by AI coding tools (insurer claim),2023,United States,other,unknown,tool,inferred,unknown,annual_aggregate,,,low,0,0,2023,,,,

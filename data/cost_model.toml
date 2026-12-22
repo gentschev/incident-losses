@@ -24,8 +24,9 @@ healthy_life_years_per_death = 33.6
 value_per_life_year = { low = 62000, central = 150000, high = 422000 }
 
 [injury]
-# Per serious (hospitalised or disabling) injury.
-#   low      $0.17M  National Safety Council 2024 economic cost of a disabling injury
+# Per serious (hospitalised or disabling) injury. Stands for lost health only: medical bills and
+# lost work are components of the loss, so they are not repeated here.
+#   low      $0.17M  8% of the low value of a death
 #   central  $0.40M  8% of the central value of a death
 #   high     $1.50M  10.5% of the DOT value of a statistical life (its factor for "serious", AIS 3)
-value_per_serious_injury = { low = 174000, central = 400000, high = 1490000 }
+value_per_serious_injury = { low = 167000, central = 400000, high = 1490000 }

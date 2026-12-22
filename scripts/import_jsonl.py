@@ -10,13 +10,13 @@ See docs/schema.md.
 import json, sys
 from common import *
 
-INC = ("id name category subcategory unit start_date end_date place cause record_type summary "
+INC = ("id name category subcategory unit start_date end_date place cause natural_trigger record_type summary "
        "deaths_low deaths_central deaths_high deaths_basis life_years_per_death "
        "serious_injuries_low serious_injuries_central serious_injuries_high serious_injuries_basis "
        "confidence ai_relevance notes").split()
 EST = ("incident_id source_name source_type published_year kind amount_low amount amount_high currency price_year "
-       "scope_note includes_mortality_value mortality_value_per_death quote read url").split()
-COM = "incident_id component nature low central high currency price_year basis".split()
+       "scope_note independent includes_mortality_value mortality_value_per_death quote read url").split()
+COM = "incident_id component nature society_share origin low central high currency price_year basis".split()
 
 
 def clean(v):
@@ -36,7 +36,7 @@ def flatten(r):
     if not row["unit"]:
         row["unit"] = "annual_aggregate" if "aggregate" in str(r.get("subcategory", "")).lower() else "event"
     est = [{"incident_id": r["id"], **e} for e in r.get("estimates", [])]
-    com = [{"incident_id": r["id"], "nature": "transfer" if c["component"] == "victim_financial_loss" else "resource", **c} for c in r.get("components", [])]
+    com = [{"incident_id": r["id"], **c} for c in r.get("components", [])]      # nature, society_share and origin must be given: validate.py checks
     return row, est, com
 
 
