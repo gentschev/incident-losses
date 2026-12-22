@@ -12,7 +12,7 @@ Four things are often reported as losses and are not counted here. They are stor
 | Reported figure | Why it is left out |
 |---|---|
 | Fines and penalties | A transfer from the company to the state |
-| Settlements and compensation | A transfer to victims, who already bore the harm. Used as a stand-in only where no direct measure of the harm exists, and the `basis` says so |
+| Settlements and compensation | A transfer to victims, who already bore the harm. Payments for deaths and injuries are kept in their own component and never counted. Other payments are used as a stand-in only where no direct measure of the harm exists, and the `basis` says so |
 | Fall in market value | Reflects expected future payments and sentiment, and often reverses |
 | Spending on prevention | A choice made to avoid losses. Kept in its own tables |
 
@@ -44,8 +44,9 @@ number (`life_years_per_death`).
 | Central | $150,000 | $5.0M | The usual upper threshold for judging medical spending in the US |
 | High | $422,000 | $14.2M | US Department of Transportation 2025 value of a statistical life |
 
-Where compensation for deaths stands in for a loss (component `death_injury_compensation`), our value
-replaces it when lives are priced. The two are never added.
+Payments for deaths and injuries (component `death_injury_compensation`) are never part of the loss. They are shown beside it in
+`death_injury_compensation_*`, for comparison with our value. This matters most for aircraft: insurers report a crash as hull plus
+liability, and most of the liability is payment for deaths. Counting it would price lives in crashes and nowhere else.
 
 ### Has the official value of a life been inflated?
 

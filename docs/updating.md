@@ -13,9 +13,23 @@
 - Take a published total apart before believing it. Find what it adds up, whether it prices lives and at how much, and what remains without them.
 - Build our total from parts that do not overlap. If a part is an assumption, say so in `basis`.
 - Leave out fines, settlements and market value, unless a payment is the only evidence of the harm.
+- Split insured liability. The part that pays for deaths and injuries goes in `death_injury_compensation`, which is not counted.
 - Give the loss net of money recovered, and put the gross figure in `notes`.
 - One root cause is one record. Yearly totals are `annual_aggregate` and never enter the rates.
 - If no loss figure exists, leave the components empty. Blank means unknown.
+
+## AI losses
+
+The three files in `data/ai/` are kept apart from the main tables. [ai-losses.md](ai-losses.md) explains the fields and the counting rules.
+
+1. Download a new snapshot from the [AI Incident Database](https://incidentdatabase.ai/research/snapshots/). Take the incidents with a number above the highest one in `aiid_screen.csv`.
+2. Read the reports on each and give it one of the results used in `aiid_screen.csv`. If it has an amount, add a row to `ai_losses.csv` and one row per published amount, with its quote, to `ai_loss_amounts.csv`.
+3. Search separately for losses of $10M or more. The database misses many of them.
+4. If a new report adds an amount to an older incident, change its screening result as well.
+5. Leave private people's names out of quotes: write `[name]`.
+6. `python3 scripts/validate.py && python3 scripts/ai_losses.py`, then update the counts in `ai-losses.md` and the README.
+
+A loss of $100M or more should also become a record in the main tables, joined by `incident_id`.
 
 ## Regular review
 

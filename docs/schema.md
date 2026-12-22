@@ -28,7 +28,7 @@ Our own build-up of each loss. Rows for one incident do not overlap and are adde
 | Column | Meaning |
 |---|---|
 | `component` | property_damage, business_interruption, output_loss, response_cleanup, health_care, victim_financial_loss, environmental_damage, legal_admin, relocation, other_loss |
-| | `death_injury_compensation`: payment standing in for deaths and injuries; dropped when lives are priced |
+| | `death_injury_compensation`: payments for deaths and injuries; reported beside the loss, never in it |
 | | `induced_response`: cost of a later safety decision; reported beside the loss, never in it |
 | `nature` | resource: society is poorer. transfer: somebody else gained, as in theft. mixed |
 | `low`, `central`, `high` | Amounts in `currency` at `price_year` prices |

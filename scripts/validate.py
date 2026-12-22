@@ -4,6 +4,7 @@
 """
 import re, sys
 from common import *
+from ai_losses import check as check_ai
 
 
 def main():
@@ -58,6 +59,10 @@ def main():
         if not c["basis"]: errs.append(f"{i}: {c['component']} without basis")
         try: prices.to_target(1.0, c["currency"], c["price_year"])
         except (KeyError, ValueError) as x: errs.append(f"{i}: component {c['component']}: {x}")
+    ai = [read_csv(DATA / "ai" / f) for f in ("ai_losses.csv", "ai_loss_amounts.csv", "aiid_screen.csv")]
+    errs += check_ai(*ai)
+    errs += [f"{r['loss_id']}: unknown incident_id {r['incident_id']}" for r in ai[0] if r["incident_id"] and r["incident_id"] not in {i["id"] for i in inc}]
+    print(f"{len(ai[0])} AI losses, {len(ai[1])} published AI amounts, {len(ai[2])} AIID entries screened")
     print(f"{len(inc)} incidents, {len(est)} external estimates, {len(comp)} components, {len(errs)} problems")
     print("\n".join(errs[:200]))
     return 1 if errs else 0

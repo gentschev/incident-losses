@@ -2,9 +2,12 @@
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from common import Prices, load_model
+from common import DATA, Prices, load_model, read_csv
+from ai_losses import check as check_ai, counted
 from build import losses
 from tail import alpha_mle, poisson_ci
+
+AI_TABLES = [read_csv(DATA / "ai" / f) for f in ("ai_losses.csv", "ai_loss_amounts.csv", "aiid_screen.csv")]
 
 
 def inc(**k):
@@ -32,10 +35,14 @@ class Model(unittest.TestCase):
         self.assertAlmostEqual(r["economic_central"], 1e6)
         self.assertAlmostEqual(r["total_central"], 1e6 + 10 * 33.6 * 150000)
 
-    def test_own_value_replaces_compensation(self):
+    def test_payment_for_deaths_is_never_in_the_loss(self):
         r = losses([inc(deaths_central="1")], [comp("property_damage", 1e6), comp("death_injury_compensation", 9e6)])[0]
-        self.assertAlmostEqual(r["economic_central"], 10e6)
+        self.assertAlmostEqual(r["economic_central"], 1e6)
+        self.assertAlmostEqual(r["death_injury_compensation_central"], 9e6)
         self.assertAlmostEqual(r["total_central"], 1e6 + 33.6 * 150000)
+
+    def test_only_a_payment_for_deaths_means_loss_unknown(self):
+        self.assertIsNone(losses([inc(deaths_central="1")], [comp("death_injury_compensation", 9e6)])[0]["economic_central"])
 
     def test_induced_response_is_not_a_loss(self):
         r = losses([inc()], [comp("property_damage", 1e6), comp("induced_response", 5e9)])[0]
@@ -58,6 +65,19 @@ class Model(unittest.TestCase):
         xs = [(i / 1000) ** (-1 / 1.2) for i in range(1, 1000)]
         self.assertAlmostEqual(alpha_mle(xs, 1.0)["alpha"], 1.2, delta=.03)
         self.assertAlmostEqual(poisson_ci(0)[1], 2.996, delta=.01)
+
+    def test_ai_table_is_consistent(self):
+        self.assertEqual(check_ai(*AI_TABLES), [])
+
+    def test_ai_table_catches_a_missing_quote(self):
+        L, A, S = AI_TABLES
+        self.assertTrue(check_ai(L, [{**A[0], "quote": ""}] + A[1:], S))
+
+    def test_ai_counts_leave_out_models_ventures_and_rules(self):
+        base = {"loss_central_2025usd": 5e6, "unit": "event", "loss_evidence": "counted", "loss_type": "fraud_theft", "ai_role": "tool", "ai_evidence": "reported", "technology": "generative"}
+        self.assertTrue(counted(base))
+        for k, v in (("loss_evidence", "modelled"), ("loss_type", "venture_closure"), ("technology", "fixed_rules"), ("ai_role", "claimed_only"), ("ai_evidence", "inferred"), ("unit", "annual_aggregate"), ("loss_central_2025usd", None)):
+            self.assertFalse(counted({**base, k: v}), k)
 
 
 if __name__ == "__main__":

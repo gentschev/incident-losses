@@ -4,7 +4,7 @@ What large incidents have cost, on one consistent basis: cyberattacks, software 
 nuclear accidents, financial crises, fraud, epidemics, harmful products and terrorism. It was compiled as a reference for estimating
 losses from AI incidents, which have little history of their own.
 
-Version 1, December 2026: **423 records, 778 published loss figures with quotes and links, and our own build-up of each loss** in 2025 US dollars.
+Version 1.1, December 2026: **430 records, 903 published loss figures with quotes and links, and our own build-up of each loss** in 2025 US dollars.
 
 - Published totals are stored as published and never used directly. Each is compared with a total built from its parts.
 - Deaths are counted separately. No price on lives is hidden inside a loss figure; one adjustable model prices them.
@@ -19,7 +19,7 @@ Version 1, December 2026: **423 records, 778 published loss figures with quotes 
 
 | | $1B or more | $10B or more | $100B or more | $1T or more |
 |---|---|---|---|---|
-| Accidents, failures and attacks | 67 (2.6 a year) | 13 (1 every 2 years) | 2 (1 every 13 years) | 0 |
+| Accidents, failures and attacks | 63 (2.4 a year) | 13 (1 every 2 years) | 2 (1 every 13 years) | 0 |
 | Fraud, misconduct and harmful products | 31 (1.2 a year) | 7 (1 every 4 years) | 0 | 0 |
 | Financial crises and trading failures | 26 (1 a year) | 22 (1 every 1.2 years) | 6 (1 every 4 years) | 1 |
 | Epidemics | 11 (1 every 2.4 years) | 4 (1 every 6.5 years) | 1 | 1 |
@@ -27,7 +27,7 @@ Version 1, December 2026: **423 records, 778 published loss figures with quotes 
 Counts of $1B to $10B are a floor, because smaller incidents are easier to miss.
 
 **The tail is heavy.** Above $10B, each tenfold increase in size makes an accident, attack, fraud or product harm roughly nine times rarer
-(Pareto exponent 0.96, 90% interval 0.73 to 1.31, 20 incidents). Outside lists that are close to complete give
+(Pareto exponent 0.96, 90% interval 0.72 to 1.32, 20 incidents). Outside lists that are close to complete give
 similar exponents: 0.99 for US weather disasters, 1.18 for natural disasters worldwide, 0.80 for nuclear accidents, 1.0 for cryptocurrency thefts. At an exponent near 1 the
 average loss depends mostly on the largest event that can happen, so a past average says little about the future.
 
@@ -39,18 +39,48 @@ everything recorded since 2000. No single accident or attack passed $200B on our
 
 **Cyber is smaller than its reputation.** The largest cyberattack is NotPetya at $6.3B ($1.8B to $15.3B). No cyber or software incident reaches $10B.
 
-**No AI incident reaches $1B.** The largest loss tied to one automated decision system is Zillow's house-buying programme, about
-$0.5B, which was a conventional pricing model. US victims reported $0.9B of AI-related fraud to the FBI in 2025, spread over 22,364 complaints.
-The Binance theft of October 2026 ($3.3B after recoveries) is recorded as cyber. The attackers used an internal AI tool in one step of the intrusion.
+**No AI incident of $1B or more was mainly caused by AI.** Two that large involved it: the Dutch childcare benefits scandal ($8.9B), where a model chose which families to check, and the
+Binance theft of October 2026 ($3.3B after recoveries), where attackers used an internal AI tool in one step. The largest loss from an AI system's own error is Zillow's house-buying model, about $0.5B.
 
 ![The largest losses](output/charts/largest.png)
+
+## Where familiar incidents fall
+
+Rank is among the 94 accidents, attacks, frauds and harmful products of $1B or more that started in 2000 to 2025. Deaths are not priced in the loss.
+
+| Incident | Loss | Rank |
+|---|---|---|
+| Texas blackout, 2021 | $33.3B | 7 |
+| US and Canada blackout, 2003 | $11.2B | 20 |
+| CrowdStrike outage, 2024 | $8.2B | 24 |
+| NotPetya cyberattack, 2017 | $6.3B | 30 |
+| National blackout of about a day (Italy 2003, Spain and Portugal 2025, Türkiye 2015, Chile 2025) | $0.5B to $1.3B | 85 or below |
+| Costliest single airliner crash in the set (Pan Am 103, 1988) | $0.7B | below $1B |
+| Typical airliner crash with 100 or more deaths (median of five drawn at even steps from a list of 46) | $36M | below $1B |
+
+Airliner crashes look much larger in insurance figures, because most of the insured amount is payment for deaths. With lives priced at $5.0M, the typical crash is about $0.7B.
+The two Boeing 737 MAX crashes cost about $0.2B; the grounding that followed cost about $25B and is recorded separately as a response.
+
+## Losses in AI incidents
+
+[docs/ai-losses.md](docs/ai-losses.md) covers AI in detail. We read the reports behind all 1,899 entries in the [AI Incident Database](https://incidentdatabase.ai), which holds no loss amounts, and searched for large losses it does not list.
+
+| | Losses |
+|---|---|
+| Single losses with an amount, where AI use is more than a suspicion | 140 |
+| $1M or more | 36 |
+| $10M or more | 22 |
+| $100M or more | 7 |
+| $1B or more | 2 |
+
+Only 9% of the database's incidents have a known loss amount. Each loss in `data/ai/` says what the AI did, how well that is supported, and whether about the same loss was likely without it.
 
 ## Published figures against ours
 
 ![Published totals against ours](output/charts/external_vs_ours.png)
 
-For incidents of $100M or more there are 143 published total-cost figures. The median is 1.4 times our total, and 1.8 times when the figure
-contains a price on lives. The spread matters more than the median: 24 of the 143 are more than ten times ours.
+For incidents of $100M or more there are 147 published total-cost figures. The median is 1.4 times our total, and 1.8 times when the figure
+contains a price on lives. The spread matters more than the median: 25 of the 147 are more than ten times ours.
 Common reasons:
 
 | Reason | Example |
@@ -63,7 +93,7 @@ Common reasons:
 | Broad output multipliers | Texas blackout 2021: $80B to $130B published, about $28B here in the same dollars |
 
 [docs/method.md](docs/method.md) has the cost model, including why the central value of an average adult death is $5.0M when the US Department of Transportation uses $14.2M.
-Every total is given at $2.1M, $5.0M and $14.2M. The choice adds up to 23 incidents to the $1B count and hardly changes the shape of the tail.
+Every total is given at $2.1M, $5.0M and $14.2M. The choice adds up to 35 incidents to the $1B count and hardly changes the shape of the tail.
 
 ## Feared events and prevention
 
@@ -75,24 +105,25 @@ or a wrong forecast explains the gap.
 - **Coverage.** The aim is every incident of $1B or more since 2000 and $10B or more since 1970. It is not reached. `data/known_missing.csv` lists 141 known
   omissions. The weakest areas are fraud in Asia, Latin America, Africa and the Gulf, animal disease, failed IT projects, medical product claims, and ransomware at organisations that do not publish costs.
 - **Do not estimate frequency below $1B.** Smaller incidents are here because they are well known or useful comparisons.
-- **Judgement.** About a third of the 617 loss components rest partly on an assumption. The `basis` column says which. Low and high are judgements, not statistical intervals.
-- **Sources.** 622 of the 778 published figures were read in the source. The other 156 were seen only in a search extract and are marked `snippet`; check them before quoting.
+- **Judgement.** Close to half of the 717 loss components rest partly on an assumption. The `basis` column says which. Low and high are judgements, not statistical intervals.
+- **Sources.** 862 of the 903 published figures were read in the source. The other 41 were seen only in a search extract and are marked `snippet`; check them before quoting.
 - **Banking crises** use output lost against trend, from one IMF database. Not all of that loss was caused by the crisis.
-- The research and most of the writing were done by AI agents (Claude) with scripted checks. A random sample of 36 published figures was checked again: 24 sources could be read and all 24 contained the figure. The other 12 refused an automated request.
+- The research and most of the writing were done by AI agents (Claude) with scripted checks. The main error found in review was counting insurers' payments for deaths as part of the loss in transport and building accidents. The affected records were corrected in this version.
 
 ## Use
 
 ```
 data/       source tables: incidents, components, external_estimates, mitigation_programs, predicted_outcomes, known_missing, existing_datasets
-output/     computed: incident_losses.csv, reconciliation.csv, incidents.sqlite, analysis.md, charts
-scripts/    validate, build, analyze, external_tails, charts, import_jsonl
-docs/       method, table definitions, non-events, how to update
+            data/ai: AI losses, their published amounts, and the result for each AI Incident Database entry
+output/     computed: incident_losses.csv, reconciliation.csv, incidents.sqlite, analysis.md, ai_losses_2025usd.csv, ai_analysis.md, charts
+scripts/    validate, build, analyze, ai_losses, external_tails, charts, import_jsonl
+docs/       method, table definitions, AI losses, non-events, how to update
 ```
 
 Start with `output/incident_losses.csv`. To recompute after a change (Python 3.11 or later; charts and outside data need [uv](https://docs.astral.sh/uv/)):
 
 ```
-python3 scripts/validate.py && python3 scripts/build.py && python3 scripts/analyze.py
+python3 scripts/validate.py && python3 scripts/build.py && python3 scripts/analyze.py && python3 scripts/ai_losses.py
 uv run scripts/external_tails.py --fetch
 uv run scripts/charts.py
 python3 -m unittest discover tests

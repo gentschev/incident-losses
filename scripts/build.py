@@ -11,6 +11,7 @@ from common import *
 M = load_model()
 P = Prices(M["price_year"])
 Q = ("low", "central", "high")
+BESIDE = ("induced_response", "death_injury_compensation")       # recorded with an incident but not part of its loss
 
 
 def losses(inc, comp):
@@ -20,19 +21,17 @@ def losses(inc, comp):
     rows = []
     for r in inc:
         eco = dict.fromkeys(Q, 0.0)
-        comp_paid = dict.fromkeys(Q, 0.0)      # compensation for deaths and injuries, already inside eco
+        comp_paid = dict.fromkeys(Q, 0.0)      # payments for deaths and injuries: shown beside the loss, never in it
         induced = dict.fromkeys(Q, 0.0)        # groundings, shutdowns, retrofits: reported beside the loss
         parts = {}
         resource = 0.0
         for c in by.get(r["id"], []):
             for q in Q:
                 v = P.to_target(num(c[q]), c["currency"], c["price_year"])
-                if c["component"] == "induced_response":
-                    induced[q] += v
+                if c["component"] in BESIDE:
+                    (induced if c["component"] == "induced_response" else comp_paid)[q] += v
                     continue
                 eco[q] += v
-                if c["component"] == "death_injury_compensation":
-                    comp_paid[q] += v
                 if q == "central":
                     resource += v if c.get("nature", "resource") == "resource" else 0.0
                     parts[c["component"]] = parts.get(c["component"], 0) + v
@@ -44,13 +43,12 @@ def losses(inc, comp):
         life = {q: d[q] * ly * M["life"]["value_per_life_year"][q] for q in Q}
         inj = {q: s[q] * M["injury"]["value_per_serious_injury"][q] for q in Q}
         year = int(r["start_date"][:4])
-        # our own value of the lives and injuries replaces what was paid for them
-        tot = {q: eco[q] - comp_paid[q] + life[q] + inj[q] for q in Q}
-        measured = any(c["component"] != "induced_response" for c in by.get(r["id"], []))
+        tot = {q: eco[q] + life[q] + inj[q] for q in Q}
+        measured = any(c["component"] not in BESIDE for c in by.get(r["id"], []))
         priced = measured or d["high"] or s["high"]
         g = P.scale_to_world_gdp(eco["central"], year) if eco["central"] else None
         # same cost in lives priced at each setting, central counts: isolates the effect of the price
-        at = lambda q: eco["central"] - comp_paid["central"] + d["central"] * ly * M["life"]["value_per_life_year"][q] + \
+        at = lambda q: eco["central"] + d["central"] * ly * M["life"]["value_per_life_year"][q] + \
             s["central"] * M["injury"]["value_per_serious_injury"][q]
         lo, hi = at("low"), at("high")
         if not measured: eco = dict.fromkeys(Q); resource = None          # blank means nobody has a figure, not zero
@@ -64,6 +62,7 @@ def losses(inc, comp):
             "total_low": tot["low"], "total_central": tot["central"], "total_high": tot["high"],
             "total_lives_at_low_value": lo, "total_lives_at_high_value": hi,
             "induced_response_low": induced["low"], "induced_response_central": induced["central"], "induced_response_high": induced["high"],
+            "death_injury_compensation_low": comp_paid["low"], "death_injury_compensation_central": comp_paid["central"], "death_injury_compensation_high": comp_paid["high"],
             "economic_central_scaled_to_2025_world_gdp": g,
             "resource_loss_central": resource,
             "largest_component": max(parts, key=parts.get) if parts and max(parts.values()) > 0 else "",
@@ -114,6 +113,8 @@ def main():
     tables = {"incidents": inc, "external_estimates": est, "components": comp, "losses": tot, "reconciliation": rec}
     if (DATA / "mitigation_programs.csv").exists():
         tables["mitigation_programs"] = read_csv(DATA / "mitigation_programs.csv")
+    for f in sorted((DATA / "ai").glob("*.csv")):
+        tables[f.stem] = read_csv(f)
     for name, rows in tables.items():
         cols = list(rows[0])
         numeric = {c for c in cols if all(_isnum(r[c]) for r in rows) and any(r[c] not in ("", None) for r in rows)}
