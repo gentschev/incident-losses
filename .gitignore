@@ -1,0 +1,4 @@
+data/external/downloads/
+__pycache__/
+.DS_Store
+.venv/

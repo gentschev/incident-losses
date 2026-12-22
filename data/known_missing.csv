@@ -1,0 +1,142 @@
+area,name,year,rough_loss_usd,why_not_included
+cyber,LuBian bitcoin theft,2020,3500000000,"127,426 bitcoins worth about $3.5 billion when taken in December 2020. Left out because it is disputed that a theft took place, the coins were allegedly proceeds of the Prince Group scams, and US authorities say they now hold them. Sources read: Elliptic, Arkham."
+cyber,Klez worm,2001,750000000,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. mi2g says $14.9 billion, Computer Economics $0.75 billion (the figure shown here)."
+cyber,Nimda worm,2001,680000000,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. mi2g $0.68 billion, Computer Economics $1.5 billion."
+cyber,SirCam worm,2001,1250000000,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. mi2g $2.27 billion, Computer Economics $1.25 billion."
+cyber,CIH (Chernobyl) virus,1998,1000000000,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. "
+cyber,Bugbear worm,2002,500000000,"mi2g $2.7 billion, Computer Economics $0.5 billion. No measured data found."
+cyber,Swen worm,2003,,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. The paper gives $18.1 billion in 2025 dollars, which is not credible."
+cyber,Mimail worm,2003,,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. Claim $8.9 billion."
+cyber,Yaha worm,2003,,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. Claim $11.1 billion."
+cyber,Storm worm and botnet,2007,,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. Claim $10 billion."
+cyber,Zeus banking malware,2007,,"Only figure found is a vendor or media claim listed in Johansmeyer 2026, mostly from mi2g, with no method. Claim $3 billion. A years-long crime tool and not one incident; belongs with fraud."
+cyber,Salt Typhoon intrusions into US telecoms,2024,,State espionage. Not researched in depth and no cost figure looked for; clean-up and equipment replacement could plausibly reach $1 billion.
+cyber,Other victims of the Australian attack wave of December 2026,2026,,"About 133 organisations, still unfolding. Only Woolworths is recorded."
+cyber,CrowdStrike faulty update,2024,,"Not malicious, so it belongs with software failures. Vendor estimates of $1 billion to $5.4 billion are listed in Johansmeyer 2026."
+cyber,Long-running theft of trade secrets and state espionage,,,Not discrete incidents and no defensible totals.
+software and AI,May 2010 flash crash,2010,,"SEC/CFTC report gives price moves and broken trades, no loss figure"
+software and AI,Therac-25 radiation overdoses,1985,,No dollar figure found. About 3 deaths (MIT account says six overdose accidents with deaths and serious injuries; a secondary source says five deaths)
+software and AI,Tokyo Stock Exchange full-day halt,2020,,JPX report has no loss figure
+software and AI,Google Cloud global outage,2025,,No published estimate from an identified method Rough guess $100M to $500M.
+software and AI,Azure Front Door outage,2025,2.5e8-5e8 (third-party guess),Weak estimate only
+software and AI,"AI chatbot wrongful-death suits (OpenAI, Character.AI, Google)",2023,,No settlement amounts public. 17 wrongful-death suits covering 17 deaths as of Nov 2026 (MarketStory tally of a lawsuit tracker); other trackers list 23. All allegations; Character.AI cases settled on undisclosed terms
+software and AI,UnitedHealth nH Predict class action,2023,,No damages figure or ruling on merits; trial readiness 2028
+software and AI,Anthropic GTG-1002 AI-orchestrated espionage and other disclosed AI cyber campaigns,2025,,No dollar loss published
+software and AI,Allstate AI-driven cyberattacks and rolling outages,2026,,8-K says not material; no figure
+software and AI,"Coding agents deleting production data (Replit 2025, PocketOS 2026) and Amazon retail outages partly linked to AI-assisted changes",2026,,No dollar figures; Amazon disputes the AI attribution
+software and AI,RealPage rent-pricing settlements,2026,360000000,"Antitrust transfer, not an AI failure"
+software and AI,Apple Intelligence marketing settlement,2026,250000000,"Marketing claim, not an AI-caused harm"
+software and AI,AI-forged mortgage documents at Australian banks,2026,,"Exposure at risk, no realised loss"
+software and AI,Optus triple-zero outage linked to deaths,2025,,Not researched
+software and AI,AT&T Mobility outage,2024,,Not researched
+software and AI,US Air Force ECSS cancelled ERP,2012,1000000000,"Not researched (size from memory, unverified)"
+software and AI,"FBI Virtual Case File, Birmingham Oracle ERP, Lidl SAP, Heathrow T5 and other failed IT projects",2005,1e8-6e8 each (unverified),Not researched
+software and AI,CDK Global outage,2024,1090000000,Malicious; belongs in cyber
+"transport, power and buildings",Bangladesh national blackouts,2014,,no cost figure found (also 2022)
+"transport, power and buildings",Boeing 787 and other fleet groundings,2013,,not researched
+"transport, power and buildings","Samsung Galaxy Note 7 and large auto recalls (Toyota unintended acceleration, VW excluded as misconduct)",2016,3e9-5e9,"product recalls, not assigned; check product researcher"
+"transport, power and buildings",Hyundai/Kia engine and EV battery recalls; GM Bolt battery recall,2020,1e9-2e9,not researched
+"transport, power and buildings","American Airlines 587, Swissair 111, other hull losses",2001,under 1e9,below threshold
+"transport, power and buildings",Wenzhou high-speed rail collision,2011,under 1e9,not researched
+"transport, power and buildings",UPS MD-11 Louisville crash and MD-11 grounding,2025,0.3e9-1e9,no loss total; UPS $137M charge and FedEx costs are fleet decisions
+"transport, power and buildings",Adamuz high-speed rail crash and line closure,2026,under 1e9,regional estimates only
+"transport, power and buildings","Wang Fuk Court fire, Hong Kong",2025,1e9,only a HK$6.8B flat buyback figure read
+"transport, power and buildings",Cuba repeated grid collapses,2026,,no credible loss figure
+"transport, power and buildings",US January 2026 winter storm outages,2026,over 1e9,natural hazard; outage share not separated
+"transport, power and buildings","Florida, California PSPS shutoffs",2019,over 1e9,"precautionary utility shutoffs, not researched"
+"transport, power and buildings","India, Brazil (2009, 2023), Pakistan (2021, 2023), Java (2019) blackouts",2009,under 2e9 each,not researched
+"transport, power and buildings","Other California utility wildfires (Woolsey 2018, Dixie 2021), Smokehouse Creek 2024",2018,1e9-6e9,not researched
+"transport, power and buildings",Fukushima-related grid shortages,2011,,nuclear researcher's scope
+"industrial, nuclear and spills",Ruwais (Abu Dhabi) refinery fire,2017,1.2bn property (Marsh),not researched beyond Marsh
+"industrial, nuclear and spills","Baker platform, Gulf of Mexico",1989,1.2bn property (Marsh),not researched
+"industrial, nuclear and spills",Ekofisk collision,2009,1.1bn property (Marsh),not researched
+"industrial, nuclear and spills",Petrobras P-36 sinking,2001,1.1bn property (Marsh),not researched
+"industrial, nuclear and spills",Enchova platform,1988,about 1bn property (Marsh),not researched
+"industrial, nuclear and spills",Vohburg refinery explosion,2018,"0.9bn property, over 1bn with lost business likely",not researched
+"industrial, nuclear and spills",Mina Al-Ahmadi refinery,2000,0.9bn property,not researched
+"industrial, nuclear and spills",Skikda LNG explosion,2004,0.9bn property,not researched
+"industrial, nuclear and spills",Henderson PEPCON explosion,1988,0.9bn property,not researched
+"industrial, nuclear and spills","Barzan gas plant explosion, Qatar",2026,"unknown, likely over 1bn","No standalone estimate; Wood Mackenzie 5.8bn repair figure combines it with the March 2026 attack on Pearl GTL. 13 dead, 66 injured."
+"industrial, nuclear and spills","Cartagena refinery fire, Spain",2026,0.5bn insured reserve,below 1bn so far
+"industrial, nuclear and spills",Kakhovka dam destruction,2023,over 2bn direct,act of war
+"industrial, nuclear and spills",Kuwait oil well fires,1991,tens of billions,act of war
+"industrial, nuclear and spills","2026 Middle East war damage to Gulf oil, gas and LNG plants",2026,tens of billions,war
+"industrial, nuclear and spills",Ajka (Kolontar) red mud spill,2010,under 1bn,not researched
+"industrial, nuclear and spills",Mount Polley tailings breach,2014,under 1bn,not researched
+"industrial, nuclear and spills",Edenville dam failure,2020,under 1bn,not researched
+"industrial, nuclear and spills",Monju sodium leak,1995,Wheatley lists 15.5bn,figure is mostly forgone programme value; not accepted as an accident loss. Superphenix is not an accident loss.
+"industrial, nuclear and spills",Benxihu colliery explosion,1942,no money estimate,"1,549 dead; no sourced monetary figure"
+"industrial, nuclear and spills",Courrieres mine disaster,1906,no money estimate,"1,099 dead; only donations figure"
+"industrial, nuclear and spills",Kader toy factory fire,1993,small,188 dead; no monetary source found
+"industrial, nuclear and spills",Chinese coal mine and other mass-fatality industrial accidents with no loss estimate,2000,mostly under 1bn,not systematically searched
+"finance, fraud and misconduct",Sri Lanka banking crisis 2023,2023,5000000000,"In Laeven and Valencia's table (table A1), not written up as a record. Output loss at start-year GDP; causes other than the banks may dominate."
+"finance, fraud and misconduct",Dominican Republic banking crisis 2003,2003,2700000000,"In Laeven and Valencia's table (table A1), not written up as a record. Output loss at start-year GDP; causes other than the banks may dominate."
+"finance, fraud and misconduct",Ghana banking crisis 2017,2017,1500000000,"In Laeven and Valencia's table (table A1), not written up as a record. Output loss at start-year GDP; causes other than the banks may dominate."
+"finance, fraud and misconduct",Venezuela economic collapse,2013,,"Likely several hundred billion dollars of lost output (general knowledge, not checked). Not in the banking-crisis table and no source was read."
+"finance, fraud and misconduct",Greek government debt write-down (private bondholders),2012,130000000000,Rough size is from general knowledge and was not checked against a source. A transfer from bondholders; the output loss is inside the global financial crisis record.
+"finance, fraud and misconduct","Latin American debt crisis (Mexico, Brazil, Argentina and others)",1982,,Only the banking-crisis parts appear in the database (listed above).
+"finance, fraud and misconduct",Russian default and rouble crisis,1998,,Not researched.
+"finance, fraud and misconduct","Chinese property developer collapse, including Evergrande",2021,,Regulator found 564 billion yuan ($78 billion) of false revenue at Evergrande's main unit; that is not a loss. No figure for losses to creditors and home buyers was read.
+"finance, fraud and misconduct","Americanas accounting fraud, Brazil",2023,5000000000,Company put the fraud at 25.3 billion reais and claims at 42.5 billion (Valor); net creditor loss not found.
+"finance, fraud and misconduct","Banco Espirito Santo, Portugal",2014,6600000000,Rescue of 4.9 billion euros (BBC); final loss not found.
+"finance, fraud and misconduct","First Brands collapse, United States",2025,2300000000,Prosecutors allege fraud of 'billions'; case pending when last read and losses not settled. Size is from general knowledge.
+"finance, fraud and misconduct","Prince Group scam compounds, Cambodia",2015,15000000000,"US seeks to forfeit bitcoin worth about $15 billion at 2025 prices, which is not the victims' loss. Overlaps with the yearly crypto fraud records."
+"finance, fraud and misconduct",Petters Group Ponzi scheme,2008,2000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",Refco,2005,1000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",MF Global,2011,1000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",Greensill Capital,2021,3000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",NMC Health,2020,4000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",Hin Leong Trading,2020,3000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",Kabul Bank,2010,900000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","Credit Lyonnais, France",1993,20000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","Adelphia, Tyco and HealthSouth frauds",2002,5000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","Satyam, Olympus and Toshiba accounting frauds",2009,3000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","Three Arrows Capital, Voyager, BlockFi and Genesis",2022,5000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","IL&FS default, India",2018,10000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",South African state capture,2010,5000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct",Dominican Republic Baninter fraud,2003,2500000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","PlusToken, Thodex, Africrypt and similar crypto schemes",2019,4000000000,Rough size is from general knowledge and was not checked against a source.
+"finance, fraud and misconduct","Sanctions and money-laundering penalties (BNP Paribas, Binance, TD Bank, HSBC, Standard Chartered)",2012,,Penalties of up to several billion dollars each with no measurable harm; mostly transfers.
+"finance, fraud and misconduct",US health-care programme fraud (yearly),2023,,"A yearly flow, part of GAO's government-wide fraud estimate in memo_items."
+"epidemics, products and terrorism",HIV/AIDS (chronic memo),1981,,"Chronic, not an event. UNAIDS: 44.2 million deaths since the start (range 33.8-61.1 million), 570,000 in 2025, $17.6B available for the response in poorer countries in 2025. Cumulative loss is certainly above $1T. No total with a sound method was found."
+"epidemics, products and terrorism",Israel-Hamas war and linked fighting after 7 October 2023,2023,133000000000,"War, outside scope. Bank of Israel: NIS 405B total cost for Israel (Ctech, October 2026), of which NIS 177B lost output to end-2025. Gaza, Lebanon and Iran losses are extra."
+"epidemics, products and terrorism",Hiroshima and Nagasaki atomic bombings (casualty memo),1945,,"Acts of war; casualty memo only. Commonly put at 110,000 to 210,000 deaths by the end of 1945. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Transvaginal mesh implants, all makers",2008,8000000000,"Nearly $8B of settlements for over 100,000 women (New York Times, February 2019). Same pattern as other mass torts here; social loss perhaps half. Priority to add."
+"epidemics, products and terrorism",3M Combat Arms earplugs,2003,6000000000,"$6.0B settlement in 2023 for about 250,000 claimants. Not researched for actual hearing loss."
+"epidemics, products and terrorism",DePuy ASR hip implant (Johnson & Johnson),2010,4000000000,"At least $2.47B in 2013, over $4B later by law-firm lists. Not researched. Other metal hips (Stryker $1.4B) likewise."
+"epidemics, products and terrorism","Actos, bladder cancer claims",2011,2400000000,$2.4B settlement in 2015; causation disputed. Not researched.
+"epidemics, products and terrorism",Zantac (ranitidine) litigation,2019,2200000000,$2.2B GSK settlement in 2024. Likely an overestimated threat. Not researched.
+"epidemics, products and terrorism",Other drug and device mass torts at or above $1B since 2000,2000,,"Hernia mesh (Bard), Essure, Baycol, Zyprexa, Avandia, Pradaxa, Xarelto, talc makers other than Johnson & Johnson, paraquat, Camp Lejeune water. Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Foot-and-mouth disease, Taiwan",1997,6000000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Foot-and-mouth disease, South Korea",2010,2500000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Foot-and-mouth disease, Germany, Hungary and Slovakia",2025,1100000000,"The farm co-operatives' forecast for Germany was over 1B euros of lost sales. Damage documented afterwards was 8-9M euros in Brandenburg, 11.5B forints (about $32M) in Hungary and early costs of 8M euros in Slovakia. No retrospective for lost German exports was found, so it was left out."
+"epidemics, products and terrorism","Foot-and-mouth disease, Greece (Lesvos) and Cyprus",2026,50000000,"Nearly 100,000 animals killed by December 2026; aid of over 30M euros. Below $1B."
+"epidemics, products and terrorism","Classical swine fever, Netherlands",1997,2300000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","H5N1 avian influenza, Asia",2003,10000000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Avian influenza, Europe",2016,,"France alone paid about 1.6B euros in compensation for 2016-23 (WATTPoultry, September 2025). Not researched for other countries."
+"epidemics, products and terrorism","Avian influenza, Brazil",2025,500000000,Forecast of $0.5-1B in lost exports from one consultant in May 2025; the outbreak was contained. Realised loss not found.
+"epidemics, products and terrorism","African swine fever outside China, Viet Nam and Spain",2007,,"Eastern Europe, Germany, Philippines, Korea. Several events probably above $1B. Not researched."
+"epidemics, products and terrorism","Porcine epidemic diarrhoea, United States",2013,1000000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","BSE outside the UK (other EU, Canada, United States)",2000,10000000000,"Not researched; export loss for Canada and the US after 2003 cases was several billion dollars each. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Mpox, dengue, chikungunya, measles",2022,,"No sound total found. US measles in 2025 cost $244M (PNAS, April 2026)."
+"epidemics, products and terrorism","Plague scare, Surat, India",1994,2000000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Baltic Exchange bombing, London",1992,1030000000,"Insured loss $1,031M in 2021 dollars (Swiss Re). First claimed at £800M, final about £350M. Twin of the Bishopsgate record."
+"epidemics, products and terrorism",Manchester bombing,1996,1140000000,"Insured loss $1,143M in 2021 dollars (Swiss Re). Not researched further."
+"epidemics, products and terrorism",World Trade Center bombing,1993,960000000,Insured loss $961M in 2021 dollars (Swiss Re). Not researched further.
+"epidemics, products and terrorism",Colombo airport attack,2001,610000000,Insured loss $612M in 2021 dollars (Swiss Re); tourism and shipping losses are extra.
+"epidemics, products and terrorism",Tunisia (Sousse) and Egypt (Metrojet) tourism collapses,2015,2000000000,"Each probably above $1B of tourism revenue. Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Brussels, Nice, Istanbul and other attacks in 2016",2016,,"Each may reach $1B in tourism loss. Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Long-running insurgencies (Iraq, Afghanistan, Nigeria, Pakistan, Sahel, Northern Ireland)",2000,,Not separable into incidents. In 2025 the deadliest single terrorist attack killed 120 people (Global Terrorism Index 2026).
+"epidemics, products and terrorism","Conflict losses in the terrorism and political violence insurance market, Middle East",2026,3000000000,"Over $2-3B insured (Marsh Re, Howden Re). War between states, outside this area."
+"epidemics, products and terrorism",Belgian dioxin crisis,1999,1500000000,"Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism",Spanish toxic oil syndrome,1981,,"About 20,000 ill. Probably near $1B in care and compensation. Not researched. Size is from general knowledge, not from an opened source."
+"epidemics, products and terrorism","Lead paint, PCBs, Agent Orange, valproate, benzodiazepines",1950,,"Chronic product harms above $1B, not researched."
+non-events,Shellshock,2014,,No cost or loss figure with a method was found; not researched in depth
+non-events,XZ Utils backdoor,2024,,Held by another researcher
+non-events,Year 2038 problem,2038,,"Has not happened, so there is no outcome to compare; no cost estimate searched for"
+non-events,Leap year 2000,2000,,Not researched; covered loosely by the Y2K record
+non-events,Skylab re-entry,1979,,Not researched; Cosmos 954 covers the type
+non-events,Mayan calendar 2012,2012,,No serious loss forecast to test
+non-events,Three Gorges Dam failure fears,2020,,Not researched; Oroville used instead
+non-events,UK BSE cull as its own record,1996,,Cost sits in vcjd-bse-forecast-1996 as mitigation; private farm and export losses are not built up
+non-events,Acute H1N1 2009 and Ebola 2014 economic losses,2009,,Real losses that belong in the biological researcher's records; our records cover only forecast against outcome

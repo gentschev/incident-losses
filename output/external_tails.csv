@@ -1,0 +1,15 @@
+population,threshold_2025usd,n,alpha,alpha_90_low,alpha_90_high,xi,largest_2025usd
+"US weather and climate events (NOAA), 1980-2024",2000000000,251,0.99,0.88,1.09,1.01,206594177808
+"US weather and climate events (NOAA), 1980-2024",10000000000,51,0.99,0.76,1.22,1.01,206594177808
+"Crypto thefts (DefiLlama), 2011-2026",30000000,111,0.82,0.7,0.95,1.21,6147584359
+"Crypto thefts (DefiLlama), 2011-2026",100000000,46,1.02,0.78,1.27,0.98,6147584359
+"Crypto thefts (DefiLlama), 2011-2026",300000000,15,1.13,0.65,1.61,0.89,6147584359
+"Nuclear power accidents (Wheatley et al.), lives removed, 1946-2014",100000000,63,0.48,0.38,0.58,2.08,324766394656
+"Nuclear power accidents (Wheatley et al.), lives removed, 1946-2014",1000000000,28,0.8,0.55,1.04,1.25,324766394656
+"US rail accidents, track and equipment damage (FRA), 2000-2026",1000000,2408,1.45,1.4,1.5,0.69,42839463
+"US rail accidents, track and equipment damage (FRA), 2000-2026",5000000,135,2.15,1.85,2.46,0.46,42839463
+"US rail accidents, track and equipment damage (FRA), 2000-2026",10000000,33,2.04,1.46,2.63,0.49,42839463
+"Natural disasters worldwide (EM-DAT), 2000-2024",3000000000,304,1.09,0.99,1.19,0.92,300561297219
+"Natural disasters worldwide (EM-DAT), 2000-2024",10000000000,85,1.18,0.97,1.39,0.85,300561297219
+"Natural disasters worldwide (EM-DAT), 2000-2024",30000000000,21,1.17,0.75,1.58,0.86,300561297219
+"Technological disasters worldwide (EM-DAT), 2000-2024",1000000000,7,0.54,0.2,0.87,1.86,29528529772

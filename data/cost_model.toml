@@ -1,0 +1,31 @@
+# The cost model. Every total in output/ is computed from the component rows in
+# data/components.csv and the settings below. Change a number here and run
+# scripts/build.py to see what it does to every total.
+
+price_year = 2025          # all outputs are in US dollars of this year (CPI-U annual average)
+
+[life]
+# One value per healthy life-year, the same for every person in every country. A death costs
+# (value per healthy life-year) x (healthy life-years lost, undiscounted).
+#
+# healthy_life_years_per_death is the default for an average adult victim: 33.6 is the expected
+# remaining quality-adjusted life-years at age 40 in HHS's 2026 standard values. Records with a
+# known older or younger profile override it in incidents.csv (column life_years_per_death).
+#
+# The three settings bracket the published range, per average adult death (2025 USD):
+#   low      $2.1M  what a death costs in lost income, medical and administrative spending
+#                   (National Safety Council 2024: $2.05M; NHTSA 2019: $1.6M). The original
+#                   9/11 fund paid $2.08M on average after offsets.
+#   central  $5.0M  $150,000 per healthy life-year, the usual upper threshold for judging
+#                   medical spending in the US. Close to the geometric mean of low and high.
+#   high    $14.2M  the US Department of Transportation's 2025 value of a statistical life
+#                   (HHS central for 2025: $14.0M).
+healthy_life_years_per_death = 33.6
+value_per_life_year = { low = 62000, central = 150000, high = 422000 }
+
+[injury]
+# Per serious (hospitalised or disabling) injury.
+#   low      $0.17M  National Safety Council 2024 economic cost of a disabling injury
+#   central  $0.40M  8% of the central value of a death
+#   high     $1.50M  10.5% of the DOT value of a statistical life (its factor for "serious", AIS 3)
+value_per_serious_injury = { low = 174000, central = 400000, high = 1490000 }
