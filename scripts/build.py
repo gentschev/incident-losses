@@ -110,7 +110,7 @@ def main():
     db.unlink(missing_ok=True)
     con = sqlite3.connect(db)
     tables = {"incidents": inc, "external_estimates": est, "components": comp, "losses": tot, "reconciliation": rec}
-    for extra in ("mitigation_programs", "scope_tests"):
+    for extra in ("mitigation_programs", "scope_tests", "inputs", "judgements"):
         if (DATA / f"{extra}.csv").exists(): tables[extra] = read_csv(DATA / f"{extra}.csv")
     for f in sorted((DATA / "ai").glob("*.csv")):
         tables[f.stem] = read_csv(f)

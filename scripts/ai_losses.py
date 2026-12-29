@@ -10,6 +10,7 @@ from collections import Counter
 from common import *
 from build import losses
 from tail import alpha_mle, bootstrap, poisson_ci
+from workings import evaluate, functions
 
 AI = DATA / "ai"
 LOSS_TYPES = "fraud_theft cyber_intrusion physical_damage wrong_decision faulty_output agent_action service_failure ip_privacy other venture_closure".split()     # venture_closure: a cancelled investment, never counted
@@ -49,6 +50,12 @@ def check(L, A, S):
             if None in v or v != sorted(v): errs.append(f"{r['loss_id']}: loss not low <= central <= high")
             if r["loss_evidence"] not in LOSS_EVIDENCE: errs.append(f"{r['loss_id']}: loss_evidence={r['loss_evidence']!r}")
             if not r["basis"]: errs.append(f"{r['loss_id']}: no basis")
+            near = lambda x: abs(x - v[1]) <= 0.02 * v[1]
+            if r["calc"]:
+                got = evaluate(r["calc"], {}, functions(prices))[0]
+                if not near(got): errs.append(f"{r['loss_id']}: formula gives {got:,.0f}, stored {v[1]:,.0f}")
+            elif not any(near(num(a[k])) for a in A if a["loss_id"] == r["loss_id"] for k in ("amount_low", "amount", "amount_high") if a[k]):
+                errs.append(f"{r['loss_id']}: central loss is neither a published amount nor calculated")
             try: prices.to_target(1.0, r["currency"], r["price_year"])
             except (KeyError, ValueError) as x: errs.append(f"{r['loss_id']}: {x}")
     for a in A:

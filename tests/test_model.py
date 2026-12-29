@@ -7,6 +7,7 @@ from ai_losses import check as check_ai, counted
 from analyze import scope_tests
 from build import losses
 from tail import alpha_mle, poisson_ci
+from workings import TOLERANCE, Workings, evaluate, functions, load, standards
 
 AI_TABLES = [read_csv(DATA / "ai" / f) for f in ("ai_losses.csv", "ai_loss_amounts.csv", "aiid_screen.csv")]
 
@@ -86,6 +87,22 @@ class Model(unittest.TestCase):
     def test_scope_tests_change_something(self):
         t = scope_tests()
         self.assertEqual(len({frozenset((r["id"], r["economic_central"]) for r in v) for v in t.values()}), len(t))
+
+    def test_formula_language(self):
+        f = functions(Prices(2025))
+        self.assertAlmostEqual(evaluate("(a - 2) * waiting(0.05, 16)", {"a": 12}, f)[0], 5.419, places=3)
+        self.assertAlmostEqual(evaluate("spread(0.02, 25)", {}, f)[0], 0.7809, places=4)
+        self.assertEqual(standards(load_model())["machine_office_pc_central"], 290)
+        for bad in ("__import__('os')", "a.b", "missing + 1", "[1][0]"):
+            with self.assertRaises(ValueError): evaluate(bad, {"a": 1}, f)
+
+    def test_every_amount_follows_from_its_formula(self):
+        self.assertEqual(load()[1].check(), [])
+
+    def test_a_wrong_input_is_noticed(self):
+        t, W = load()
+        r = next(r for r in t["inputs"] if r["name"] == "decom_total"); r["value"] = str(float(r["value"]) * (1 + 5 * TOLERANCE))
+        self.assertTrue(Workings(t["components"], t["inputs"], t["judgements"]).check(["fukushima-daiichi-2011"]))
 
     def test_ai_table_is_consistent(self):
         self.assertEqual(check_ai(*AI_TABLES), [])

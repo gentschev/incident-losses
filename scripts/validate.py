@@ -5,6 +5,7 @@
 import re, sys
 from common import *
 from ai_losses import check as check_ai
+from workings import Workings
 
 
 def main():
@@ -66,12 +67,17 @@ def main():
         try: prices.to_target(1.0, c["currency"], c["price_year"])
         except (KeyError, ValueError) as x: errs.append(f"{i}: component {c['component']}: {x}")
     for t in read_csv(DATA / "scope_tests.csv"):
-        hit = sum((c["incident_id"], c["component"], c["central"]) == (t["incident_id"], t["component"], t["central"]) for c in comp)
+        hit = sum((c["incident_id"], c["label"]) == (t["incident_id"], t["label"]) and bool(c["central"]) for c in comp)
         if t["incident_id"] not in idset or (hit != 1 and not t["start_year"]): errs.append(f"scope test for {t['incident_id']} matches {hit} components")
+    inputs, judged = read_csv(DATA / "inputs.csv"), read_csv(DATA / "judgements.csv")
+    errs += [f"{r['incident_id']}: input or judgement for unknown incident" for r in inputs + judged if r["incident_id"] not in idset]
+    errs += Workings(comp, inputs, judged).check()                       # every amount must follow from its formula and inputs
     ai = [read_csv(DATA / "ai" / f) for f in ("ai_losses.csv", "ai_loss_amounts.csv", "aiid_screen.csv")]
     errs += check_ai(*ai)
     errs += [f"{r['loss_id']}: unknown incident_id {r['incident_id']}" for r in ai[0] if r["incident_id"] and r["incident_id"] not in {i["id"] for i in inc}]
     print(f"{len(ai[0])} AI losses, {len(ai[1])} published AI amounts, {len(ai[2])} AIID entries screened")
+    kinds = {k: sum(r["kind"] == k for r in inputs) for k in ("sourced", "judgement", "calculated", "unexplained")}
+    print(f"{len(inputs)} inputs ({kinds['sourced']} sourced, {sum(r['kind'] == 'sourced' and not r['url'] for r in inputs)} of them without a link; {kinds['judgement']} our judgement; {kinds['calculated']} steps; {kinds['unexplained']} with no derivation on record), {len(judged)} judgement calls")
     print(f"{len(inc)} incidents, {len(est)} external estimates, {len(comp)} components, {len(errs)} problems")
     print("\n".join(errs[:200]))
     return 1 if errs else 0

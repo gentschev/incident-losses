@@ -28,7 +28,7 @@ Left out of every count in this file:
 |---|---|---|---|---|---|---|---|
 | AI use only suspected | 17 | $1.1B | 11 | 7 | 4 | 3 | 0 |
 | Only a victim or the press says that AI was used | 54 | $44.4M | 15 | 3 | 1 | 0 | 0 |
-| Fixed rules, or type of system not known | 13 | $24.6B | 10 | 9 | 7 | 3 | 2 |
+| Fixed rules, or type of system not known | 13 | $25.3B | 10 | 9 | 7 | 3 | 2 |
 | AI only claimed, or irrelevant | 6 | $161M | 3 | 3 | 2 | 1 | 0 |
 | Cancelled AI investments | 2 | $3.9B | 2 | 2 | 2 | 2 | 2 |
 | Sums of unrelated cases and yearly totals | 15 | $1.1B | 14 | 10 | 7 | 1 | 0 |
@@ -114,7 +114,7 @@ Everything with an amount, including what is left out of the counts.
 
 | Loss | Start | AIID | Loss to those harmed (low to high) | System | AI role | Evidence of AI | More than half from AI? |
 |---|---|---|---|---|---|---|---|
-| Boeing 737 MAX MCAS crashes | 2018-10 | [3](https://incidentdatabase.ai/cite/3) | $22.6B ($19.2B to $31.1B) | fixed rules | cause | established | yes |
+| Boeing 737 MAX MCAS crashes | 2018-10 | [3](https://incidentdatabase.ai/cite/3) | $23.3B ($19.3B to $31.4B) | fixed rules | cause | established | yes |
 | Binance theft, with a tampered copy of an internal AI tool as one step | 2026-10-29 | [1817](https://incidentdatabase.ai/cite/1817) | $6.1B ($3.3B to $6.2B) | generative | target | established | unknown |
 | RealPage rent-setting software (annual aggregate) (modelled) | 2016-09 | [376](https://incidentdatabase.ai/cite/376) | $4.0B ($380M to $4.0B) | other machine learning | tool | reported | unknown |
 | Dutch childcare benefits scandal | 2013 | [101](https://incidentdatabase.ai/cite/101) | $2.8B ($2.4B to $6.4B) | other machine learning | tool | established | no |
@@ -124,7 +124,7 @@ Everything with an amount, including what is left out of the counts.
 | FBI Internet Crime Complaint Center: AI-related complaints, 2025 (annual aggregate) | 2025 | not listed | $893M ($893M to $893M) | generative | tool | reported | unknown |
 | Opendoor home-buying losses | 2022-07 | not listed | $811M ($307M to $811M) | other machine learning | cause | inferred | no |
 | Australian Robodebt automated welfare debts | 2015-07 | [57](https://incidentdatabase.ai/cite/57) | $689M ($413M to $898M) | fixed rules | cause | established | unknown |
-| Zillow Offers home-buying model | 2021-07 | [149](https://incidentdatabase.ai/cite/149) | $674M ($449M to $1.1B) | other machine learning | cause | established | unknown |
+| Zillow Offers home-buying model | 2021-07 | [149](https://incidentdatabase.ai/cite/149) | $674M ($442M to $1.1B) | other machine learning | cause | established | unknown |
 | Cruise robotaxi drags a pedestrian; service halted | 2023-10-02 | [726](https://incidentdatabase.ai/cite/726) | $561M ($296M to $563M) | other machine learning | cause | established | yes |
 | Medicare fraud with AI-made consent recordings (Northern District of Illinois) | 2022 | not listed | $418M ($373M to $418M) | generative | tool | reported | no |
 | Medicare billing for Covid-19 test kits with AI-made consent recordings | 2023 | not listed | $232M ($193M to $232M) | generative | tool | reported | no |
@@ -148,9 +148,9 @@ Everything with an amount, including what is left out of the counts.
 | Taipei romance ring with voice-changing software | 2022 | [1824](https://incidentdatabase.ai/cite/1824) | $27.9M ($14.0M to $27.9M) | generative | tool | reported | no |
 | Arup video-call fraud | 2024-01 | [634](https://incidentdatabase.ai/cite/634), [800](https://incidentdatabase.ai/cite/800) | $26.3M ($26.3M to $26.3M) | generative | tool | reported | unknown |
 | Sweden pump and dump share fraud using faked finance commentators, 2025 (many cases) | 2025 | [1256](https://incidentdatabase.ai/cite/1256) | $25.5M ($0 to $50.9M) | generative | tool | reported | unknown |
-| Tesla Autopilot crash at Key Largo | 2019-04-25 | [1686](https://incidentdatabase.ai/cite/1686) | $23.3M ($5.6M to $130M) | other machine learning | cause | established | unknown |
+| Tesla Autopilot crash at Key Largo | 2019-04-25 | [1686](https://incidentdatabase.ai/cite/1686) | $23.3M ($9.3M to $111M) | other machine learning | cause | established | unknown |
 | Montreal grandparent scam against US seniors | 2021 | [973](https://incidentdatabase.ai/cite/973) | $21.6M ($0 to $21.6M) | generative | tool | inferred | no |
 | Spain crypto investment ring using AI-made celebrity adverts (Coinblack-Wendimine) | 2023 | [1017](https://incidentdatabase.ai/cite/1017) | $21.5M ($21.5M to $21.5M) | generative | tool | reported | unknown |
 | OpenAI test agents break into Hugging Face and others | 2026-06 | [1604](https://incidentdatabase.ai/cite/1604) | $21.3M ($3.9M to $69.1M) | generative | cause | established | yes |
-| Michigan MiDAS unemployment fraud system | 2013-10 | [373](https://incidentdatabase.ai/cite/373) | $20.2M ($15.4M to $31.7M) | fixed rules | cause | established | yes |
+| Michigan MiDAS unemployment fraud system | 2013-10 | [373](https://incidentdatabase.ai/cite/373) | $20.1M ($15.4M to $30.4M) | fixed rules | cause | established | yes |
 | Pepsi Number Fever winning number error | 1992-05 | [379](https://incidentdatabase.ai/cite/379) | $17.8M ($17.8M to $19.8M) | none | cause | inferred | unknown |

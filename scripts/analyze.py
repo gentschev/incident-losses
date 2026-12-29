@@ -76,7 +76,7 @@ def scope_tests():
             if t["test"] != name and not name.startswith("All"): continue
             if t["start_year"]: next(r for r in i2 if r["id"] == t["incident_id"])["start_date"] = t["start_year"]
             else:
-                c = next(c for c in c2 if (c["incident_id"], c["component"], c["central"]) == (t["incident_id"], t["component"], t["central"]))
+                c = next(c for c in c2 if (c["incident_id"], c["label"]) == (t["incident_id"], t["label"]))
                 c["central"] = t["replace_with"]
         out[name] = counted(losses(i2, c2), groups=("accidents_attacks", "misconduct_products"))
     return out

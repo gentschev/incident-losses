@@ -51,7 +51,7 @@ The counts leave out these groups, which stay in the table:
 |---|---|
 | AI use only suspected | Opendoor's home-buying losses, $811M |
 | Only the victim, the person imitated, a consumer group or the press says that AI was used | A call centre in Tbilisi, $35M: journalists read its leaked files, and victims named deepfake adverts |
-| Fixed rules, or unknown type of system | Boeing 737 MAX, $22.6B; Australia's Robodebt, $689M |
+| Fixed rules, or unknown type of system | Boeing 737 MAX, $23.3B; Australia's Robodebt, $689M |
 | AI only claimed, or irrelevant | The DAO |
 | Cancelled investments | Argo AI, $2.8B; the Cruise robotaxi programme, $1.2B |
 | Yearly totals, sums of unrelated cases, and model estimates | FBI total; RealPage rents, $4.0B in 2023, a government model that the defendants dispute |
@@ -87,6 +87,7 @@ A fraud ring that used AI as a regular tool is counted whole. If it used AI only
 | `ai_evidence`, `majority_from_ai` | See above. Each has a note with the reason |
 | `unit`, `coverage` | event, campaign (one operator, many victims), many_cases, annual_aggregate. For a campaign with an amount: whole or part |
 | `loss_low/central/high`, `currency`, `price_year`, `basis` | Loss to those harmed, less what was returned. Blank means unknown |
+| `calc` | How the central loss follows from the published amounts, if it is not one of them. `basis` says what the numbers are |
 | `society_share` | Share of it that is a loss to society. 0 for theft and for payments between parties |
 | `loss_evidence` | counted, stand_in, modelled |
 | `deaths`, `serious_injuries` | Counted, never priced. Entries can overlap, so do not add them up |

@@ -30,3 +30,44 @@ value_per_life_year = { low = 62000, central = 150000, high = 422000 }
 #   central  $0.40M  8% of the central value of a death
 #   high     $1.50M  10.5% of the DOT value of a statistical life (its factor for "serious", AIS 3)
 value_per_serious_injury = { low = 167000, central = 400000, high = 1490000 }
+
+# Standard values used in the formulas of data/components.csv when a record has no better evidence of its own.
+# A formula calls them by table and key: margin_mining, legal_injury_low, machine_office_pc_central.
+# After a change here, scripts/validate.py lists every amount that no longer agrees with its formula.
+[standard.margin]
+about = "Share of lost sales that was margin, used when the company reports neither the effect on profit nor a gross margin. Our judgement, from typical gross margins"
+airline = 0.40
+manufacturing = 0.30
+retail = 0.30
+hotel = 0.60
+software = 0.70
+mining = 0.60
+other = 0.40
+
+[standard.legal]
+about = "Lawyers, courts and administration as a share of the payments, used when the cost is not documented. injury: US injury suits, where contingency fees are usual. other: fines and all other settlements. Our judgement"
+injury = { low = 0.10, central = 0.25, high = 0.33 }
+other = { low = 0.01, central = 0.03, high = 0.10 }
+
+[standard.range]
+about = "Low and high as a multiple of the central amount, used when neither a source nor a specific reason gives a range. reported: booked, paid or audited by those who bore the cost. estimate: a published estimate, or our calculation from sourced numbers. allowance: the central amount rests on our own assumption. Our judgement, set near the middle of the ranges chosen one by one before this rule existed"
+reported = { low = 0.8, high = 1.25 }
+estimate = { low = 0.6, high = 1.7 }
+allowance = { low = 0.4, high = 2.5 }
+
+[standard.tourism]
+about = "Value added as a share of what visitors spend. Our judgement"
+value_added = 0.60
+
+[standard.wait]
+about = "Yearly rate for the value lost when output is sold later, as with ore left in a mine that reopens. Our judgement"
+rate = 0.05
+
+[standard.machine]
+about = "Clean-up of one infected computer in 2025 US dollars. Derived in docs/unit-costs.md"
+office_pc = { low = 60, central = 290, high = 413 }
+home_pc = { low = 0, central = 160, high = 310 }
+office_or_home_pc = { low = 30, central = 225, high = 360 }
+server = { low = 70, central = 530, high = 1060 }
+server_with_back_door = { low = 530, central = 1590 }
+wiped_pc = { low = 350, central = 440, high = 1300 }

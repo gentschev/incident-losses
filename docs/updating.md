@@ -5,7 +5,8 @@
 1. Write one JSON object per incident, one per line, with the fields in [schema.md](schema.md): the columns of `incidents.csv` at the top level, `deaths` and
    `serious_injuries` as `{low, central, high, basis}`, and `estimates` and `components` as lists.
 2. `python3 scripts/import_jsonl.py new.jsonl` adds new ids. `--replace` swaps in a new version of an existing record. For a small correction, edit the CSV directly.
-3. `python3 scripts/validate.py`, then build, analyze, charts and tests as in the README.
+3. Give every amount a formula and every number in it a row in `inputs.csv`. Write choices that another person could make differently in `judgements.csv`. Never make up a formula afterwards to fit an amount: mark the input `unexplained`.
+4. `python3 scripts/validate.py`, then build, analyze, charts and tests as in the README.
 
 ## Rules for a record
 

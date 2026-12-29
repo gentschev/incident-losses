@@ -43,6 +43,8 @@ A loss that would have happened anyway is left out. For a failure set off by nat
 
 Each row says where its amount comes from (`origin`): `calculated` by us from quantities or several sources, `adjusted` from a published figure, `adopted` as published because it measures this cost directly, or `assumed`.
 
+Each amount also has a formula and named inputs, each with its source or the reason we chose it (`data/inputs.csv`). `scripts/validate.py` recomputes every amount and fails if one does not follow from its formula. The sheet of an incident in [output/incidents](../output/incidents/README.md) puts all of it on one page. [decisions.md](decisions.md) gives the reasons for the rules and what the other choices would do.
+
 ## Lives and injuries
 
 Deaths and serious injuries are counted, and priced in one place, `data/cost_model.toml`. The default

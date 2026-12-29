@@ -1,0 +1,26 @@
+year,health_published,lost_work_published,justice_published,published_in_dollars_of,health_2017usd,lost_work_2017usd,justice_2017usd,heroin_health_off,heroin_lost_work_off,heroin_justice_off,health_net,lost_work_net,justice_net,net_total,source,url,step
+1999,,,,,2.879,2.879,1.55,0,0,0,2.879,2.879,1.55,7.309,,,0.8 of the 2001 level
+2000,,,,,3.239,3.239,1.744,0,0,0,3.239,3.239,1.744,8.223,,,0.9 of the 2001 level
+2001,2.6,2.6,1.4,2001,3.599,3.599,1.938,0,0,0,3.599,3.599,1.938,9.137,Birnbaum and co-authors 2006,https://pubmed.ncbi.nlm.nih.gov/16988561/,"Lost work 4.6 less 44 percent for early death. The study does not split it, so the share of 2007 (11.2 of 25.6) is used."
+2002,,,,,7.76,5.742,2.586,0,0,0,7.76,5.742,2.586,16.088,,,Straight line between 2001 and 2007
+2003,,,,,11.921,7.884,3.234,0,0,0,11.921,7.884,3.234,23.039,,,Straight line between 2001 and 2007
+2004,,,,,16.082,10.026,3.883,0,0,0,16.082,10.026,3.883,29.99,,,Straight line between 2001 and 2007
+2005,,,,,20.242,12.168,4.531,0,0,0,20.242,12.168,4.531,36.941,,,Straight line between 2001 and 2007
+2006,,,,,24.403,14.311,5.179,0,0,0,24.403,14.311,5.179,43.892,,,Straight line between 2001 and 2007
+2007,25.0,14.4,5.1,2009,28.564,16.453,5.827,0,0,0,28.564,16.453,5.827,50.844,Birnbaum and co-authors 2011,https://onlinelibrary.wiley.com/doi/full/10.1111/j.1526-4637.2011.01075.x,Lost work 25.6 less 11.2 of lost earnings from early death.
+2008,,,,,28.871,17.295,6.197,0,0,0,28.871,17.295,6.197,52.364,,,Straight line between 2007 and 2013
+2009,,,,,29.179,18.138,6.568,0,0,0,29.179,18.138,6.568,53.884,,,Straight line between 2007 and 2013
+2010,,,,,29.486,18.98,6.938,0,0,0,29.486,18.98,6.938,55.405,,,Straight line between 2007 and 2013
+2011,,,,,29.794,19.822,7.309,0,0,0,29.794,19.822,7.309,56.925,,,Straight line between 2007 and 2013
+2012,,,,,30.101,20.665,7.679,0,0,0,30.101,20.665,7.679,58.445,,,Straight line between 2007 and 2013
+2013,28.9,20.44,7.65,2013,30.409,21.507,8.049,0,0,0,30.409,21.507,8.049,59.966,Florence and co-authors 2016,https://pmc.ncbi.nlm.nih.gov/articles/PMC5975355/,Lost work of living users and prisoners only. Lost earnings of the dead (21.5) are left out.
+2014,,,,,34.182,21.457,8.627,0,0,0,34.182,21.457,8.627,64.266,,,Straight line between 2013 and 2015
+2015,36.7,20.7,8.9,2015,37.955,21.408,9.204,7.814,10.136,8.126,30.141,11.272,1.078,42.49,Society of Actuaries 2019,https://www.soa.org/globalassets/assets/files/resources/research-report/2019/econ-impact-non-medical-opioid-use.pdf,Early death is a separate line and is left out.
+2016,51.7,23.5,9.2,2016,52.801,24.001,9.396,7.814,10.136,8.126,44.988,13.865,1.27,60.122,Society of Actuaries 2019,https://www.soa.org/globalassets/assets/files/resources/research-report/2019/econ-impact-non-medical-opioid-use.pdf,Early death is a separate line and is left out.
+2017,45.45,28.15,12.3,2017,45.45,28.15,12.3,7.814,10.136,8.126,37.636,18.014,4.174,59.824,CDC (Florence and co-authors 2021) and Society of Actuaries 2019,https://pmc.ncbi.nlm.nih.gov/articles/PMC8091480/ https://www.soa.org/globalassets/assets/files/resources/research-report/2019/econ-impact-non-medical-opioid-use.pdf,"Mean of the two: CDC 35.1, 31.3, 14.8 and actuaries 55.8, 25.0, 9.8."
+2018,60.4,26.5,10.9,2018,58.96,25.868,10.64,7.814,10.136,8.126,51.146,15.732,2.514,69.392,Society of Actuaries 2019,https://www.soa.org/globalassets/assets/files/resources/research-report/2019/econ-impact-non-medical-opioid-use.pdf,Early death (72.6) is a separate line and is left out.
+2019,65.1,28.0,12.2,2019,62.417,26.846,11.697,7.814,10.136,8.126,54.603,16.71,3.571,74.884,"Society of Actuaries 2019, projection",https://www.soa.org/globalassets/assets/files/resources/research-report/2019/econ-impact-non-medical-opioid-use.pdf,Middle projection for 2019.
+2020,,,,,62.417,26.846,11.697,7.814,10.136,8.126,54.603,16.71,3.571,74.884,,,Held at the 2019 level
+2021,,,,,62.417,26.846,11.697,7.814,10.136,8.126,54.603,16.71,3.571,74.884,,,Held at the 2019 level
+2022,,,,,62.417,26.846,11.697,7.814,10.136,8.126,54.603,16.71,3.571,74.884,,,Held at the 2019 level
+2023,,,,,62.417,26.846,11.697,7.814,10.136,8.126,54.603,16.71,3.571,74.884,,,Held at the 2019 level

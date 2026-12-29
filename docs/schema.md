@@ -28,6 +28,7 @@ Our own build-up of each loss. Rows for one incident do not overlap and are adde
 
 | Column | Meaning |
 |---|---|
+| `label` | Short name of the row, unique within the incident |
 | `component` | property_damage, business_interruption, output_loss, response_cleanup, health_care, victim_financial_loss, environmental_damage, legal_admin, relocation, other_loss |
 | | `time_loss`: time of passengers and households; reported beside the loss, never in it |
 | | `death_injury_compensation`: payments for deaths and injuries; reported beside the loss, never in it |
@@ -36,7 +37,32 @@ Our own build-up of each loss. Rows for one incident do not overlap and are adde
 | `society_share` | Share of the amount that is a loss to society, 0 to 1. Blank: not known, counted as 0 and listed in `missing_parts` |
 | `origin` | calculated, adjusted, adopted or assumed. See method.md |
 | `low`, `central`, `high` | Loss to those harmed, in `currency` at `price_year` prices. All three blank: the cost exists and is not measured |
-| `basis` | Source or reasoning. "Judgement" marks an amount no source gives |
+| `calc_low`, `calc_central`, `calc_high` | Formula that gives the amount, from the inputs of the incident. validate.py fails if one is more than 2 percent off |
+| `basis` | The same in words, with sources and reasoning |
+
+A formula may use numbers, the names in `inputs.csv`, the standard values in `cost_model.toml` (`margin_mining`, `legal_other_low`), `+ - * / **` and these functions: `cpi(from_year, to_year)` US consumer prices; `fx("EUR", year)` units for one US dollar; `waiting(rate, years)` share of value lost when a sale comes later; `spread(rate, years)` present value of 1 paid in equal parts over the years; `mean`, `geomean`, `min`, `max`, `sum`.
+
+## inputs.csv
+
+Every number that goes into a formula.
+
+| Column | Meaning |
+|---|---|
+| `name`, `value`, `unit` | |
+| `kind` | sourced: the source gives it. judgement: we chose it, and `note` says why. calculated: `value` is a formula from inputs above it. unexplained: the amount is on record and how it was reached is not |
+| `source`, `url`, `quote`, `read` | Who says so, where, in which words, and how far we read it (page, pdf, snippet; blank: not known) |
+| `note` | Period, scope, sums we made |
+
+## judgements.csv
+
+Choices about one incident that a careful reader could have made otherwise.
+
+| Column | Meaning |
+|---|---|
+| `label` | The component it is about. Blank: the whole record |
+| `decision`, `reason`, `alternative` | |
+| `alternative_calc` | Formula for the central amount of that component under the alternative. The incident's sheet shows the difference |
+| `disputed` | What a reviewer holds against it |
 
 ## external_estimates.csv
 
@@ -52,9 +78,13 @@ Published figures exactly as published, whether or not we believe them.
 | `quote`, `url` | The words containing the number |
 | `read` | page or pdf: the source was opened. snippet: seen only in a search result, so check before quoting |
 
+## workings/
+
+Yearly series behind the totals of three records: `series_<incident id>.csv`, with a script of the same name that recomputes it from published yearly figures and `reference/us_cpi_u.csv`. The sums are entered in `inputs.csv`.
+
 ## scope_tests.csv
 
-Disputed choices. Each row changes one component (found by `incident_id`, `component` and `central`) to `replace_with`, or moves an incident to `start_year`. Rows with the same `test` are applied together.
+Disputed choices. Each row changes one component (found by `incident_id` and `label`) to `replace_with`, or moves an incident to `start_year`. Rows with the same `test` are applied together.
 
 ## predicted_outcomes.csv
 
@@ -80,6 +110,7 @@ Computed by `scripts/build.py`; do not edit.
 |---|---|
 | `incident_losses.csv` | One row per incident in 2025 dollars, at three values of life. Blank means no figure exists. `economic_*`: loss to those harmed. `society_*`: loss to society. `welfare_central`: society plus money taken |
 | `reconciliation.csv` | Each external figure in 2025 dollars beside our total |
+| `incidents/` | One sheet per incident: result, formulas, inputs with sources, judgement calls, published figures. Written by `scripts/workings.py` |
 | `incidents.sqlite` | All tables in one file, for queries |
 | `analysis.md`, `analysis.json` | Counts, rates, tail fits |
 | `external_tails.csv` | Tail fits on outside data sets, for comparison |
