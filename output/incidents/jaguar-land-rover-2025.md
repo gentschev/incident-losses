@@ -82,7 +82,7 @@ To 2025 US dollars: divide by 0.7595 GBP for a dollar, then multiply by 1.0000 (
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Lost profit at the carmaker | The Centre's weekly loss is applied to the observed length of the stop, not its £1.9 billion total. | Production was normal about seven weeks sooner than the Centre assumed, and the total was not updated. | *Disputed:* A reviewer would say this record is not independent of the Centre figure it is compared with, because it uses that model. | not worked out |
-| Lost profit at the carmaker | The central case does not deduct cars built and sold later from the harmed total. | Deferral and rivals' gains are put in the society share. | Take off a third, as in the low case. | −$362M |
+| Lost profit at the carmaker | The central case does not deduct cars built and sold later from the harmed total. | Deferral and rivals' gains are put in the society share. | Take off a third, as in the low case. | −$363M |
 | Lost profit at the carmaker | Half is a loss to society. | Buyers could choose other makes or wait. |  |  |
 | Suppliers, dealers and local businesses | Losses beyond the carmaker are added. | The Cyber Monitoring Centre counts more than 5,000 organisations. Their part is what the Centre's total leaves, scaled to the output really lost. | Count the carmaker only. *Disputed:* A reviewer would use one supply-chain method across records, because some add customers and suppliers and others do not. | −$632M |
 | the whole record | Loans and early payments to suppliers are left out. | They are not a loss. |  |  |

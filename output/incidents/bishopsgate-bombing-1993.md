@@ -87,7 +87,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Insured property damage | Insured claims stand for the damage, with nothing off for age. | Claims were settled on the insured basis. | Use the final cost of repairs, £350 million. | −$488M |
+| Insured property damage | Insured claims stand for the damage, with nothing off for age. | Claims were settled on the insured basis. | Use the final cost of repairs, £350 million. | −$486M |
 | Insured property damage | The first public figure of GBP 1 billion is not used. | First figures for both City bombs were at least double the final ones. |  |  |
 | Relocation and lost trade | Half is a loss to society. | Firms moved to spare offices and went on working. |  |  |
 | the whole record | The 1992 Baltic Exchange bomb is not included. | It is a separate event. |  |  |

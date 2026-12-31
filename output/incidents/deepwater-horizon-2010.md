@@ -165,8 +165,8 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | the whole record | The $65.8B that BP reports is not used. | It mixes real cost with penalties and settlements. | Use it as the total. | not worked out |
-| Lost profit and earnings, class settlement | What was paid on claims stands for lost profit. | No study of all lost profit is on record. | Use only the forecast for fisheries, which is the low case of the row above. *Disputed:* A reviewer would use what was paid by type of claim and not the early forecast of $7.8B by BP, which mixed economic, property and medical claims. The row was changed to that. | −$13.5B |
-| Lost profit and earnings, class settlement | Payments after July 2017 are only in the high case. | Many claims were paid without proof of cause. | Include them. | +$1.96B |
+| Lost profit and earnings, class settlement | What was paid on claims stands for lost profit. | No study of all lost profit is on record. | Use only the forecast for fisheries, which is the low case of the row above. *Disputed:* A reviewer would use what was paid by type of claim and not the early forecast of $7.8B by BP, which mixed economic, property and medical claims. The row was changed to that. | −$17.8B |
+| Lost profit and earnings, class settlement | Payments after July 2017 are only in the high case. | Many claims were paid without proof of cause. | Include them. | +$2.04B |
 | Harm to nature | The settlement of $8.8B for natural resources is taken as the cost of restoring what was harmed. | It pays for restoration. | Use what households would pay to prevent the injury. | +$11.4B |
 | Lost profit and earnings, first claims fund | Half is a loss to society. | Other places took part of the trips and of the catch. |  |  |
 | the whole record | The pause in deep-water drilling is left out. | It was a decision of the government after the spill. |  |  |

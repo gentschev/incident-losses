@@ -116,7 +116,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Pigs that died or were culled | The middle of the two infection rates of the study is used. | It is the rule for a published range. Nothing in the study makes one rate more likely. | Use the lower rate, which fits the official fall in the number of pigs better. | −$11.6B |
+| Pigs that died or were culled | The middle of the two infection rates of the study is used. | It is the rule for a published range. Nothing in the study makes one rate more likely. | Use the lower rate, which fits the official fall in the number of pigs better. | −$7.46B |
 | Pigs not raised while herds recovered | The number of unborn pigs comes from official slaughter figures and not from the study. | The study assumes a full year of lost litters for every dead sow. That gives more unborn pigs than all the pigs that went missing in three years. | Take the middle of the published range as it is. *Disputed:* A reviewer would point out that the official figures are contested and may hide part of the fall. | +$24.4B |
 | Pigs not raised while herds recovered | Young pigs that died are taken off the missing pigs. | Their full value is in the row for dead stock. |  |  |
 | Extra money paid for pork | Extra payments count as a loss to those harmed and not as a loss to society. | Surviving farms gained the money. | Leave them out of both totals. The loss to those harmed would then be the three other rows alone. *Disputed:* A reviewer would show the loss without this row first, and add payments for dearer pork only when they are measured from the pork that was bought. | not worked out |

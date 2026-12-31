@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from common import DATA, Prices, load_model, read_csv
 from ai_losses import check as check_ai, counted
-from analyze import scope_tests
+from analyze import counted as in_window, scope_tests
 from build import losses
 from tail import alpha_mle, poisson_ci
 from workings import TOLERANCE, Workings, evaluate, functions, load, standards
@@ -103,6 +103,23 @@ class Model(unittest.TestCase):
         t, W = load()
         r = next(r for r in t["inputs"] if r["name"] == "decom_total"); r["value"] = str(float(r["value"]) * (1 + 5 * TOLERANCE))
         self.assertTrue(Workings(t["components"], t["inputs"], t["judgements"]).check(["fukushima-daiichi-2011"]))
+
+    def test_an_alternative_changes_every_part_that_moves(self):
+        t, W = load()
+        find = lambda i, words: next(j for j in W.judg[i] if j["alternative"].startswith(words))
+        crowd = "crowdstrike-outage-2024"
+        self.assertAlmostEqual(W.effect(crowd, find(crowd, "Take all of it as lost income")), 0, delta=1)      # the same total, divided differently
+        self.assertAlmostEqual(W.effect(crowd, find(crowd, "Use the $15 billion")) / 1e9, 15 * 1.0263 - W.loss(crowd) / 1e9, delta=.05)
+        self.assertGreater(W.effect("notpetya-2017", find("notpetya-2017", "Count the delayed sales")), 0)     # added, not put in place of the rest
+        self.assertGreater(W.effect("southwest-meltdown-2022", next(j for j in W.judg["southwest-meltdown-2022"] if j["alternative_counted"] == "yes")), 0)
+
+    def test_programmes_are_not_in_the_counts(self):
+        r = {"record_type": "loss", "unit": "event", "year": 2010, "category": "fraud"}
+        self.assertEqual(len(in_window([r, {**r, "unit": "programme"}])), 1)
+
+    def test_unknown_society_share_makes_a_minimum(self):
+        r = losses([inc()], [comp("property_damage", 1e6), comp("business_interruption", 1e6, share="")])[0]
+        self.assertEqual((r["society_central"], r["society_complete"]), (1e6, "false"))
 
     def test_ai_table_is_consistent(self):
         self.assertEqual(check_ai(*AI_TABLES), [])

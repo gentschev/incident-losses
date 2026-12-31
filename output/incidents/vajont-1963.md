@@ -100,7 +100,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Homes, firms, roads and the dam | Build the damage from counts and assumed unit costs | No published total with a method was found. The 900 billion lire on Italian Wikipedia has no stated method. | Use state spending over 30 years | +$1.52B |
-| Homes, firms, roads and the dam | Count the dam and reservoir as lost | The slide filled the reservoir and made the dam useless, although the dam still stands. | Leave the dam out | −$253M |
+| Homes, firms, roads and the dam | Count the dam and reservoir as lost | The slide filled the reservoir and made the dam useless, although the dam still stands. | Leave the dam out | −$252M |
 
 ## Lives and injuries
 

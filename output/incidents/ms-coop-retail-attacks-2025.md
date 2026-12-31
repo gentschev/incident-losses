@@ -66,7 +66,7 @@ Standard values from `data/cost_model.toml`: `range_reported_low` = 0.8.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Incident response and recovery costs | Risk management and adviser work is left out of the central case. | It looks like prevention. | Use the full M&S figure. | +$29.4M |
+| Incident response and recovery costs | Risk management and adviser work is left out of the central case. | It looks like prevention. | Use the full M&S figure. | +$29M |
 | Lost profit at both retailers | A quarter is a loss to society. | Shoppers could go to other shops at once. | *Disputed:* A reviewer would use one treatment of competitor substitution across retail and hotel records. | not worked out |
 
 ## Lives and injuries

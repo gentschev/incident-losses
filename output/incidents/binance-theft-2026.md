@@ -53,7 +53,7 @@ Withdrawals were suspended from 29 October to 26 November 2026, and Binance paid
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Coins taken less coins returned | Frozen and seized coins still count as lost. | They had not been returned when the record was written, less than two months after the theft. Courts still have to release most of them. | Take off all that the US Department of Justice counts as frozen, seized or returned. *Disputed:* A reviewer would say that the central amount is too high for the final loss, because much of the frozen money will probably come back. | −$2.77B |
+| Coins taken less coins returned | Frozen and seized coins still count as lost. | They had not been returned when the record was written, less than two months after the theft. Courts still have to release most of them. | Take off all that the US Department of Justice counts as frozen, seized or returned. *Disputed:* A reviewer would say that the central amount is too high for the final loss, because much of the frozen money will probably come back. | −$2.78B |
 | Coins taken less coins returned | The latest count of frozen coins is not used for the low amount. | No reason on record. | Take off the $2.58 billion that was frozen on 15 December and what was returned. | −$2.49B |
 | Coins taken less coins returned | Nothing is a loss to society. | It is a transfer to North Korea. This is the rule for all thefts. | *Disputed:* A reviewer would say that money which goes to a weapons programme is not a neutral transfer. | not worked out |
 | Closed withdrawals and rebuilding | The row is left blank. | No source gives the lost fees or the spending. |  |  |

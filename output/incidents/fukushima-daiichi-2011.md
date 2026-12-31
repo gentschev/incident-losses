@@ -269,11 +269,11 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Decommissioning, to come | Future clean-up counts in full, not discounted. | The official totals are given in this way. | Discount it at 2 percent over 25 years. | −$8.42B |
+| Decommissioning, to come | Future clean-up counts in full, not discounted. | The official totals are given in this way. | Discount it at 2 percent over 25 years. | −$12B |
 | Decontamination, to come | The official total is the central case, not that of the research institute. | The institute includes final disposal of the soil, which has not been decided. | Use 20 trillion yen. | +$104B |
 | Land, houses and goods | What TEPCO agreed to pay stands in for the value of the property. | Nobody has published a separate valuation. |  |  |
 | Lost profit of firms and farms | Half is a loss to society. | Growers and firms elsewhere supplied part of the lost sales. |  |  |
-| Power that reactors 1 to 4 would have made | Only these four reactors count. The fuel for the rest of the fleet is shown beside the loss. | The other reactors worked. Shutting them was a decision made after the accident. | Count the whole fleet. | +$209B |
+| Power that reactors 1 to 4 would have made | Only these four reactors count. The fuel for the rest of the fleet is shown beside the loss. | The other reactors worked. Shutting them was a decision made after the accident. | Count the whole fleet. | +$205B |
 | Payments for distress | Not part of the loss. | Payments for death, illness and distress are never counted, in any record. |  |  |
 | the whole record | Spending is priced in 2016 yen and future costs in 2025 yen. | The yen fell. Converting TEPCO's yearly payments year by year gives the same dollars as the 2016 rate. |  |  |
 

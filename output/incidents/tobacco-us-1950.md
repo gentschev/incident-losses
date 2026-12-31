@@ -64,7 +64,7 @@ To 2025 US dollars: multiply by 1.2821 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost work of living smokers, one year | About 70 percent of the published figure is used. | The authors say that the method probably overstates. | Use the published figure. | +$71.2B |
+| Lost work of living smokers, one year | About 70 percent of the published figure is used. | The authors say that the method probably overstates. | Use the published figure. | +$71.1B |
 | Health care, one year | Yearly spending on sick smokers counts in full. | The other costs in the data set are also yearly spending on people who are ill. People who die earlier need less care later, which this leaves out. | Use lifetime spending. | not worked out |
 | Lost work of living smokers, one year | Lost earnings from early death, $180B, are left out. | Deaths are counted separately. |  |  |
 | the whole record | One year stands for the record. It is not added to the events. | It is a yearly flow and serves only as a scale reference. |  |  |

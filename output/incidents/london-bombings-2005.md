@@ -97,7 +97,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost tourism | Visitors from Britain are left out. | They mostly spent the money elsewhere in the country. | Count them too: £305M more spending, £536M in all. | +$547M |
+| Lost tourism | Visitors from Britain are left out. | They mostly spent the money elsewhere in the country. | Count them too: £305M more spending, £536M in all. | +$549M |
 | Lost tourism | A forecast made in autumn 2005 is used. | It was never updated with actual figures in what was read. | Actual visitor spending. | not worked out |
 | Medical care | About 100 people were admitted, not the 700 or more injured. | Most were treated on the spot or sent home the same day. |  |  |
 | Police operation | The whole daily cost for six weeks counts. | The daily figure is for extra officers and overtime. | Only the first four weeks. | −$83.9M |

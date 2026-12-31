@@ -113,13 +113,13 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. | Start from the figure of Aon. | +$1.14B |
-| Lost visitor trade | The loss of the lost Maui trade is used, before visitors who moved to other islands. | The loss of the whole state after such moves gives nearly the same sum. | Use the loss of the whole state. | −$47.4M |
-| Lost visitor trade | 60 percent of lost output counts as value added. | Output includes goods bought from others, which were not needed. The share is our standard one for visitor spending. | Count all of the output. | +$920M |
+| Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. | Start from the figure of Aon. | +$1.13B |
+| Lost visitor trade | The loss of the lost Maui trade is used, before visitors who moved to other islands. | The loss of the whole state after such moves gives nearly the same sum. | Use the loss of the whole state. | −$45M |
+| Lost visitor trade | 60 percent of lost output counts as value added. | Output includes goods bought from others, which were not needed. The share is our standard one for visitor spending. | Count all of the output. | +$922M |
 | Lost visitor trade | Half is a loss to society. | Most trips went elsewhere. |  |  |
 | the whole record | The settlement of $4.04B is not added. | It pays for the same damage. |  |  |
 | the whole record | The cost of fighting the fire is left out. | No figure was found. | *Disputed:* A reviewer would add a blank row for it. | not worked out |
-| Property | Reported insured loss is raised by 1.32 to get the whole loss. | The ratio is from California. No such ratio was found for Hawaii. | Use the official estimate of rebuilding cost. | +$951M |
+| Property | Reported insured loss is raised by 1.32 to get the whole loss. | The ratio is from California. No such ratio was found for Hawaii. | Use the official estimate of rebuilding cost. | +$947M |
 | Property | Nothing is taken off for the age of the houses. | Insurance payments are capped by the policy, and no source gives the age of the houses. |  |  |
 | Housing of families | What was paid by mid 2024 is used and not the promise of $500M. | The hotels and leases were real spending. New homes under the plan partly keep their value. | Use the plan alone. | −$153M |
 

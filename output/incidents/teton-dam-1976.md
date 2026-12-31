@@ -46,9 +46,9 @@ To 2025 US dollars: multiply by 5.6573 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Claims paid and the lost dam | Build the loss from claims paid and the cost of the dam | The claims are documented one by one. No method was found for the larger round figures. | Use the figure of the Congressional Research Service | +$3.28B |
+| Claims paid and the lost dam | Build the loss from claims paid and the cost of the dam | The claims are documented one by one. No method was found for the larger round figures. | Use the figure of the Congressional Research Service | +$3.27B |
 | Claims paid and the lost dam | Leave out the often repeated $2 billion | No method for it could be found. |  |  |
-| Claims paid and the lost dam | Take the claims at 1976 prices although they were paid up to 1987 | The losses were set at the time of the flood. | Price the claims at 1980 | −$552M |
+| Claims paid and the lost dam | Take the claims at 1976 prices although they were paid up to 1987 | The losses were set at the time of the flood. | Price the claims at 1980 | −$564M |
 | Claims paid and the lost dam | Deduct nothing for the age of the dam | The dam and its works were finished months before the failure. |  |  |
 | Claims paid and the lost dam | Treat all claims as property | The claims were not split in what was read. They may include lost trade and injuries. | Split the claims by kind | not worked out |
 

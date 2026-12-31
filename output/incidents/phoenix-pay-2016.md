@@ -51,8 +51,8 @@ To 2025 US dollars: divide by 1.398 CAD for a dollar, then multiply by 1.0000 (U
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Cost above normal payroll running | Normal running is taken out at the planned C$160 million a year. | A working payroll would have cost this anyway. | Take nothing out. | +$1.26B |
-| Cost above normal payroll running | Development cost is only in the high case. | The replacement and the original system are spending that would have happened. | Include it centrally. | +$222M |
-| Cost above normal payroll running | Money allocated to March 2027 is counted, although not yet spent. | No reason on record. | Count only spending to March 2025. | −$472M |
+| Cost above normal payroll running | Development cost is only in the high case. | The replacement and the original system are spending that would have happened. | Include it centrally. | +$221M |
+| Cost above normal payroll running | Money allocated to March 2027 is counted, although not yet spent. | No reason on record. | Count only spending to March 2025. | −$473M |
 | the whole record | Overpayments of C$3.6 billion are left out. | They are transfers. |  |  |
 | the whole record | The C$4.8 billion internal cost is not used as it is. | It includes development and the normal cost of running a payroll. |  |  |
 

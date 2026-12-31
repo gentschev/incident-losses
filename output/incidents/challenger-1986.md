@@ -71,11 +71,11 @@ The fleet stood still for 32 months. Satellites waited or moved to other rockets
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Orbiter, satellite and boosters | The orbiter counts at the share of its design flights still left. | Property counts at its value before the loss. | Count the full price of the replacement. | +$546M |
-| Orbiter, satellite and boosters | The $3.2B given by NASA in March 1986 is the high case only. | The page does not list what is in it. | Use it as the central value. | +$1.64B |
+| Orbiter, satellite and boosters | The orbiter counts at the share of its design flights still left. | Property counts at its value before the loss. | Count the full price of the replacement. | +$536M |
+| Orbiter, satellite and boosters | The $3.2B given by NASA in March 1986 is the high case only. | The page does not list what is in it. | Use it as the central value. | +$1.63B |
 | Recovery, inquiry and booster repair | Repair of the booster joint counts as loss. | The joint was faulty. | Count only the first estimate for the redesign. | −$532M |
 | Fleet standing still for 32 months | The row is left blank, so the total is a floor. | Nobody has measured it. |  |  |
-| Orbiter, satellite and boosters | Nothing is taken off the other equipment for age. | The satellite was new. No source gives the age of the rest. The boosters are not named in the list and may be missing. | Leave the equipment out. | −$2.34B |
+| Orbiter, satellite and boosters | Nothing is taken off the other equipment for age. | The satellite was new. No source gives the age of the rest. The boosters are not named in the list and may be missing. | Leave the equipment out. | −$2.35B |
 
 ## Lives and injuries
 

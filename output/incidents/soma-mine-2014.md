@@ -97,7 +97,7 @@ Standard values from `data/cost_model.toml`: `margin_mining` = 0.6, `range_allow
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost margin on coal | Use the contract price of 2009 | It is the price the state company paid the operator. The basis does not say why it was not raised to 2014. | Use the 40 lira of the high value | +$16.5M |
+| Lost margin on coal | Use the contract price of 2009 | It is the price the state company paid the operator. The basis does not say why it was not raised to 2014. | Use the 40 lira of the high value | +$16.7M |
 | Loss of the mine | Value the mine at a share of the cost of a new one | The contract of 15 million tons was nearly used up, so little of its life was left. No book value was found. | Use half, as in the high value | +$119M |
 | Rescue, sealing and court costs | Scale the response to Upper Big Branch by wages | No cost of the rescue was found. The other mine disaster in the data set has company figures. | Leave the row without an amount | not worked out |
 

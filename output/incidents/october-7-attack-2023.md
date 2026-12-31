@@ -145,7 +145,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_low` = 0.4, `range
 | Homes, farms, vehicles, public buildings | The three-year fund total of NIS 8.3 billion is not used. | It includes later war damage, including missile strikes in 2025 and 2026. |  |  |
 | Rescue, identification and site clearing | The NIS 19 billion five-year plan is not adopted. | A quarter is new development, and part of the rest was caused by the later war. | Count the NIS 14 billion rehabilitation part. | not worked out |
 | Farms and businesses, first months | All of it is a loss to society. | The area was closed, so nobody replaced the work. |  |  |
-| Housing the evacuees | Housing costs are counted until people could return, although the later war kept many away longer. | They left because the attack made their homes unusable or unsafe, and no source separates the two causes. | Count only the south's share of what was paid to January 2024. | −$821M |
+| Housing the evacuees | Housing costs are counted until people could return, although the later war kept many away longer. | They left because the attack made their homes unusable or unsafe, and no source separates the two causes. | Count only the south's share of what was paid to January 2024. | −$822M |
 
 ## Lives and injuries
 

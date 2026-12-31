@@ -49,7 +49,7 @@ Standard values from `data/cost_model.toml`: `machine_server_with_back_door_cent
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Cleaning servers with back doors | Every server is priced at three days of an administrator. | A server with a back door needs a search for what the attacker did. The days are assumed. | Add outside help for 2 percent, as in the high case. | +$534M |
+| Cleaning servers with back doors | Every server is priced at three days of an administrator. | A server with a back door needs a search for what the attacker did. The days are assumed. | Add outside help for 2 percent, as in the high case. | +$535M |
 
 ## Lives and injuries
 

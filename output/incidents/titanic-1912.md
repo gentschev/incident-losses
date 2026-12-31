@@ -48,7 +48,7 @@ To 2025 US dollars: divide by 0.2055 GBP for a dollar, then multiply by 32.5754 
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Ship, cargo and belongings | The building cost is used, with nothing taken off for age. | The ship was new and was insured for only two thirds of its cost. The £6M total of all claims includes life insurance and is not a loss measure. | Use the insured value of the hull. | −$79M |
+| Ship, cargo and belongings | The building cost is used, with nothing taken off for age. | The ship was new and was insured for only two thirds of its cost. The £6M total of all claims includes life insurance and is not a loss measure. | Use the insured value of the hull. | −$79.3M |
 
 ## Lives and injuries
 

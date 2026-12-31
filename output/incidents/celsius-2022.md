@@ -81,7 +81,7 @@ To 2025 US dollars: multiply by 1.1001 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Customers, less fees | Shares in the mining company count at the $20 set when they were handed over in 2024. | That was their value to customers on the day they got them. | Value them at the price of December 2026. *Disputed:* A reviewer would use the later price. Customers would then be made whole and the total would be about $0.6 billion. | −$234M |
+| Customers, less fees | Shares in the mining company count at the $20 set when they were handed over in 2024. | That was their value to customers on the day they got them. | Value them at the price of December 2026. *Disputed:* A reviewer would use the later price. Customers would then be made whole and the total would be about $0.6 billion. | −$628M |
 | Customers, less fees | Claims are counted at the prices of mid-2022. | The court fixed them at the date of the bankruptcy. A later rise in crypto prices is a forgone gain. |  |  |
 | Customers, less fees | The fees are taken off this row and counted in the last one. | They were paid from the same estate. In the low case customers lost nothing, so the fees are taken off the investors' row. |  |  |
 | Share investors of 2021 | The claim estimated in court is used and not the size of the sale that was announced. | No reason on record. | Use the $750 million announced. | +$165M |

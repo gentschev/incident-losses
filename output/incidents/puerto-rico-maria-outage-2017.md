@@ -86,12 +86,12 @@ To 2025 US dollars: multiply by 1.2821 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost output of firms and public services | The whole fall of output in fiscal 2018 stands for the effect of the outage. | Part of the fall came from storm damage, and relief spending hid another part. We let the two cancel, because no study measures the outage alone. | Take half of the fall. | −$2.16B |
-| Lost output of firms and public services | The $29B survey estimate is used only in the high case. | It is several times the whole measured fall in output. | Use it as the central value. | +$25.5B |
+| Lost output of firms and public services | The whole fall of output in fiscal 2018 stands for the effect of the outage. | Part of the fall came from storm damage, and relief spending hid another part. We let the two cancel, because no study measures the outage alone. | Take half of the fall. | −$2.15B |
+| Lost output of firms and public services | The $29B survey estimate is used only in the high case. | It is several times the whole measured fall in output. | Use it as the central value. | +$25.6B |
 | Inconvenience of households | The survey value of households is shown beside the loss and is not in the total. | The answers mostly express inconvenience, as for other blackouts. | Add it to the loss. *Disputed:* A reviewer would say that a value of household time should not be mixed with money lost. The row was moved for that reason. | not worked out |
 | Emergency repair of the grid | The repair counts in full. | A grid that kept working would not have needed it. | Take half, because the storm would also have damaged a strong grid. | −$2.49B |
 | Emergency repair of the grid | The later programme to modernise the grid is left out. | It is an upgrade. |  |  |
-| Emergency repair of the grid | Almost all of the $3.9B is put down to Maria. | The federal payments are listed by disaster declaration, and only $7.4M of $3.19B is not under Maria. Damage from Irma that Maria made worse cannot be told apart. | Take the whole sum. | +$12.8M |
+| Emergency repair of the grid | Almost all of the $3.9B is put down to Maria. | The federal payments are listed by disaster declaration, and only $7.4M of $3.19B is not under Maria. Damage from Irma that Maria made worse cannot be told apart. | Take the whole sum. | +$11.5M |
 
 ## Lives and injuries
 

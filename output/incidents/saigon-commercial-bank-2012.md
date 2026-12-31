@@ -69,7 +69,7 @@ The cost of courts, lawyers and liquidators was not looked up. The other large f
 |---|---|---|---|---|
 | Bank, principal less collateral | Unpaid interest of 193 trillion dong is left out. | It is not money that the bank handed over. The $27 billion headline includes it. |  |  |
 | Bank, principal less collateral | The court's value of the collateral is taken off. | The courts used it to set the amount embezzled. | Take nothing off. *Disputed:* A reviewer would say that the collateral is a valuation and not money received. The difference is about $5.3 billion. | +$5.27B |
-| Bank, principal less collateral | Only money embezzled from 2018 to 2022 is in the central amount. | That is what the courts found to be embezzled. Older loans were charged as a different offence. | Count all unpaid principal. | +$8.5B |
+| Bank, principal less collateral | Only money embezzled from 2018 to 2022 is in the central amount. | That is what the courts found to be embezzled. Older loans were charged as a different offence. | Count all unpaid principal. | +$3.23B |
 | Bond buyers not yet repaid | What had been paid by October 2026 is taken off. | It was paid from the wrongdoers' assets. |  |  |
 | Bank, principal less collateral | Nothing counts as a loss to society. | The borrower gained what the bank lost. |  |  |
 

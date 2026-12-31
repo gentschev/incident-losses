@@ -104,7 +104,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lifetime treatment of HIV | 8,000 infected people, with extra years of care for long survivors. | It is the number of the Institute of Medicine. The study of the cost does not cover the long survival after new drugs came. | Use the number of infected people from the CDC shares. | +$1.22B |
+| Lifetime treatment of HIV | 8,000 infected people, with extra years of care for long survivors. | It is the number of the Institute of Medicine. The study of the cost does not cover the long survival after new drugs came. | Use the number of infected people from the CDC shares. | +$1.77B |
 | Lost work while ill | Long survivors lose half of their work for ten years. | No study of the lost work was found. The half is assumed. | Count only the last three years of illness. | −$578M |
 | Lifetime treatment of HIV | Clotting factor itself is left out. | They needed it anyway. |  |  |
 | Lost work while ill | Lost earnings after death are left out. | Deaths are counted separately. |  |  |

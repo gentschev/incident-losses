@@ -65,8 +65,8 @@ Standard values from `data/cost_model.toml`: `range_reported_low` = 0.8.
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Moving people, demolition and filling the caverns | What the company set aside stands for the loss. | It covers moving about 60,000 people, demolition, filling the caverns and compensation. No survey of the damage was found. | Use the middle of the study for the state. | +$1.76B |
-| Moving people, demolition and filling the caverns | Moral damages are taken out. | Payments for distress are never part of the loss. | Leave them in. | +$131M |
-| Payments for moral damages | Every payment is taken as one family. | No count of families was found. | Use the homes that had been emptied. | −$32.7M |
+| Moving people, demolition and filling the caverns | Moral damages are taken out. | Payments for distress are never part of the loss. | Leave them in. | +$132M |
+| Payments for moral damages | Every payment is taken as one family. | No count of families was found. | Use the homes that had been emptied. | +$32.7M |
 | the whole record | A new claim of R$5bn by federal public defenders is not added. | It is a claim and not a result. |  |  |
 
 ## Lives and injuries

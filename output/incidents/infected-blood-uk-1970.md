@@ -109,7 +109,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | Care of infected people | The care amounts of the government's compensation tariff stand in for the cost of care, with unpaid care by families. | No tally of the actual cost of care was found. | Use the lowest care band for everyone with hepatitis C. | −$549M |
 | Care of infected people | Only people with long-term hepatitis C count, 11,800 of more than 30,000 infected. | Many others cleared the virus or died of other causes within ten years. | Count all chronic infections. | not worked out |
 | Lost work while alive | Six years of lost work for hepatitis C and fifteen for HIV. | The years are assumed. | Count twice the years for hepatitis C. | +$1.1B |
-| Compensation budget | The £11.8B is shown beside the loss. | It pays for injury, loss of autonomy and bereavement as well as care and earnings, and no split was published. | Take a third as care and earnings, as an earlier version did. | −$5.16B |
+| Compensation budget | The £11.8B is shown beside the loss. | It pays for injury, loss of autonomy and bereavement as well as care and earnings, and no split was published. | Take a third as care and earnings, as an earlier version did. | +$1.64B |
 
 ## Lives and injuries
 

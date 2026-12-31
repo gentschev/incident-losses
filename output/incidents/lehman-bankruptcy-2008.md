@@ -11,8 +11,10 @@ The largest bankruptcy in US history. Federal Reserve Bank of New York economist
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $68.8B | $83.6B | $96.3B |
-| Loss to society | $8.97B | $11.1B | $11.1B |
+| Loss to society | at least $8.97B | at least $11.1B | at least $11.1B |
 | Loss to those harmed, lives and injuries priced | $68.8B | $83.6B | $96.3B |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 
@@ -60,7 +62,7 @@ To 2025 US dollars: multiply by 1.4953 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Value lost in the bankruptcy process | The published range less the fees that have their own row. | The range contains the $6B of fees. | Leave the fees in, as the source does. | +$8.97B |
+| Value lost in the bankruptcy process | The published range less the fees that have their own row. | The range contains the $6B of fees. | Leave the fees in, as the source does. | none |
 | Value lost in the bankruptcy process | The share lost to society is left open. | Part is waste and part is transfer. The source does not split it. |  |  |
 | the whole record | The record is part of the financial crisis and is not added to totals. | The same loss is inside that record. |  |  |
 | the whole record | Unpaid claims of creditors are left out. | No reason on record beyond the scope: the record is about what the insolvency itself destroyed. |  |  |

@@ -56,7 +56,7 @@ Treatment of the sick worldwide. No figure for the whole epidemic was found.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| World output below the path without influenza | A small share is used although no effect was detected. | Data of that time could not show an effect below about a tenth of a percent. Zero is the low value. | Zero. *Disputed:* A reviewer would enter zero, or leave the row without an amount. | −$36.7B |
+| World output below the path without influenza | A small share is used although no effect was detected. | Data of that time could not show an effect below about a tenth of a percent. Zero is the low value. | Zero. *Disputed:* A reviewer would enter zero, or leave the row without an amount. | −$36.6B |
 | Treatment of the sick | Not measured. | No figure for the whole epidemic was found. |  |  |
 
 ## Lives and injuries

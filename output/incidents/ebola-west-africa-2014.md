@@ -73,8 +73,8 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Output below the earlier forecast | Iron ore is taken out for Sierra Leone. | The World Bank says that the mines closed for reasons unrelated to Ebola. | Keep it in, as the World Bank total does. *Disputed:* A reviewer would add that firms serving the mines also lost work, so part of the other shortfall has the same cause. | +$964M |
-| Output below the earlier forecast | The shortfall is added up to 2016. | Output had not returned to its path, and the final figure of the World Bank goes that far. | Stop at the end of 2015. | −$909M |
+| Output below the earlier forecast | Iron ore is taken out for Sierra Leone. | The World Bank says that the mines closed for reasons unrelated to Ebola. | Keep it in, as the World Bank total does. *Disputed:* A reviewer would add that firms serving the mines also lost work, so part of the other shortfall has the same cause. | +$965M |
+| Output below the earlier forecast | The shortfall is added up to 2016. | Output had not returned to its path, and the final figure of the World Bank goes that far. | Stop at the end of 2015. | −$908M |
 | Output below the earlier forecast | Final figures are used and not the forecast of October 2014 ($32.6B). | The high scenario of 2014 did not happen. |  |  |
 | Health response | All of the response money is counted as cost. | It was spent because of the epidemic. | Take out a fifth for lasting capacity. *Disputed:* A reviewer would separate standing capacity from active containment. | −$978M |
 | the whole record | The $53B of Huber and co-authors is not used. | More than two thirds of it is a price for lives, partly for more indirect deaths than its own text gives. |  |  |

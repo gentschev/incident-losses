@@ -103,12 +103,12 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Repair, replacement and recall costs | Stock, contracts and assets written off under the US consent decree count as loss. | They are goods and agreements that the recall made worthless. | Leave them out. | −$274M |
+| Repair, replacement and recall costs | Stock, contracts and assets written off under the US consent decree count as loss. | They are goods and agreements that the recall made worthless. | Leave them out. | −$270M |
 | Users who had to buy another machine | The settlement stands in for the loss of users. | No measure of what they spent was found. | The sum that a survey of users would give. | not worked out |
 | Lost margin on stopped sales | The row has no amount. | Philips says that sales fell but gives no amount. | Lost sales of the sleep business times a margin. | not worked out |
 | Settlement of injury claims | No medical cost is counted. | Harm to users is not established. | A row for care without an amount. | not worked out |
 | Users who had to buy another machine | Half of it is a loss to society. | A machine bought early keeps part of its value. |  |  |
-| Repair, replacement and recall costs | The 30M euros added to the provision in 2024 are counted beside the 113M decree charge of that year. | Philips lists them apart. In 2023 the decree charge contained the amount added to the provision, so up to 30M may be counted twice. | Take them off. | −$38.8M |
+| Repair, replacement and recall costs | The 30M euros added to the provision in 2024 are counted beside the 113M decree charge of that year. | Philips lists them apart. In 2023 the decree charge contained the amount added to the provision, so up to 30M may be counted twice. | Take them off. | −$34.3M |
 
 ## Lives and injuries
 

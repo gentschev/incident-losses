@@ -107,7 +107,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_low` = 0.6, `range_
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Goods looted from shops | Riot losses are split in half between stolen goods and damaged property. | Our assumption. It matters because stolen goods are not a loss to society. | Count all of it as damaged property. | +$319M |
+| Goods looted from shops | Riot losses are split in half between stolen goods and damaged property. | Our assumption. It matters because stolen goods are not a loss to society. | Count all of it as damaged property. | none |
 | Lost output in the city | The national multiplier is left to the high case. | It is a multiplier and not measured. | Include it centrally. | +$390M |
 | Emergency and restoration costs | New equipment bought afterwards is left out. | It is an improvement. The Department of Energy report counts it in its $350 million. |  |  |
 | the whole record | City tax losses are left out. | They are part of the same lost output. |  |  |

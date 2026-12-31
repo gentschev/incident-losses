@@ -11,8 +11,10 @@ Zillow bought homes at prices above what it could sell them for and shut the bus
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $442M | $674M | $1.07B |
-| Loss to society | $19M | $41.6M | $50.5M |
+| Loss to society | at least $19M | at least $41.6M | at least $50.5M |
 | Loss to those harmed, lives and injuries priced | $442M | $674M | $1.07B |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 
@@ -82,7 +84,7 @@ To 2025 US dollars: multiply by 1.1881 (US consumer prices).
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Loss on homes and loans | The share that is a loss to society is left blank. | The filing does not say how much went to home sellers as too high a price and how much was renovation and selling cost. |  |  |
-| Loss on homes and loans | Only the write-downs and the cost of ending the loans count, not the whole loss of the segment. | No reason on record. | Use the loss of the homes segment for 2021 less the closing costs. | +$374M |
+| Loss on homes and loans | Only the write-downs and the cost of ending the loans count, not the whole loss of the segment. | No reason on record. | Use the loss of the homes segment for 2021 less the closing costs. | +$420M |
 
 ## Lives and injuries
 

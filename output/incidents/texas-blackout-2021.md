@@ -112,7 +112,7 @@ To 2025 US dollars: multiply by 1.1881 (US consumer prices).
 
 ## Lives and injuries
 
-Deaths: 111 / 210 / 210 (low / central / high). FERC-NERC at least 210; Dallas Fed at least 111
+Deaths: 111 / 210 / 210 (low / central / high). FERC-NERC: at least 210 people died in the storm, most of them because of the power outages, so 210 is somewhat high for the blackout alone. The final state count of storm deaths is 246, of which 22 were traffic accidents. Dallas Fed: at least 111
 
 Serious injuries: not known (low / central / high). not sourced
 

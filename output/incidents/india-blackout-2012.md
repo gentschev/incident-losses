@@ -49,7 +49,7 @@ To 2025 US dollars: divide by 53.44 INR for a dollar, then multiply by 1.4022 (U
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost business and rail freight | The figure for the first outage is scaled to both by the number of people without power. | The $107.5 million was published on the day of the second outage, so it probably covers only the first. | Use the $107.5 million alone. | −$232M |
+| Lost business and rail freight | The figure for the first outage is scaled to both by the number of people without power. | The $107.5 million was published on the day of the second outage, so it probably covers only the first. | Use the $107.5 million alone. | −$234M |
 
 ## Lives and injuries
 

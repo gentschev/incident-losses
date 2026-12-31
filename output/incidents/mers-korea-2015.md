@@ -71,7 +71,7 @@ Standard values from `data/cost_model.toml`: `range_reported_low` = 0.8, `touris
 |---|---|---|---|---|
 | Fewer foreign visitors | Only foreign visitors are counted. An earlier part for services at home was dropped. | National output showed no visible effect. | Models from the time of the outbreak give $8B to $10B for the whole economy. | not worked out |
 | Fewer foreign visitors | Half is a loss to society. | Visitors went elsewhere. |  |  |
-| Response budget and treatment | Compensation to hospitals is taken out of the central value. | It pays for income that hospitals lost. It is not spending on the response. That lost income has no row of its own. | Count the whole budget. | +$213M |
+| Response budget and treatment | Compensation to hospitals is taken out of the central value. | It pays for income that hospitals lost. It is not spending on the response. That lost income has no row of its own. | Count the whole budget. | +$214M |
 
 ## Lives and injuries
 

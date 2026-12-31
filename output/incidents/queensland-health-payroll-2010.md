@@ -52,7 +52,7 @@ To 2025 US dollars: divide by 0.9658 AUD for a dollar, then multiply by 1.4022 (
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Payroll cost above normal running | The whole cost of fiscal 2010 stands for a normal year. | It is the last year mostly under the old system. It includes three costly months of the new one, which makes the excess too small. No growth of normal costs is allowed for, which makes it too large. | Take the Minister's A$1 billion as normal cost. *Disputed:* A reviewer noted that the estimate starts from the same published cost it is compared with. | −$701M |
+| Payroll cost above normal running | The whole cost of fiscal 2010 stands for a normal year. | It is the last year mostly under the old system. It includes three costly months of the new one, which makes the excess too small. No growth of normal costs is allowed for, which makes it too large. | Take the Minister's A$1 billion as normal cost. *Disputed:* A reviewer noted that the estimate starts from the same published cost it is compared with. | −$700M |
 | Payroll cost above normal running | The often quoted A$1.2 billion is not used as the loss. | It is the whole cost of running the payroll for eight years. | Use the whole cost. | +$751M |
 | Payroll cost above normal running | Forecast costs to 2017 are counted. | The payroll was already known to need the extra staff until it was replaced, and KPMG based the forecast on that. |  |  |
 

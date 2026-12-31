@@ -83,7 +83,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Paid by JPMorgan | The $1.7 billion that JPMorgan paid from its own money still counts as a loss. | The rule here is that money from a wrongdoer or stolen money is a return, and money from any other payer moves the loss. | Take it off as a recovery. *Disputed:* A reviewer would take it off, because the Justice Department calls it a penalty. The total would fall from about $12.0 billion to about $9.4 billion in 2025 dollars. | −$2.54B |
-| Customers and the insurer | Allowed claims are used and not the first estimate of principal. | Allowed claims are higher because people who gave money back received a claim in return. That money is also in the payments, so the latest claims and the latest payments belong together. | Start from $20 billion of principal. | −$4.2B |
+| Customers and the insurer | Allowed claims are used and not the first estimate of principal. | Allowed claims are higher because people who gave money back received a claim in return. That money is also in the payments, so the latest claims and the latest payments belong together. | Start from $20 billion of principal. | −$4.21B |
 | Customers and the insurer | What the insurance fund advanced and did not get back is not taken off. | It moved the loss to the fund. |  |  |
 | Customers and the insurer | The $2.2 billion from the Picower estate is treated as a return. | It was money taken out of the scheme. |  |  |
 | Trustee and lawyers | The costs are added in full. | The brokers' insurance fund paid them. They did not come out of the money for customers. |  |  |

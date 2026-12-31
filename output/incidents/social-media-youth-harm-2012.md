@@ -70,7 +70,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Treatment of anxiety, depression and self-harm | Left without an amount. | The size of the effect is disputed and no number of attributable cases is established. | Scale New Mexico's court-ordered cost to the country by population. That would be about $90B. | not worked out |
-| Settlements and awards | Meta's settlement counts at its highest amount in the central case. | No reason on record. $5.3B of it depends on what other companies do. | Use the guaranteed amount. | −$5.11B |
+| Settlements and awards | Meta's settlement counts at its highest amount in the central case. | No reason on record. $5.3B of it depends on what other companies do. | Use the guaranteed amount. | −$154M |
 
 ## Lives and injuries
 

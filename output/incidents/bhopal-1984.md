@@ -154,8 +154,8 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Medical care | Half of the victims' possible own spending counts. | The survey gives an upper limit. The half is ours. | Count all of it. | +$373M |
-| Lost work of disabled survivors | The number of disabled people is that of the settlement of 1989. | It is the figure of the Supreme Court. Amnesty puts the number of chronically ill at about 100,000. | Use 100,000 people, as in the high case. | +$2B |
+| Medical care | Half of the victims' possible own spending counts. | The survey gives an upper limit. The half is ours. | Count all of it. | +$372M |
+| Lost work of disabled survivors | The number of disabled people is that of the settlement of 1989. | It is the figure of the Supreme Court. Amnesty puts the number of chronically ill at about 100,000. | Use 100,000 people, as in the high case. | +$1.99B |
 | Lost work of disabled survivors | Earnings are Indian wages of the time. | The rule is to price what was lost where it was lost. This makes the money loss small against the human loss. |  |  |
 | the whole record | The published totals of $1.3B (de Grazia), $4B (Subramaniam and Morehouse) and the claim of $3.3B by India are not used. | They include deaths, or are claims made in court. | Use $1.3B as the total. | not worked out |
 | Polluted soil and groundwater | Left without an amount. | Most of the ground was never cleaned up and no full cost was found. | Use an estimate for cleaning the site. | not worked out |

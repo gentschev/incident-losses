@@ -103,7 +103,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Creditors, fraud part, less fees | Only bonds sold in 2000 and 2001, while the accounts were false, are counted as caused by the fraud. | The other debts were older. The rest of the creditors' loss, about $9.2 billion, is put down to the collapse of the telecoms market. | Count the loss of all creditors. | +$16.4B |
+| Creditors, fraud part, less fees | Only bonds sold in 2000 and 2001, while the accounts were false, are counted as caused by the fraud. | The other debts were older. The rest of the creditors' loss, about $9.2 billion, is put down to the collapse of the telecoms market. | Count the loss of all creditors. | +$16.5B |
 | Creditors, fraud part, less fees | The recovery of senior bonds is applied to all bonds sold in 2000 and 2001. | The plan of reorganization sets one rate for these bonds. |  |  |
 | Creditors, fraud part, less fees | The low amount counts only the bonds of May 2001. | It is the largest sale and the one closest to the collapse, so it is the surest to have rested on false accounts. This reason is ours. |  |  |
 | the whole record | The $11 billion of false entries is not counted. | It is the size of the false accounts, not a loss. |  |  |

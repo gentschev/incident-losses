@@ -119,11 +119,11 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lawyers and courts | The quarter is taken of all $21.1B of charges, not of the $13.9B paid by the end of 2004. | No reason on record. | The amount paid by the end of 2004. | −$3.11B |
+| Lawyers and courts | The quarter is taken of all $21.1B of charges, not of the $13.9B paid by the end of 2004. | No reason on record. | The amount paid by the end of 2004. | −$3.07B |
 | Lost profit on the two drugs | Only the profit the company expected to lose in 1997 and 1998 counts. | Later years would have been more sales of a harmful drug. | A longer period. | not worked out |
 | the whole record | No lung hypertension care and no lost work of patients is counted. | No reliable count of cases was found. | A row without an amount. | not worked out |
 | Valve operations and heart tests | About 5,000 operations, built from a rate of valve disorders and a share that needed surgery. | No count of operations exists. All users are treated as having taken the drugs for four months or more, which many did not; against that, doctors in the study did not look for the disorder in every patient. | The rate of the one clinic that was followed for 6.5 years, for all users. | +$1.52B |
-| Valve operations and heart tests | Only the tests of the settlement fund and of claimants count. | These are the only counts found. | One user in ten. | +$452M |
+| Valve operations and heart tests | Only the tests of the settlement fund and of claimants count. | These are the only counts found. | One user in ten. | +$451M |
 | Lawyers and courts | Charges booked from 1999 to 2004 are used as dollars of 2004. | The company booked them before it paid; the payments ran on for years after 2004. | Bring each charge to one year. | not worked out |
 
 ## Lives and injuries

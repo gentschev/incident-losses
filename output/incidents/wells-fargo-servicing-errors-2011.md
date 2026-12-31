@@ -11,8 +11,10 @@ The bank wrongly charged and repossessed on car loans, denied mortgage help beca
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $261M | $477M | $938M |
-| Loss to society | $40.7M | $122M | $407M |
+| Loss to society | at least $40.7M | at least $122M | at least $407M |
 | Loss to those harmed, lives and injuries priced | $261M | $477M | $938M |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 

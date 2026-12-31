@@ -55,7 +55,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25, `rang
 |---|---|---|---|---|
 | Repairs and longer warranties | Money set aside stands for money spent. | The makers publish provisions and not the cost of repairs done. | Use the total of about 8 trillion won given by The Bell, a Korean business newspaper. *Disputed:* A reviewer would say that a provision is a forecast. It was raised five times after 2015, so it may also be too low. | +$432M |
 | Repairs and longer warranties | All of it counts as a loss to society. | Repairs and new engines use up labour and materials. |  |  |
-| Repairs and longer warranties | The money paid to settle lawsuits is left out. | It is a different kind of cost, and it went to owners as compensation. | Add it. | +$70M |
+| Repairs and longer warranties | The money paid to settle lawsuits is left out. | It is a different kind of cost, and it went to owners as compensation. | Add it. | +$69.6M |
 
 ## Lives and injuries
 

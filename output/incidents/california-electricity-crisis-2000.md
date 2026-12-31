@@ -100,9 +100,9 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Higher prices paid by customers | The rise in prices counts as a loss to customers and as no loss to society. | Generators and traders gained the money. | Leave price rises out. *Disputed:* A reviewer would ask for one rule for price rises in all records. The Colonial Pipeline record leaves higher fuel prices out. | −$43.5B |
-| Higher prices paid by customers | All of the rise except real production cost counts, also the part from fair competition. | Customers paid all of it. Only the real cost of production bought them something. | Count only market power. | −$14.6B |
-| Higher prices paid by customers | Enron is taken at about $0.5B and not at $1.52B. | It was bankrupt and could not pay the face value. | Use the total as listed. | −$1.89B |
+| Higher prices paid by customers | The rise in prices counts as a loss to customers and as no loss to society. | Generators and traders gained the money. | Leave price rises out. *Disputed:* A reviewer would ask for one rule for price rises in all records. The Colonial Pipeline record leaves higher fuel prices out. | −$43.4B |
+| Higher prices paid by customers | All of the rise except real production cost counts, also the part from fair competition. | Customers paid all of it. Only the real cost of production bought them something. | Count only market power. | −$14.5B |
+| Higher prices paid by customers | Enron is taken at about $0.5B and not at $1.52B. | It was bankrupt and could not pay the face value. | Use the total as listed. | −$1.86B |
 | Higher prices paid by customers | The shares of summer 2000 are used for both years. | No reason on record. |  |  |
 | Blackouts and slower growth | Slower growth is only in the high case. | It was never measured well. | Add the allowance of Weare. | +$8.63B |
 | Lawyers | The bankruptcy of Pacific Gas and Electric has no row of its own. | The share of the settlements also has to cover it. Its professional fees were $33M by September 2001. |  |  |

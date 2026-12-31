@@ -145,7 +145,7 @@ aiid-634,loss_gross,,25000000,,USD,2024,scammers successfully siphoned $25 milli
 aiid-634,loss_gross,,200000000,,HKD,2024,"made 15 transactions as instructed to five local bank accounts"" --- totaling 200 million Hong Kong dollars",https://www.huffpost.com/entry/hong-kong-deepfake-meeting-scam_n_65c27630e4b069b665dd0aa8,,page
 aiid-634,loss_gross,,200000000,,HKD,2024,"made 15 transactions as instructed to five local bank accounts, which came to a total of HK$200m",https://www.theguardian.com/world/2024/feb/05/hong-kong-company-deepfake-video-conference-call-scam,3626,aiid_text
 aiid-639,loss_gross,,650.88,,CAD,2022,"CA$812.02, including CA$650.88 in damages",https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/,3674,aiid_text
-aiid-639,payment,,812.02,,CAD,2024,Air Canada was ordered to pay Moffatt a total of CA$812.02,https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/,3674,aiid_text
+aiid-639,payment,,812.02,,CAD,2024,Air Canada was ordered to pay [name] a total of CA$812.02,https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/,3674,aiid_text
 aiid-653,payment,,400000,,USD,2024,"pay $400,000 in total civil penalties",https://www.sec.gov/news/press-release/2024-36,3790,aiid_text
 aiid-655,loss_gross,,45000,,USD,2023,"lost $45,000 when the penny stocks he was told to buy nosedived",https://www.wsj.com/tech/fake-bill-ackman-cathie-wood-scam-a8df6ce7,3792,aiid_text
 aiid-655,loss_gross,,1300000,,USD,2023,represents a Nashville couple who lost $1.3 million,https://www.wsj.com/tech/fake-bill-ackman-cathie-wood-scam-a8df6ce7,3792,aiid_text
@@ -378,7 +378,7 @@ aiid-1679,loss_gross,,75,,USD,2026,It was a $75 damage fee from Lyft,https://www
 aiid-1681,loss_gross,,800000,,USD,2025,"A Georgia couple lost nearly $800,000 in a cryptocurrency scam",https://www.fox5atlanta.com/news/georgia-couple-loses-800k-sophisticated-cryptocurrency-scam.amp,7916,aiid_text
 aiid-1686,payment,,243000000,,USD,2025,"the jury said Tesla must also pay $43 million of a total $129 million in compensatory damages for the crash, bringing the total borne by the company to $243 million",https://incidentdatabase.ai/cite/1686,7940,aiid_text
 aiid-1686,payment,,243000000,,USD,2025,Tesla was required to [pay $243 million],https://moneywise.com/news/top-stories/tesla-cybercab-autopilot-crash-data-hacker-lawsuit,7939,aiid_text
-aiid-1686,payment,,129000000,,USD,2025,of a total $129 million in compensatory damages,https://apnews.com/article/tesla-miami-musk-benavides-selfdriving-autopilot-autonomous-vehicles-c342f2716b1ec4e9ede09b8e958751b7,7940,aiid_text
+aiid-1686,payment,,129000000,,USD,2025,of a total $129 million in compensatory damages,https://incidentdatabase.ai/cite/1686,7940,aiid_text
 aiid-1709,payment,,1070000,,USD,2026,"New Jersey fined the data center's operator, DataOne, $1.07 million",https://www.nytimes.com/2026/09/23/nyregion/data-center-pollution-new-jersey.html,7998,aiid_text
 aiid-1711,loss_gross,,104000,,INR,2026,I made a few more payments totalling over Rs 1.04 lakh through a digital payment app.,https://timesofindia.indiatimes.com/city/bengaluru/cm-vijay-deepfake-whatsapp-call-promises-rs-11-lakh-aid-bengaluru-man-loses-rs-1-lakh/articleshow/134215533.cms,8003,aiid_text
 aiid-1712,loss_gross,,250000,,GBP,2026,"A person has lost £250,000",https://www.bbc.com/news/articles/cx2zkp8vx9jo,8004,aiid_text

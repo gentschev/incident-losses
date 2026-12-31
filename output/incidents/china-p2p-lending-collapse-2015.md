@@ -11,8 +11,10 @@ Thousands of online lending platforms failed after fraud and defaults, starting 
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $46.1B | $91.6B | $151B |
-| Loss to society | $0 | $0 | $0 |
+| Loss to society | at least $0 | at least $0 | at least $0 |
 | Loss to those harmed, lives and injuries priced | $46.1B | $91.6B | $151B |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 

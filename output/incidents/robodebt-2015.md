@@ -93,7 +93,7 @@ To 2025 US dollars: divide by 1.552 AUD for a dollar, then multiply by 0.9666 (U
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Running and unwinding the scheme | 72 percent of the cost counts as spent on unlawful debts. | 381,000 of the 526,000 people given debts were refunded. | Count all of it. | +$209M |
-| Running and unwinding the scheme | The savings of the scheme are not taken off. | They are lower payments to people on benefits and not a gain. | Take them off, as the Royal Commission does. | −$146M |
+| Running and unwinding the scheme | The savings of the scheme are not taken off. | They are lower payments to people on benefits and not a gain. | Take them off, as the Royal Commission does. | −$258M |
 
 ## Lives and injuries
 

@@ -108,11 +108,11 @@ Standard values from `data/cost_model.toml`: `legal_injury_high` = 0.33, `legal_
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Damaged pipes, appliances and business losses | The fall in house values, $520M to $559M, is only in the high case. | It reflects the same pipes and health risk that are counted directly. | Count the fall in house values instead of the damage claims. | +$623M |
+| Damaged pipes, appliances and business losses | The fall in house values, $520M to $559M, is only in the high case. | It reflects the same pipes and health risk that are counted directly. | Count the fall in house values instead of the damage claims. | +$661M |
 | State spending on the emergency | New pipes count in full although they replaced very old ones. | No reason on record. The basis says that nothing was deducted. | Take off part of the pipe cost for age, as in the Merrimack Valley record. | not worked out |
 | Lower lifetime earnings of exposed children | A published letter is used as it stands. | No other estimate is on record. The basis notes that it is a letter and not a full study. | Use a lower number of children with raised lead levels. | not worked out |
 | State spending on the emergency | Spending to date from the state budget office is the central case. | No reason on record. The audit stops in March 2021. | Use the audited amount. | −$163M |
-| Lawyers and court | The fees that the lawyers asked for are used. | The final award was not read. | Use a quarter of the settlement. | −$50.7M |
+| Lawyers and court | The fees that the lawyers asked for are used. | The final award was not read. | Use a quarter of the settlement. | −$48.7M |
 | the whole record | Medical treatment of the outbreak of Legionnaires' disease has no row. | No reason on record. | Add the hospital cost of the cases. | not worked out |
 
 ## Lives and injuries

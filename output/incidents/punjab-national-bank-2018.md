@@ -56,7 +56,7 @@ The cost of courts, lawyers and liquidators was not looked up. The other large f
 |---|---|---|---|---|
 | Fraud less property restored | Property that was attached but not handed over is not taken off. | The court allowed the sale of property worth 2,565.90 crore rupees in September 2024, and the money from the sales goes into deposits at the banks. Only 125 crore had been handed over in December 2024 and 310 crore by late 2025. | Take off everything attached in the Choksi case. *Disputed:* A reviewer would say that one magazine (Fortune India) calls this property already restored to the banks. The statements of the enforcement agency do not support that. | −$423M |
 | Fraud less property restored | Nothing counts as a loss to society. | The jewellers gained what the bank lost. |  |  |
-| Fraud less property restored | The later figure for property handed over in the Choksi case is used. | It is the newest that was found. | Use the 125 crore of December 2024. | +$34.2M |
+| Fraud less property restored | The later figure for property handed over in the Choksi case is used. | It is the newest that was found. | Use the 125 crore of December 2024. | +$34.7M |
 
 ## Lives and injuries
 

@@ -182,10 +182,10 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Work still owed under the 2024 agreement | The R$100B for governments is left out of the central case. | It pays for public programmes and is not tied to damage. | Count half, as in the high case. | +$9.52B |
-| Lost homes and income, foundation payments | Half of the compensation replaces property and income, the rest is distress. The monthly aid counts in full. | No published split was found. The share is ours, and it is the same as for the final programme. | Count two thirds. | +$545M |
+| Lost homes and income, foundation payments | Half of the compensation replaces property and income, the rest is distress. The monthly aid counts in full. | No published split was found. The share is ours, and it is the same as for the final programme. | Count two thirds. | +$553M |
 | Lost homes and income, final programme | Half of the final programme replaces property and income. | Most people got an equal payment of R$35,000. The share is ours. | Count two thirds. | +$587M |
-| Lost margin while the mine stood still | Only the value lost by selling the ore after 2053 counts. | The mine reopened, so the ore is sold later. The Brumadinho record is done in the same way. | Count all of the lost profit. | +$4.11B |
-| Lost margin while the mine stood still | While the mine stood still, a tonne is priced at Vale's profit on pellets. | Samarco had no sales in those years, and prices moved a lot. Vale sold the same product. | Use Samarco's own profit of 2014 for all five years. | +$647M |
+| Lost margin while the mine stood still | Only the value lost by selling the ore after 2053 counts. | The mine reopened, so the ore is sold later. The Brumadinho record is done in the same way. | Count all of the lost profit. | +$4.09B |
+| Lost margin while the mine stood still | While the mine stood still, a tonne is priced at Vale's profit on pellets. | Samarco had no sales in those years, and prices moved a lot. Vale sold the same product. | Use Samarco's own profit of 2014 for all five years. | +$627M |
 | the whole record | The larger estimate of lost regional output, R$225B to R$267B, is not used. | It compares two states with others during a recession, so the effect of the dam is hard to separate. | Use it instead of the separate parts. | not worked out |
 
 ## Lives and injuries

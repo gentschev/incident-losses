@@ -124,8 +124,8 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | American Airlines lost margin | A quarter is a loss to society. | Most passengers could book with rivals at once. |  |  |
-| Jet and helicopter | Both are valued below their price new, the jet by a straight line and the helicopter at half. | The aircraft lost was older than the published values. | The ten-year jet value and the helicopter's cost new in 2025 dollars. | +$13.3M |
-| Payments to families | The average of the Comair crash of 2006 is used for each of the dead. | It is the US crash with a total from government records that we found. In both crashes the US government carries part of the blame. | Use the amount that brokers expected. | +$312M |
+| Jet and helicopter | Both are valued below their price new, the jet by a straight line and the helicopter at half. | The aircraft lost was older than the published values. | The ten-year jet value and the helicopter's cost new in 2025 dollars. | +$13.4M |
+| Payments to families | The average of the Comair crash of 2006 is used for each of the dead. | It is the US crash with a total from government records that we found. In both crashes the US government carries part of the blame. | Use the amount that brokers expected. | +$78.1M |
 
 ## Lives and injuries
 

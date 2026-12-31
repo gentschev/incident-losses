@@ -62,7 +62,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Clean-up, new homes, property and crops | The regional forecast of 1978 is the central case and not the money that was paid. | No reason on record. | Use the settlements that were paid. | +$1.05B |
+| Clean-up, new homes, property and crops | The regional forecast of 1978 is the central case and not the money that was paid. | No reason on record. | Use the settlements that were paid. | +$1.09B |
 | Clean-up, new homes, property and crops | A small part for illness stays in. | It could not be separated. |  |  |
 
 ## Lives and injuries

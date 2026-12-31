@@ -93,7 +93,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Banks, lawyers and brokers that paid | What banks, law firms, brokers, the auditor and the insurers paid still counts as a loss. | They paid from their own money, so the loss moved to them. The rule here is that money from a wrongdoer or stolen money is a return, and money from any other payer moves the loss. | Take it off as a recovery. *Disputed:* A reviewer would say that the banks served the scheme and earned from it. The total would be about $4.2 billion in 2025 dollars. | −$3.11B |
+| Banks, lawyers and brokers that paid | What banks, law firms, brokers, the auditor and the insurers paid still counts as a loss. | They paid from their own money, so the loss moved to them. The rule here is that money from a wrongdoer or stolen money is a return, and money from any other payer moves the loss. | Take it off as a recovery. *Disputed:* A reviewer would say that the banks served the scheme and earned from it. The total would be about $4.2 billion in 2025 dollars. | −$3.1B |
 | Investors, less fees | The $3 billion of paper profit is left out. | It was never paid in. |  |  |
 | Investors, less fees | The fees are taken off this row and counted in the last one. | They were paid from the estate. |  |  |
 

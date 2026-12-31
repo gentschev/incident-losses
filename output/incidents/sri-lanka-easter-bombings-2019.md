@@ -79,7 +79,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost tourism | The fall from 2018 to 2019 is the loss. Growth that would have happened is not counted. | The size of the growth that would have happened is not known. | Against normal months of the season. | +$31.7M |
+| Lost tourism | The fall from 2018 to 2019 is the loss. Growth that would have happened is not counted. | The size of the growth that would have happened is not known. | Against normal months of the season. | +$31.2M |
 | Lost tourism | Half is a loss to society. | Many tourists went to other countries. |  |  |
 | Lost tourism | Trade lost under the curfew is not counted. | No amount was found. | Add an amount, if one is found. | not worked out |
 

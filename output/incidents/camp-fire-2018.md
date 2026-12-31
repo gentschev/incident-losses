@@ -86,12 +86,12 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Property | Insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Use the capital loss of Wang and others. | +$4.1B |
-| Property | The Munich Re total of $16.5B is the high case and not the central one. | The central value uses the same method as for the other fires. Munich Re has a higher insured loss, $12.5B, than the insurers reported. | Use Munich Re. | +$6.54B |
+| Property | Insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Use the capital loss of Wang and others. | +$4.09B |
+| Property | The Munich Re total of $16.5B is the high case and not the central one. | The central value uses the same method as for the other fires. Munich Re has a higher insured loss, $12.5B, than the insurers reported. | Use Munich Re. | +$6.53B |
 | Property | Nothing is taken off for the age of the houses. | Insurance payments are capped by the policy, and no source gives the age of the houses. |  |  |
 | Debris and firefighting | The programme cost of $1.35B is used and not the $3.4B of the recovery plan. | It is the reported cost of the finished work. The plan multiplied the number of buildings by an average. No fire in this data set uses that table. | Use the plan. | +$2.68B |
 | Lawyers | The part of the settlements that belongs to this fire is set by reported insured loss. | No source divides the $25.5B by fire. It also covers a smaller fire of 2015, which is not in the divisor. |  |  |
-| Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. | Start from the figure of Aon. | +$2.31B |
+| Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. | Start from the figure of Aon. | +$2.3B |
 
 ## Lives and injuries
 

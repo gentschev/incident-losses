@@ -119,12 +119,12 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Repairs and destroyed cars | Cars that were stored or resold are taken to have lost a quarter of their value. | They stood for a year or more. No source gives the loss. | Assume that all stored cars were destroyed. | +$3.15B |
+| Repairs and destroyed cars | Cars that were stored or resold are taken to have lost a quarter of their value. | They stood for a year or more. No source gives the loss. | Assume that all stored cars were destroyed. | none |
 | Owners and Volkswagen, moved | What US owners got above the resale value of their cars counts as a loss that moved to Volkswagen. It is not a loss to society. | Owners gained what Volkswagen paid. | *Disputed:* A reviewer would say that the payments to owners exceed what the owners lost. | not worked out |
 | the whole record | Fines and the payments into environmental funds are not counted. | They are transfers to governments. |  |  |
 | the whole record | Health harm is recorded as deaths only. | The two health studies use values per death that differ almost five times. |  |  |
 | Write-offs and lost sales | A quarter of the lost sales and write-offs is a loss to society. | Buyers could turn to other makers at once. |  |  |
-| Repairs and destroyed cars | Each repair is counted at 70 euros. | 60 euros is what garages were paid, by a report of the German Press Agency seen in a second source, and 10 euros is the price of the part. | Count the 60 euros alone. *Disputed:* A reviewer would add Volkswagen's own cost of writing and testing the software, which is not published. It would move money from the next row to this one. | −$159M |
+| Repairs and destroyed cars | Each repair is counted at 70 euros. | 60 euros is what garages were paid, by a report of the German Press Agency seen in a second source, and 10 euros is the price of the part. | Count the 60 euros alone. *Disputed:* A reviewer would add Volkswagen's own cost of writing and testing the software, which is not published. It would move money from the next row to this one. | none |
 
 ## Lives and injuries
 

@@ -102,7 +102,7 @@ a statistical interval.
 `unit` separates five things:
 
 - `event`: one incident with one start
-- `programme`: one root cause that ran for years, such as asbestos or opioid marketing
+- `programme`: one root cause that ran for years, such as asbestos or opioid marketing. **Listed separately, not in the counts or fits**
 - `many_cases`: a total over many separate cases, such as US Covid-19 relief fraud. **Never counted**
 - `part_of_other`: a piece of a larger record, such as Lehman within the 2007-09 crisis. **Never counted**
 - `annual_aggregate`: a yearly total of many incidents, such as FBI cybercrime reports. **Never
@@ -111,7 +111,7 @@ a statistical interval.
 Modelled scenarios are not counted either. Costs that happened in a feared-but-small event are counted if they
 are large enough.
 
-An incident belongs to the year it started. A fraud or other misconduct recorded as one event belongs to the year it was found or collapsed, because that is when the loss became known, so money taken before 2000 is in the counts for some of them. A `programme` belongs to the year it began.
+An incident belongs to the year it started. A fraud or other misconduct recorded as one event belongs to the year it was found or collapsed, because that is when the loss became known, so money taken before 2000 is in the counts for some of them. A `programme` has no one date. The year given is the start of the harm or, where the recorded cost is a recall or lawsuits, the year of those. The years are therefore not comparable, and programmes are left out of the counts.
 
 ## Disputed choices
 
@@ -124,6 +124,8 @@ Alpha is estimated by maximum likelihood with a small-sample correction, and the
 resampling incidents. The reciprocal, xi, is the shape parameter that insurance models use. An alpha
 below 1 means the average is set by the largest loss that can happen, so the past average is a poor
 guide.
+
+The fit is the simplest there is, and the interval covers chance alone. No fit is shown for fewer than 10 losses. Losses that share an assumption, such as the clean-up cost of the worms, are treated as independent although they are not.
 
 Two biases matter. Missing incidents near the threshold make alpha look smaller (a heavier tail)
 because the largest events are the ones that get recorded. Selecting famous incidents does the same.

@@ -4,8 +4,13 @@ Above a threshold u, heavy-tailed losses are roughly Pareto: P(X > x | X > u) = 
 A smaller alpha is a heavier tail. xi = 1 / alpha is the shape parameter of the generalised Pareto
 distribution that insurance catastrophe models use. At xi >= 0.5 the variance is infinite; at xi >= 1
 the mean is.
+
+This is the simplest fit: one exponent and nothing else. The interval covers chance alone. It says nothing about incidents
+that were never found, about errors in the single estimates, or about an assumption that several estimates share.
 """
 import math, random
+
+MIN_FIT = 10          # no fit is reported on fewer losses. With 5 to 9 the interval is biased, because resamples with fewer than 5 have to be dropped
 
 
 def alpha_mle(xs, u):

@@ -70,7 +70,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 | the whole record | Use the costs in the filing in place of the usual 3 percent of the fines | A documented cost comes before the rule. 3 percent of the $1.6 billion of fines would be only $48 million. |  |  |
 | Overpayment by public buyers | Leave blank what public buyers overpaid | The bribes were more than $1.4 billion, but the overpayment was not measured. The fines do not measure it either. | Take the bribes as a floor for the overpayment | not worked out |
 | the whole record | Treat the case as one event dated November 2006 | It is dated by when it was found. The conduct began in 2001. | Class it as a programme that ran for several years *Disputed:* A reviewer would not class a fraud of many years as an event. | not worked out |
-| Outside advisers, two years to September 2009 | Count all adviser costs as legal cost in the central value | The filings give one sum for investigations and new controls and do not split it. | Take off the assumed 40 percent for new controls | −$532M |
+| Outside advisers, two years to September 2009 | Count all adviser costs as legal cost in the central value | The filings give one sum for investigations and new controls and do not split it. | Take off the assumed 40 percent for new controls | −$828M |
 | the whole record | Count the three years to September 2009 | Costs fell by four fifths in 2009, and the parts read of the report for 2010 name no such cost for that year. | Read the later reports and add the cost of the monitor | not worked out |
 
 ## Lives and injuries

@@ -9,7 +9,7 @@ import json, statistics, sys
 from collections import Counter
 from common import *
 from build import losses
-from tail import alpha_mle, bootstrap, poisson_ci
+from tail import MIN_FIT, alpha_mle, bootstrap, poisson_ci
 from workings import evaluate, functions
 
 AI = DATA / "ai"
@@ -18,7 +18,7 @@ ROLES = "cause tool target claimed_only".split()
 EVIDENCE = "established reported victim_or_press inferred".split()
 MAJORITY = "yes unknown no".split()                  # did more than half of the loss depend on the AI?
 TECHNOLOGY = "generative other_machine_learning fixed_rules unknown none".split()
-LOSS_EVIDENCE = ["counted", "stand_in", "modelled"]      # counted from the event | a payment used in place of a missing figure | output of an economic model
+LOSS_EVIDENCE = ["counted", "stand_in", "modelled"]      # counted from the event | a payment used in place of a missing figure | output of an economic model, or our own allowance
 AI_UNITS = "event campaign many_cases annual_aggregate".split()
 AMOUNT_KINDS = "loss_gross loss_net recovered extra_cost payment claimed attempted write_down market_value programme_total".split()
 CLASSES = "loss_amount loss_no_amount payment_only attempt_only none".split()
@@ -58,6 +58,7 @@ def check(L, A, S):
                 errs.append(f"{r['loss_id']}: central loss is neither a published amount nor calculated")
             try: prices.to_target(1.0, r["currency"], r["price_year"])
             except (KeyError, ValueError) as x: errs.append(f"{r['loss_id']}: {x}")
+        if r["may_overlap"] and r["may_overlap"] not in ids: errs.append(f"{r['loss_id']}: may_overlap names an unknown loss")
     for a in A:
         if a["loss_id"] not in set(ids): errs.append(f"amount for unknown {a['loss_id']}")
         if a["kind"] not in AMOUNT_KINDS or a["read"] not in READS: errs.append(f"{a['loss_id']}: amount kind or read")
@@ -93,7 +94,7 @@ def summary(R):
     out["tail"] = []
     for u in (1e6, 3e6, 1e7, 3e7):
         t = alpha_mle(x, u)
-        if t: out["tail"].append({"above": u, "n": t["n"], "alpha": t["alpha"], "boot_90": bootstrap(x, u)})
+        if t and t["n"] >= MIN_FIT: out["tail"].append({"above": u, "n": t["n"], "alpha": t["alpha"], "boot_90": bootstrap(x, u)})
     return out
 
 
@@ -109,7 +110,7 @@ def main():
         else:
             v = {q: P.to_target(num(r[f"loss_{q}"]), r["currency"], r["price_year"]) if r["loss_central"] else None for q in Q}
             soc = v["central"] * num(r["society_share"]) if v["central"] is not None and r["society_share"] else None
-        rows.append({**{k: r[k] for k in ("loss_id", "aiid_ids", "incident_id", "name", "date", "country", "loss_type", "technology", "ai_role", "ai_evidence", "majority_from_ai", "unit", "coverage", "loss_evidence", "confidence", "deaths", "serious_injuries")},
+        rows.append({**{k: r[k] for k in ("loss_id", "aiid_ids", "incident_id", "name", "date", "country", "loss_type", "technology", "ai_role", "ai_evidence", "majority_from_ai", "unit", "coverage", "loss_evidence", "confidence", "may_overlap", "deaths", "serious_injuries")},
                      "year": int(r["date"][:4]), **{f"loss_{q}_2025usd": v[q] for q in Q}, "society_central_2025usd": soc})
     rows.sort(key=lambda r: -(r["loss_central_2025usd"] or 0))
     write_csv(OUT / "ai_losses_2025usd.csv", [{k: round(v) if isinstance(v, float) else v for k, v in r.items()} for r in rows])
@@ -131,6 +132,7 @@ def main():
          "by_type": {k: summary([r for r in real if r["loss_type"] == k]) for k in LOSS_TYPES if any(r["loss_type"] == k for r in real)},
          "by_evidence": {k: summary([r for r in real if r["ai_evidence"] == k]) for k in EVIDENCE[:2]},
          "by_majority": {k: summary([r for r in real if r["majority_from_ai"] == k]) for k in MAJORITY},
+         "without_overlap": summary([r for r in real if not r["may_overlap"]]), "fraud_without_overlap": summary([r for r in real if r["loss_type"] == "fraud_theft" and not r["may_overlap"]]),
          "whole": summary([r for r in real if r["coverage"] != "part"]),
          "generative_majority": summary([r for r in real if r["technology"] == "generative" and r["majority_from_ai"] == "yes"]),
          "by_year": {y: summary([r for r in real if r["year"] == y]) for y in range(2015, LAST + 1)}}
@@ -144,12 +146,14 @@ def main():
     head = "| | Losses with an amount | Total | $100K or more | $1M | $10M | $100M | $1B |"; bar = "|---|---|---|---|---|---|---|---|"
     line = lambda n, s: f"| {n} | {s['n']} | {money(s['total'])} | " + " | ".join(str(s["at_least"][str(int(t))]) for t in STEPS[:5]) + " |"
     T += ["", "## Losses by size", "", head, bar, line("All", R["all_real_ai"]), line("Of these, generative AI", R["generative"]), line(f"Of these, started {FIRST}-{LAST}", R["window_all"]),
-          line("Of these, generative AI, and more than half of the loss depended on it", R["generative_majority"]), line("Without campaigns of which only some victims are known", R["whole"]),
+          line("Of these, generative AI, and more than half of the loss depended on it", R["generative_majority"]), line("Without campaigns of which only some victims are known", R["whole"]), line("Without a loss that may repeat part of another", R["without_overlap"]),
           "", "Left out of every count in this file:", "", head, bar] + [line(k[0].upper() + k[1:], v) for k, v in R["left_out"].items()]
     for title, key, nm in (("What the AI did", "by_role", {"cause": "AI's own error or action", "tool": "People used AI", "target": "The AI system was attacked"}),
                            ("Kind of loss", "by_type", {}), ("Evidence that AI was involved", "by_evidence", {}),
                            ("Did more than half of the loss depend on the AI?", "by_majority", {})):
         T += ["", f"## {title}", "", head, bar] + [line(nm.get(k, k.replace("_", " ")), v) for k, v in R[key].items()]
+    pair = [(r["name"], next(q["name"] for q in rows if q["loss_id"] == r["may_overlap"]), r["loss_central_2025usd"]) for r in real if r["may_overlap"]]
+    T += ["", "## Possible double counting", ""] + [f"\"{a}\" ({money(x)}) may share claims with \"{b}\". The sources do not say. Without it, fraud and theft add up to {money(R['fraud_without_overlap']['total'])} and not {money(R['by_type']['fraud_theft']['total'])}." for a, b, x in pair]
     T += ["", "## By start year", "", head, bar] + [line(y, v) for y, v in R["by_year"].items() if v["n"]]
     T += ["", "## Tail shape", "", "alpha is the Pareto exponent: a loss at least ten times larger is 10^alpha times rarer.", "", "| Population | Above | n | alpha (90% bootstrap) |", "|---|---|---|---|"]
     for n, s in (("All", R["all_real_ai"]), (f"Started {FIRST}-{LAST}", R["window_all"]), ("People used AI", R["by_role"]["tool"]), ("AI's own error or action", R["by_role"]["cause"])):

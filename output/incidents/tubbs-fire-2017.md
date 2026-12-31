@@ -88,11 +88,11 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Property | Reported insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Count the insured loss alone. | −$2.65B |
+| Property | Reported insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Count the insured loss alone. | −$2.66B |
 | Property | Nothing is taken off for the age of the houses. | Insurance payments are capped by the policy, and no source gives the age of the houses. |  |  |
 | Lawyers | The settlement of Pacific Gas and Electric is the measure for lawyers although the state cleared the company. | The company settled the claims for this fire all the same. | Leave the row out. | −$331M |
 | Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. For Tubbs the reports are from the first four months, and the University of California (UCLA) prints claims of $8.76B, a figure we could not trace. The high case covers it. | Start from the figure of Aon. | +$4.13B |
-| Property | The reported losses of Sonoma County are divided between two fires by buildings destroyed. | The regulator reports by county and not by fire. | Take the whole county. | +$2.64B |
+| Property | The reported losses of Sonoma County are divided between two fires by buildings destroyed. | The regulator reports by county and not by fire. | Take the whole county. | +$2.71B |
 | Lawyers | The part of the settlements that belongs to this fire is set by reported insured loss. | No source divides the $25.5B by fire. It also covers a smaller fire of 2015, which is not in the divisor. |  |  |
 
 ## Lives and injuries

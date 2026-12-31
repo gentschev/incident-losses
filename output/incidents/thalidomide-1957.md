@@ -100,7 +100,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Care and extra living costs | £13,000 a year for each survivor. | British survivors spent £40,594 a year, and German ones, about 60 percent of all, much less. The average is ours. | The British figure for all. | +$11B |
-| Care and extra living costs | An average of 4,000 survivors over 45 adult years. | No reason on record. | 5,000, the central count of severely disabled survivors in the record. | +$1.3B |
+| Care and extra living costs | An average of 4,000 survivors over 45 adult years. | No reason on record. | 5,000, the central count of severely disabled survivors in the record. | +$1.72B |
 | Lost earnings of survivors | The middle of the figure without interest and the figure with interest. | No reason on record. | The figure without interest. | −$841M |
 | Lost earnings of survivors | British earnings and the British share of people unable to work stand for all countries. | No reason on record. | The German share of 32.8 percent. | −$338M |
 | Payments to survivors | Later state pensions are left out of this memo row. | They were not totalled. | Add them up. They would raise the memo row, not the loss. | not worked out |

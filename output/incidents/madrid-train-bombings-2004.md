@@ -120,7 +120,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Lost wages and the stoppage of 12 March | The protest strike and march count as loss caused by the attack. | The study counts them. | Leave them out as a reaction. | −$122M |
-| Trains, track and homes | 15M euros are added for four trains. | The table of the paper does not appear to include them. | The figure of the paper alone. | −$31.9M |
+| Trains, track and homes | 15M euros are added for four trains. | The table of the paper does not appear to include them. | The figure of the paper alone. | −$31.8M |
 
 ## Lives and injuries
 

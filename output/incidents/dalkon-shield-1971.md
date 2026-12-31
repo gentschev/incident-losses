@@ -97,10 +97,10 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Hospital and later care | 50,000 women treated in hospital. | Between 20,000 and the 95,600 claims for more than the simple payment, and below the 90,000 that the maker counted as injured. No count of hospital stays exists. | All of those claims. *Disputed:* A reviewer would not read the number of claims as a number of injuries, since many claims were for minor harm. | +$1.08B |
-| Hospital and later care | Later care adds a third to the hospital cost. | Close to the ratio in a US study of pelvic infection (Althaus 1992). | No later care. | −$296M |
-| Lost work | The ratio of indirect to direct cost of pelvic infection stands for lost work. | No study of lost work among these women was found. The infection is the same. | The full ratio, with early deaths. | +$92.8M |
-| Lawyers and courts | A quarter of the payments is added to the documented defence cost. | The defence cost is one side only; the claimants' side is not documented. | The quarter alone. | −$260M |
+| Hospital and later care | 50,000 women treated in hospital. | Between 20,000 and the 95,600 claims for more than the simple payment, and below the 90,000 that the maker counted as injured. No count of hospital stays exists. | All of those claims. *Disputed:* A reviewer would not read the number of claims as a number of injuries, since many claims were for minor harm. | +$1.59B |
+| Hospital and later care | Later care adds a third to the hospital cost. | Close to the ratio in a US study of pelvic infection (Althaus 1992). | No later care. | −$437M |
+| Lost work | The ratio of indirect to direct cost of pelvic infection stands for lost work. | No study of lost work among these women was found. The infection is the same. | The full ratio, with early deaths. | +$92M |
+| Lawyers and courts | A quarter of the payments is added to the documented defence cost. | The defence cost is one side only; the claimants' side is not documented. | The quarter alone. | −$264M |
 | Payments to injured women | Payments from the 1970s to 2000 are added without bringing them to one year. | No reason on record. | Deflate each payment. The yearly split was not found. | not worked out |
 
 ## Lives and injuries

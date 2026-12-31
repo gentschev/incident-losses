@@ -73,7 +73,7 @@ Standard values from `data/cost_model.toml`: `range_reported_low` = 0.8.
 | Ford's lost operating profit | Count the loss of one customer of the mill | Ford published figures. Losses of other customers are not in the record. | Leave out customers, as some other records do *Disputed:* A reviewer would treat losses along the supply chain the same way in every record and check that one shortfall is not counted twice. | not worked out |
 | Ford's lost operating profit | Count half as a loss to society | Rivals sold trucks to some buyers, and part of the extra cost is import duty, which is a transfer. The parts are not measured. |  |  |
 | Ford's lost operating profit | Use the net effect that Ford gives for 2026 | It is the only figure that takes account of both fires and of the trucks built later. Ford repeated it with ten months of the year known. | Leave the trucks built later out | +$483M |
-| Costs and lost profit of Novelis | Add up the booked costs, not the effect on cash | The effect on cash includes payments that only shift in time. The two figures agree within 1 percent. | Use the effect on cash | −$19.3M |
+| Costs and lost profit of Novelis | Add up the booked costs, not the effect on cash | The effect on cash includes payments that only shift in time. The two figures agree within 1 percent. | Use the effect on cash | −$14.5M |
 | Costs and lost profit of Novelis | Count about 65 percent as a loss to society | Half of the $1.13 billion of extra supply cost is taken as import duty, and half of the $133 million of lost profit as gained by rivals. US duty on imported aluminium was 50 percent, but the company does not give the amount. | Count all of it *Disputed:* The size of the duty is our assumption. | not worked out |
 
 ## Lives and injuries

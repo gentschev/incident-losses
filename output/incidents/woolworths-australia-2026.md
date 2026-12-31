@@ -63,7 +63,7 @@ Standard values from `data/cost_model.toml`: `margin_retail` = 0.3, `range_allow
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost profit of the supermarket group | JP Morgan's forecast is central and Morningstar's is high; a quarter is a loss to society. | UBS expects nearly all lost sales to go to other shops. | Use Morningstar. | +$131M |
+| Lost profit of the supermarket group | JP Morgan's forecast is central and Morningstar's is high; a quarter is a loss to society. | UBS expects nearly all lost sales to go to other shops. | Use Morningstar. | +$175M |
 
 ## Lives and injuries
 

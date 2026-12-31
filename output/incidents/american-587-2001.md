@@ -105,7 +105,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | the whole record | No lost bookings are counted. | They cannot be told apart from the effect of the attacks two months earlier. |  |  |
-| Aircraft and houses | Market value is used for the aircraft, not the $80M or $60M insured hull figures. | One method for the crash records: market value where known. | Use the insured property loss of $44M, which holds the insured value of the aircraft. | +$36.2M |
+| Aircraft and houses | Market value is used for the aircraft, not the $80M or $60M insured hull figures. | One method for the crash records: market value where known. | Use the insured property loss of $44M, which holds the insured value of the aircraft. | +$36.3M |
 
 ## Lives and injuries
 

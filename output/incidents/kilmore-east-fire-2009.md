@@ -98,11 +98,11 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Houses, contents and infrastructure | The losses of all fires of the day are divided by houses destroyed. | The Royal Commission gives costs only for all fires together. | Divide by deaths, 119 of 173. | +$151M |
+| Houses, contents and infrastructure | The losses of all fires of the day are divided by houses destroyed. | The Royal Commission gives costs only for all fires together. | Divide by deaths, 119 of 173. | +$278M |
 | Firefighting, inquiry and recovery | Half of the money of the reconstruction authority is taken off. | It paid for rebuilding that is already counted as property. | Take off nothing. | +$380M |
 | the whole record | Losses of farms are not included. | The Royal Commission does not give them. |  |  |
-| Houses, contents and infrastructure | Insured loss is the claims reported by insurers, as for the other five fires in this data set. It is raised for uninsured homes by the 13 percent of the Royal Commission. | The Commission gives a share for this country. The ratio of 1.32 used for the American fires is from California. | Use the ratio of the American fires, 1.32. | +$70.7M |
-| Timber | Timber is divided by burned area and not by houses. | Trees are lost by area. The Royal Commission does not give the timber of each fire. | Divide by houses, as for the other rows. | +$248M |
+| Houses, contents and infrastructure | Insured loss is the claims reported by insurers, as for the other five fires in this data set. It is raised for uninsured homes by the 13 percent of the Royal Commission. | The Commission gives a share for this country. The ratio of 1.32 used for the American fires is from California. | Use the ratio of the American fires, 1.32. | +$72.1M |
+| Timber | Timber is divided by burned area and not by houses. | Trees are lost by area. The Royal Commission does not give the timber of each fire. | Divide by houses, as for the other rows. | +$247M |
 
 ## Lives and injuries
 

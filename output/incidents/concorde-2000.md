@@ -126,7 +126,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Changes to the other Concordes | New tyres and tank linings count as loss. | They repaired a faulty type. | Treat them as an improvement and leave them out. | −$88.9M |
+| Changes to the other Concordes | New tyres and tank linings count as loss. | They repaired a faulty type. | Treat them as an improvement and leave them out. | −$89M |
 | the whole record | The end of Concorde flights in 2003 is left out. | Weak demand after 2001 also played a part. | Count the profit lost after 2003. | not worked out |
 
 ## Lives and injuries

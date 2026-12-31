@@ -91,7 +91,7 @@ Standard values from `data/cost_model.toml`: `tourism_value_added` = 0.6.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Harm to nature and recreation | A value without a market price is counted at the central value. | No settlement for natural resources exists to compare it with. | Use what Spanish households said they would pay. | −$744M |
+| Harm to nature and recreation | A value without a market price is counted at the central value. | No settlement for natural resources exists to compare it with. | Use what Spanish households said they would pay. | −$745M |
 | Fewer visitors | The published amount is taken as value added. | No reason on record. The low value treats it as spending. | Treat it as spending. | −$80M |
 | Fewer visitors | Half is a loss to society. | Visitors went elsewhere. |  |  |
 | Closed fisheries | All of it is a loss to society. | Grounds were closed and stocks were harmed. |  |  |

@@ -162,7 +162,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_low` = 0.4, `range
 |---|---|---|---|---|
 | Repair of river, land and water supply | Money for roads, public services and community projects is left out of the central case. | It is not tied to damage. | Count half, as in the high case. | +$2.04B |
 | Lost margin of the mine | The ore is taken as sold after 2040. | The complex was opened again in August 2025 on a lease of 15 years, and ore that was not dug is still there. The Samarco record is done in the same way. | Count all of the profit as lost. | +$1.63B |
-| Lost income of residents | Half of the income support replaces lost income. | The payments went to everyone in the area. The half is assumed. | Count all of it. | +$679M |
+| Lost income of residents | Half of the income support replaces lost income. | The payments went to everyone in the area. The half is assumed. | Count all of it. | +$680M |
 | Other dams dismantled and mines stopped | Shown beside the loss and not in it. | These dams did not fail. Closing them was a reaction. | Count it as part of the loss. That would add more than half to the central total. | not worked out |
 | Lost margin of the mine | A quarter is a loss to society. | Other mines supplied the ore. | Count half. | not worked out |
 | Rescue, housing and other direct spending | Legal cost stays inside this row and has no row of its own. | The figure of Vale includes it. | Add 3 percent of the agreement for legal cost. | not worked out |

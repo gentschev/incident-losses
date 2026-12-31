@@ -48,7 +48,7 @@ To 2025 US dollars: divide by 0.5462 GBP for a dollar, then multiply by 1.7045 (
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lifetime cost less benefits | Half of the benefits that were still forecast count as having arrived. | Nobody has measured them, and the National Audit Office called the forecast very uncertain. | Accept the whole forecast. Benefits are then larger than cost and there is no net loss. *Disputed:* A reviewer would say that the half is a guess and that the result moves from nothing to 6.1 billion pounds with it. | −$8.14B |
+| Lifetime cost less benefits | Half of the benefits that were still forecast count as having arrived. | Nobody has measured them, and the National Audit Office called the forecast very uncertain. | Accept the whole forecast. Benefits are then larger than cost and there is no net loss. *Disputed:* A reviewer would say that the half is a guess and that the result moves from nothing to 6.1 billion pounds with it. | −$8.15B |
 | Lifetime cost less benefits | Cost less benefits is the loss, and not all of the spending. | The systems that were delivered are in use. The National Audit Office never called the money wasted. | Count all of the cost, as the headline of 10 billion pounds does. | +$22.4B |
 | Lifetime cost less benefits | Prices are those of 2004-05. | The benefits statement gives all amounts in those prices. |  |  |
 | Lifetime cost less benefits | The low case counts only payments with nothing to show for them. | The full forecast of the department would leave no net loss. |  |  |

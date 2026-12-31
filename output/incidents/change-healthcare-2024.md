@@ -90,7 +90,7 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| UnitedHealth's direct response cost | Extra medical claims are taken out. | Care reviews were suspended, so those claims are a transfer to providers and patients. | Count all direct response cost. | +$660M |
+| UnitedHealth's direct response cost | Extra medical claims are taken out. | Care reviews were suspended, so those claims are a transfer to providers and patients. | Count all direct response cost. | +$657M |
 | UnitedHealth's lost revenue | Lost revenue counts as lost profit, with half a loss to society. | The company kept its costs. Clients moved to rival clearinghouses in part. |  |  |
 | Losses at hospitals, doctors, pharmacies | The loss is built from the claims held up, with assumed shares. | Nobody measured it. In surveys 94 percent of hospitals reported financial harm. | Count only the waiting cost, the part that rests least on assumptions. | −$2.37B |
 | Losses at hospitals, doctors, pharmacies | Half is a loss to society. | Unpaid care is money insurers kept; paperwork and borrowing are real costs. The split is not known. | *Disputed:* A reviewer would say unpaid care is treated as a resource loss in part here and as a pure transfer in the Ascension record, and should be separated. | not worked out |

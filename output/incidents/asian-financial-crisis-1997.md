@@ -67,7 +67,7 @@ To 2025 US dollars: multiply by 2.0057 (US consumer prices).
 |---|---|---|---|---|
 | Output below trend over four years | The whole gap below the trend counts as the loss. | Nobody has split the gap between the banks and other causes. The authors say that it is not caused by the banking crisis alone. The low case takes half. | Count half. | −$686B |
 | Output below trend over four years | The gap is added up over four years and then stops. | This is how the database defines it. | Count later years too, if output never went back to its old path. The high case stands for this. | +$686B |
-| Output below trend over four years | The percentage is of trend GDP and is applied to actual GDP of the first crisis year, in dollars at the market exchange rate. | The database gives no amounts in dollars. No reason on record for the first year and not the average of the four years. | Use the average GDP of 1997 to 2000. Most of the devaluation came after 1997, so the dollar amount is lower. | −$214B |
+| Output below trend over four years | The percentage is of trend GDP and is applied to actual GDP of the first crisis year, in dollars at the market exchange rate. | The database gives no amounts in dollars. No reason on record for the first year and not the average of the four years. | Use the average GDP of 1997 to 2000. Most of the devaluation came after 1997, so the dollar amount is lower. | −$249B |
 | the whole record | The Philippines adds nothing. | The database gives an output loss of zero for that crisis. | Measure against another trend. | not worked out |
 | the whole record | The $80 billion of capital that left the countries is not counted. | It is a flow of financing and not a loss. |  |  |
 

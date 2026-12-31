@@ -48,7 +48,7 @@ To 2025 US dollars: divide by 1.141 CAD for a dollar, then multiply by 4.9353 (U
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Search and clean-up | All costs count, also salaries that would have been paid anyway. | Staff and aircraft that would have been paid anyway were kept from other work. | Count only the extra costs that Canada claimed, plus the US share. | −$35.4M |
+| Search and clean-up | All costs count, also salaries that would have been paid anyway. | Staff and aircraft that would have been paid anyway were kept from other work. | Count only the extra costs that Canada claimed, plus the US share. | −$34.3M |
 
 ## Lives and injuries
 

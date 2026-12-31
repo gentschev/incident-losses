@@ -52,7 +52,7 @@ The cost of courts, lawyers and liquidators was not looked up. The other large f
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Emergency loans not repaid | The state's emergency loans stand for the money taken. | They filled the hole that the theft left, and the Ministry of Finance publishes what has been repaid. | Use the money that Kroll traced abroad. | −$267M |
+| Emergency loans not repaid | The state's emergency loans stand for the money taken. | They filled the hole that the theft left, and the Ministry of Finance publishes what has been repaid. | Use the money that Kroll traced abroad. | −$266M |
 | Emergency loans not repaid | Nothing counts as a loss to society. | The thieves gained what the banks lost. |  |  |
 
 ## Lives and injuries

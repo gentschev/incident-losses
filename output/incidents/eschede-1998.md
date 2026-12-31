@@ -109,7 +109,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Payments to victims | The railway's own expectation of DM 40M to 50M is central, not the insurers' first DM 150M. | It is later and includes what had been paid. | The insurers' estimate. | +$118M |
+| Payments to victims | The railway's own expectation of DM 40M to 50M is central, not the insurers' first DM 150M. | It is later and includes what had been paid. | The insurers' estimate. | +$3.54M |
 | Margin on lost rail travel | A quarter is a loss to society. | Travellers could use cars and planes. |  |  |
 
 ## Lives and injuries

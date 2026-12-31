@@ -48,7 +48,7 @@ def exceedance(rows):
     ax.set_yticks([.03, .1, .3, 1, 3]); ax.set_yticklabels(["1 in 33 years", "1 in 10", "1 in 3", "1 a year", "3 a year"]); ax.minorticks_off()
     ax.grid(True, color=GRID, lw=.7); ax.set_axisbelow(True)
     ax.set_xlabel("Loss to those harmed, 2025 US dollars, no price on lives"); ax.set_ylabel("Incidents per year at least this large")
-    title(ax, "How often losses of each size happened, 2000-2025", "Each point is one incident. Financial crises, epidemics and natural hazards are left out.")
+    title(ax, "Losses found, by size, 2000-2025", "One point per event we found; others are missing. Without financial crises, epidemics and natural hazards.")
     ax.legend(frameon=False, loc="upper right", fontsize=9)
     fig.savefig(C / "exceedance.png"); plt.close(fig)
 

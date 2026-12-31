@@ -71,7 +71,7 @@ Premiums on mis-sold policies that were never claimed back. About 45 million pol
 |---|---|---|---|---|
 | the whole record | The refunds of £38 billion are not counted as a loss. | Customers got the money back with interest. |  |  |
 | Banks' cost of handling claims | One bank's split between redress and administration is applied to all banks. | Royal Bank of Scotland is the only bank found that published the split. | Use 8 percent. | −$1.92B |
-| Claims companies' fees | The share of refunds that went to claims companies up to 2015 is applied to all refunds up to 2019. | No figure for the later years was found. The middle of the audit office's range is used. | Assume no fees after 2015. | −$7.87B |
+| Claims companies' fees | The share of refunds that went to claims companies up to 2015 is applied to all refunds up to 2019. | No figure for the later years was found. The middle of the audit office's range is used. | Assume no fees after 2015. | −$6.62B |
 | Claims companies' fees | The whole fee counts as a loss to society. | It is taken as the real cost of the companies' work. | *Disputed:* A reviewer would say that much of a fee charged as a share of the refund is a transfer. The loss to society would then be about $8 billion. | not worked out |
 | Premiums never claimed back | The row is left blank. | The share of the 45 million policies that was mis-sold and never refunded is not known. |  |  |
 

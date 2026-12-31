@@ -68,7 +68,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7, `range
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost sales of vegetable growers | 70 percent of the lost sales is loss. | The crops were ripe and few costs were saved. | The standard margin for other business. | −$488M |
+| Lost sales of vegetable growers | 70 percent of the lost sales is loss. | The crops were ripe and few costs were saved. | The standard margin for other business. | −$486M |
 | Hospital and kidney care | US unit costs stand for German hospitals. | The study is for this disease. | German hospital prices. | not worked out |
 
 ## Lives and injuries

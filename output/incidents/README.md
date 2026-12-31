@@ -37,10 +37,10 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [Kazakhstan banking crisis](kazakhstan-banking-crisis-2014.md) | 2014 | $110B | $110B |
 | [US opioid crisis, the year 2017](opioid-crisis-us-annual-2017.md) | 2017 | $107B | $107B |
 | [Kuwait banking crisis](kuwait-banking-crisis-1982.md) | 1982 | $103B | $103B |
-| [Chinese peer-to-peer lending collapse](china-p2p-lending-collapse-2015.md) | 2015 | $91.6B | $0 |
+| [Chinese peer-to-peer lending collapse](china-p2p-lending-collapse-2015.md) | 2015 | $91.6B | at least $0 |
 | [Lebanese financial collapse](lebanon-financial-crisis-2019.md) | 2019 | $89.6B | $89.6B |
 | [Colombia banking crisis](colombia-banking-crisis-1998.md) | 1998 | $84.4B | $84.4B |
-| [Lehman Brothers bankruptcy: value destroyed in the insolvency](lehman-bankruptcy-2008.md) | 2008 | $83.6B | $11.1B |
+| [Lehman Brothers bankruptcy: value destroyed in the insolvency](lehman-bankruptcy-2008.md) | 2008 | $83.6B | at least $11.1B |
 | [Türkiye banking crisis](turkiye-banking-crisis-1982.md) | 1982 | $75.2B | $75.2B |
 | [Ecuador banking crisis](ecuador-banking-crisis-1982.md) | 1982 | $65.3B | $65.3B |
 | [Azerbaijan banking crisis](azerbaijan-banking-crisis-2015.md) | 2015 | $65.2B | $65.2B |
@@ -160,7 +160,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [Minamata mercury poisoning](minamata-1956.md) | 1956 | $3.27B | $3.19B |
 | [Metallgesellschaft oil futures loss](metallgesellschaft-1993.md) | 1993 | $3.1B | $0 |
 | [MERS outbreak, South Korea](mers-korea-2015.md) | 2015 | $3.09B | $2.03B |
-| [Dutch childcare benefits scandal](dutch-childcare-benefits-2013.md) | 2013 | $2.83B | $2.49B |
+| [Dutch childcare benefits scandal](dutch-childcare-benefits-2013.md) | 2013 | $2.83B | at least $2.49B |
 | [Barings Bank collapse](barings-1995.md) | 1995 | $2.76B | $0 |
 | [BP Texas City refinery explosion](texas-city-refinery-2005.md) | 2005 | $2.71B | $1.39B |
 | [Costa Concordia wreck](costa-concordia-2012.md) | 2012 | $2.65B | $2.56B |
@@ -192,7 +192,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [East Palestine derailment](east-palestine-2023.md) | 2023 | $1.56B | $1.55B |
 | [Kyshtym (Mayak) waste tank explosion](kyshtym-1957.md) | 1957 | $1.54B | $1.54B |
 | [Esso Longford gas plant explosion](longford-1998.md) | 1998 | $1.52B | $1.2B |
-| [UK Post Office Horizon scandal](post-office-horizon-1999.md) | 1999 | $1.46B | $348M |
+| [UK Post Office Horizon scandal](post-office-horizon-1999.md) | 1999 | $1.46B | at least $348M |
 | [Bali bombings](bali-bombings-2002.md) | 2002 | $1.46B | $753M |
 | [Nord Stream pipeline sabotage](nord-stream-sabotage-2022.md) | 2022 | $1.46B | $1.46B |
 | [ILOVEYOU (Love Bug) worm](iloveyou-worm-2000.md) | 2000 | $1.45B | $1.45B |
@@ -237,7 +237,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [Radium dial painters](radium-dial-painters-1917.md) | 1917 | $687M | $687M |
 | [Xiangshui chemical plant explosion](xiangshui-2019.md) | 2019 | $685M | $685M |
 | [Marks & Spencer and Co-op ransomware attacks](ms-coop-retail-attacks-2025.md) | 2025 | $679M | $298M |
-| [Zillow Offers pricing model losses](zillow-offers-2021.md) | 2021 | $674M | $41.6M |
+| [Zillow Offers pricing model losses](zillow-offers-2021.md) | 2021 | $674M | at least $41.6M |
 | [Coincheck NEM theft](coincheck-theft-2018.md) | 2018 | $673M | $0 |
 | [Attack on Abqaiq and Khurais oil facilities](abqaiq-attack-2019.md) | 2019 | $672M | $672M |
 | [Knight Capital trading software failure](knight-capital-2012.md) | 2012 | $651M | $9.82M |
@@ -268,7 +268,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [HealthCare.gov launch failure](healthcare-gov-2013.md) | 2013 | $498M | $498M |
 | [Verizon wireless outage](verizon-outage-2026.md) | 2026 | $483M | $483M |
 | [Lac-Mégantic oil train derailment](lac-megantic-2013.md) | 2013 | $478M | $458M |
-| [Wells Fargo loan and account errors](wells-fargo-servicing-errors-2011.md) | 2011 | $477M | $122M |
+| [Wells Fargo loan and account errors](wells-fargo-servicing-errors-2011.md) | 2011 | $477M | at least $122M |
 | [March 1989 geomagnetic storm (Hydro-Quebec)](geomagnetic-storm-1989.md) | 1989 | $468M | $468M |
 | [Codelco copper futures loss](codelco-davila-1993.md) | 1993 | $461M | $0 |
 | [Foot-and-mouth leak from Pirbright laboratories](foot-and-mouth-pirbright-2007.md) | 2007 | $457M | $301M |
@@ -377,7 +377,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [Arup deepfake video-call fraud](arup-deepfake-2024.md) | 2024 | $26.3M | $0 |
 | [Rana Plaza collapse](rana-plaza-2013.md) | 2013 | $26.1M | $20.8M |
 | [S7 Airlines Flight 778](s7-778-2006.md) | 2006 | $25.6M | $25.6M |
-| [Tesla Autopilot fatal crash (Benavides) and verdict](tesla-autopilot-benavides-2019.md) | 2019 | $23.3M | $23.3M |
+| [Tesla Autopilot fatal crash at Key Largo and verdict](tesla-autopilot-key-largo-2019.md) | 2019 | $23.3M | $23.3M |
 | [Shamoon attack on Saudi Aramco](shamoon-saudi-aramco-2012.md) | 2012 | $22.4M | $22.4M |
 | [OpenAI evaluation agents intrude into Hugging Face](openai-huggingface-agent-incident-2026.md) | 2026 | $21.3M | $21.3M |
 | [Michigan MiDAS unemployment fraud false accusations](midas-michigan-2013.md) | 2013 | $20.1M | $7.43M |
@@ -399,7 +399,7 @@ How each estimate was made: formulas, inputs with sources, judgement calls, and 
 | [Moonwell oracle bug in AI co-authored code](moonwell-ai-oracle-bug-2026.md) | 2026 | $1.72M | $0 |
 | [Uber self-driving test vehicle kills pedestrian](uber-atg-fatality-2018.md) | 2018 | $961,571 | $961,571 |
 | [AI-agent-assisted intrusions at Korean financial firms](korea-financial-ai-intrusions-2026.md) | 2026 | $679,537 | $0 |
-| [Air Canada chatbot misstatement (Moffatt)](air-canada-chatbot-2022.md) | 2022 | $94 | $94 |
+| [Air Canada chatbot misstatement](air-canada-chatbot-2022.md) | 2022 | $94 | $94 |
 | [Heartbleed (OpenSSL memory leak)](heartbleed-2014.md) | 2014 | no figure | no figure |
 | [Cloudbleed (Cloudflare memory leak)](cloudbleed-2017.md) | 2016 | no figure | no figure |
 | [Spectre and Meltdown processor flaws](spectre-meltdown-2018.md) | 2018 | no figure | no figure |

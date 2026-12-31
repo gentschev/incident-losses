@@ -82,7 +82,7 @@ Standard values from `data/cost_model.toml`: `margin_mining` = 0.6, `range_repor
 |---|---|---|---|---|
 | Copper and gold sold later | Ore that was not mined is sold in 2041, so only the value lost by waiting counts. | It stays in the ground and the mine reopens. The capacity of the mine is full until the licence ends. | Count all of the lost margin, as if the ore were gone. | +$4.19B |
 | Copper and gold sold later | Losses after 2026 are not counted. | The company expects normal output in 2027, and nobody has published a shortfall for that year. | Add part of 2027. | not worked out |
-| Copper and gold sold later | The 73 percent margin is that of January to September 2025, applied to the higher prices of 2026. | It is the company's own figure for the months before the accident. | Subtract the cost in dollars instead. The margin would then be higher. | +$537M |
+| Copper and gold sold later | The 73 percent margin is that of January to September 2025, applied to the higher prices of 2026. | It is the company's own figure for the months before the accident. | Subtract the cost in dollars instead. The margin would then be higher. | +$439M |
 | Copper and gold sold later | Half is a loss to society. | Other copper mines could supply part of the metal. |  |  |
 
 ## Lives and injuries

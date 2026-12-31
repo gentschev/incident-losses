@@ -12,6 +12,7 @@ from collections import defaultdict
 from common import *
 
 Q = ("low", "central", "high")
+BESIDE = ("induced_response", "death_injury_compensation", "time_loss")   # recorded with an incident but not part of its loss
 KINDS_OF_INPUT = ("sourced", "judgement", "calculated", "unexplained")     # calculated: value is a formula from other inputs. unexplained: how the amount was reached is not on record
 TOLERANCE = 0.02                         # stored amounts are rounded, so a formula may differ from them by this much
 _OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv, ast.Pow: operator.pow}
@@ -74,6 +75,26 @@ class Workings:
 
     def calc(self, i, text): return evaluate(text, self.names(i), self.funcs)
 
+    def alternative(self, i, j):
+        """The components that change under the alternative of a judgement: label -> formula for the new central amount."""
+        out = {j["label"]: j["alternative_calc"]}
+        for part in filter(None, map(str.strip, j["alternative_also"].split(" ; "))):
+            label, _, text = part.partition(" = ")
+            out[label] = text
+        return out
+
+    def effect(self, i, j):
+        """Change in the central loss to those harmed under the alternative, in target-year dollars. Every component that moves with the choice is
+        recomputed, and compared with its own formula and not with the rounded amount. One that is only shown beside the loss changes nothing, unless the alternative is to count it."""
+        by, d = {c["label"]: c for c in self.comp[i]}, 0.0
+        for label, text in self.alternative(i, j).items():
+            c = by[label]; now = c["component"] not in BESIDE; then = now or (label == j["label"] and j["alternative_counted"] == "yes")
+            d += self.prices.to_target((self.calc(i, text)[0] if then else 0.0) - (self.calc(i, c["calc_central"])[0] if now and c["calc_central"] else 0.0), c["currency"], c["price_year"])
+        return d
+
+    def loss(self, i):
+        return sum(self.prices.to_target(num(c["central"]) or 0.0, c["currency"], c["price_year"]) for c in self.comp[i] if c["component"] not in BESIDE)
+
     def check(self, ids=None):
         errs = []
         for i in ids or self.comp.keys() | self.inp.keys() | self.judg.keys():
@@ -106,8 +127,12 @@ class Workings:
                 if not j["decision"] or not j["reason"]: errs.append(f"{i}: judgement without decision or reason")
                 if j["alternative_calc"]:
                     if not j["label"]: errs.append(f"{i}: alternative_calc needs a component label"); continue
-                    try: used |= self.calc(i, j["alternative_calc"])[1]
-                    except Exception as x: errs.append(f"{i}: alternative for {j['label']}: {x}")
+                    try:
+                        for text in self.alternative(i, j).values(): used |= self.calc(i, text)[1]
+                        if self.effect(i, j) < -self.loss(i) * (1 + TOLERANCE) - 1: errs.append(f"{i}: alternative for {j['label']} takes off more than the whole loss")
+                    except Exception as x: errs.append(f"{i}: alternative for {j['label']}: {x!r}")
+                elif j["alternative_also"] or j["alternative_counted"]: errs.append(f"{i}: alternative for {j['label']} without alternative_calc")
+                if j["alternative_counted"] not in ("", "yes"): errs.append(f"{i}: alternative_counted={j['alternative_counted']!r}")
             errs += [f"{i}: input {x} is never used" for x in set(n) - used]
         return errs
 
@@ -121,13 +146,14 @@ class Workings:
         w("*Written by `scripts/workings.py` from the tables in `data/`. Do not edit. The cost rules are in [method.md](../../docs/method.md).*\n")
         w("## Result\n\n| 2025 US dollars | Low | Central | High |\n|---|---|---|---|")
         for lab, k in (("Loss to those harmed", "economic"), ("Loss to society", "society"), ("Loss to those harmed, lives and injuries priced", "total")):
-            w(f"| {lab} | " + " | ".join(money(num(str(total[f'{k}_{q}'] if total[f'{k}_{q}'] is not None else ''))) for q in Q) + " |")
+            w(f"| {lab} | " + " | ".join(("at least " if k == "society" and total["society_complete"] == "false" else "") + money(num(str(total[f'{k}_{q}'] if total[f'{k}_{q}'] is not None else ''))) for q in Q) + " |")
+        if total["society_complete"] == "false": w("\nThe loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.")
         w("")
         if any(r["central"] for r in rows):
             w("## Components\n\nMillions of 2025 US dollars. The rows are added.\n\n| | Component | Low | Central | High | Share lost to society | Origin |\n|---|---|---|---|---|---|---|")
             for n, c in enumerate(rows, 1):
                 v = [P.to_target(num(c[q]), c["currency"], c["price_year"]) for q in Q]
-                beside = " (beside the loss, not added)" if c["component"] in ("induced_response", "death_injury_compensation", "time_loss") else ""
+                beside = " (beside the loss, not added)" if c["component"] in BESIDE else ""
                 w(f"| {n} | {c['label']}: {c['component']}{beside} | " + " | ".join("not measured" if x is None else f"{x / 1e6:,.1f}" for x in v) + f" | {c['society_share'] or 'not known'} | {c['origin']} |")
             w("")
         for n, c in enumerate(rows, 1):
@@ -153,12 +179,10 @@ class Workings:
         w("## Judgement calls\n")
         if self.judg[i]:
             w("| About | What we decided | Why | What else would be reasonable | Effect on the central loss |\n|---|---|---|---|---|")
-            by = {c["label"]: c for c in rows}
             for j in self.judg[i]:
                 eff = "not worked out"
                 if j["alternative_calc"]:
-                    c = by[j["label"]]; d = self.calc(i, j["alternative_calc"])[0] - num(c["central"] or "0")
-                    x = P.to_target(d, c["currency"], c["price_year"]); eff = ("+" if x >= 0 else "−") + money(abs(x))
+                    x = self.effect(i, j); eff = "none" if abs(x) < 1 else ("+" if x > 0 else "−") + money(abs(x))
                 w(f"| {cell(j['label'] or 'the whole record')} | {cell(j['decision'])} | {cell(j['reason'])} | {cell(' '.join(filter(None, (j['alternative'], '*Disputed:* ' + j['disputed'] if j['disputed'] else ''))))} | {eff if j['alternative'] or j['disputed'] else ''} |")
             w("")
         else: w("None recorded beyond the general rules.\n")
@@ -212,7 +236,7 @@ def main(argv):
     for r in t["incidents"]: (d / f"{r['id']}.md").write_text(make(r), encoding="utf8")
     order = sorted(t["incidents"], key=lambda r: -(total[r["id"]]["economic_central"] or 0))
     (d / "README.md").write_text("# One sheet per incident\n\nHow each estimate was made: formulas, inputs with sources, judgement calls, and published figures. Largest first, by loss to those harmed.\n\n| Incident | Started | Those harmed | Society |\n|---|---|---|---|\n"
-        + "\n".join(f"| [{cell(r['name'])}]({r['id']}.md) | {r['start_date'][:4]} | {money(total[r['id']]['economic_central'])} | {money(total[r['id']]['society_central'])} |" for r in order) + "\n", encoding="utf8")
+        + "\n".join(f"| [{cell(r['name'])}]({r['id']}.md) | {r['start_date'][:4]} | {money(total[r['id']]['economic_central'])} | {'at least ' if total[r['id']]['society_complete'] == 'false' else ''}{money(total[r['id']]['society_central'])} |" for r in order) + "\n", encoding="utf8")
     print(f"{len(order)} sheets written")
 
 

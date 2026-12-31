@@ -151,11 +151,11 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost sales in 2004 | All of the lost sales count as margin. | Making the drug cost little. | The standard margin for makers of goods. | −$1.46B |
+| Lost sales in 2004 | All of the lost sales count as margin. | Making the drug cost little. | The standard margin for makers of goods. | −$1.45B |
 | Lost sales in 2004 | Only sales lost in 2004 count. | Later years would have been more sales of a harmful drug. | A longer period. | not worked out |
 | Lawyers on both sides | All of Merck's defence cost for Vioxx is counted, also for shareholders, foreign cases and investigations. | The company reports one sum for all of them. | A part of it. | not worked out |
 | the whole record | Only US cases of illness are counted, though the drug was sold in many countries. | The study covers the United States. | Add other countries. No count was found. | not worked out |
-| Care of heart attack patients | Strokes count only in the high case. | The published number of cases covers heart disease only. In the trial strokes rose from 7 to 15, too few to give a firm ratio. | Add strokes at the ratio of the trial. | +$1.41B |
+| Care of heart attack patients | Strokes count only in the high case. | The published number of cases covers heart disease only. In the trial strokes rose from 7 to 15, too few to give a firm ratio. | Add strokes at the ratio of the trial. | +$1.6B |
 | Care of heart attack patients | One year of care counts. | The study gives spending for one year. | Later years. Lasting heart failure would add to the amount. | not worked out |
 | Lost work of survivors | The share of patients under 65 is the middle of two figures, 24 and 47 percent. | The study patients were older than US heart patients in general, partly because their insurer limited the drug to people at risk of stomach bleeding. | The share of all US heart patients. | +$139M |
 

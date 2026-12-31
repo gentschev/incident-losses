@@ -167,13 +167,13 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Airlines: lost profit from the grounding | The grounding counts as loss. | It was not a precaution about sound aircraft. The type itself was faulty. | Leave it out as a decision of regulators. | −$11.5B |
-| Airlines: lost profit from the grounding | What Boeing paid stands for the lost profit of airlines. | It covers all airlines. Figures of single airlines (Southwest $828M, American $540M for 2019) are not added, because they are the same loss. | Use the first charge of 2019 only. | −$586M |
+| Airlines: lost profit from the grounding | The grounding counts as loss. | It was not a precaution about sound aircraft. The type itself was faulty. | Leave it out as a decision of regulators. | −$21.2B |
+| Airlines: lost profit from the grounding | What Boeing paid stands for the lost profit of airlines. | It covers all airlines. Figures of single airlines (Southwest $828M, American $540M for 2019) are not added, because they are the same loss. | Use the first charge of 2019 only. | −$3.88B |
 | Airlines: lost profit from the grounding | Half is a loss to society. | Other flights and airlines carried part of the passengers. |  |  |
 | Dearer production of aircraft on order | Half of the $6.3B counts. | It spreads fixed costs over a slower schedule, so part of it is accounting. | Leave it out. *Disputed:* A reviewer would leave it out until Boeing shows what changed in real spending. The total would be about $18.7B in 2025 prices. | −$3.92B |
-| Building aircraft at an abnormally low rate | All of the abnormal cost is put down to the grounding. | The accounts do not divide it. After spring 2020 the pandemic also cut demand, which is why the low case uses the forecast made before it. | Use the forecast. | −$796M |
+| Building aircraft at an abnormally low rate | All of the abnormal cost is put down to the grounding. | The accounts do not divide it. After spring 2020 the pandemic also cut demand, which is why the low case uses the forecast made before it. | Use the forecast. | −$799M |
 | the whole record | The effect on US output, 0.25 to 0.4 percent of growth in a quarter, is left out. | The output was mostly shifted to later quarters. |  |  |
-| Payments to families | "Several billion dollars" is read as $2B to $4B. | The settlements are confidential, and these are the only words of an official source on their total. | Count only the published funds. | −$3.05B |
+| Payments to families | "Several billion dollars" is read as $2B to $4B. | The settlements are confidential, and these are the only words of an official source on their total. | Count only the published funds. | −$762M |
 | Lawyers | No lawyers' share is taken from the two funds. | They were paid out under the agreement with the government and not won in suits. |  |  |
 
 ## Lives and injuries

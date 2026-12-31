@@ -19,7 +19,7 @@ EST = ("incident_id source_name source_type published_year kind amount_low amoun
        "scope_note independent includes_mortality_value mortality_value_per_death quote read url").split()
 COM = "incident_id component label nature society_share origin low central high currency price_year calc_low calc_central calc_high basis".split()
 INP = "incident_id name value unit kind source url quote read note".split()
-JUD = "incident_id label decision reason alternative alternative_calc disputed".split()
+JUD = "incident_id label decision reason alternative alternative_calc alternative_also alternative_counted disputed".split()
 
 
 LISTS = {"estimates": ("external_estimates.csv", EST), "components": ("components.csv", COM), "inputs": ("inputs.csv", INP), "judgements": ("judgements.csv", JUD)}

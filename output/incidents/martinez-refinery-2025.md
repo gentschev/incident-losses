@@ -65,10 +65,10 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7.
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Rebuilding the damaged units | Deduct nothing for age | The age of the units is not given. The basis says the value just before the fire was lower. | Take off 40 percent, as the low value of other refinery records does | not worked out |
-| Refinery owner's lost margin | Take all insurance above the property loss as lost margin | The insurers paid one sum without a split, so the split rests on the property figure. | Use the company's property figure | −$23M |
+| Refinery owner's lost margin | Take all insurance above the property loss as lost margin | The insurers paid one sum without a split, so the split rests on the property figure. | Use the company's property figure | +$3.83M |
 | Refinery owner's lost margin | Count a quarter as a loss to society | Other refineries and imports supplied California. The share is not measured. |  |  |
 | the whole record | Leave out higher fuel prices in California | No reason on record. | Add a row for drivers' extra cost, which other refiners gained | not worked out |
-| Refinery owner's lost margin | Insurance paid stands in for the lost margin, with the 60 uninsured days added at the same daily loss | No figure from the owner was found. The whole refinery stood still in the first weeks, so their daily loss was probably higher. | Count only the insured part *Disputed:* A reviewer would keep the insurance as evidence of the firm's own loss only, and adjust openly for fuel that others supplied. | −$49M |
+| Refinery owner's lost margin | Insurance paid stands in for the lost margin, with the 60 uninsured days added at the same daily loss | No figure from the owner was found. The whole refinery stood still in the first weeks, so their daily loss was probably higher. | Count only the insured part *Disputed:* A reviewer would keep the insurance as evidence of the firm's own loss only, and adjust openly for fuel that others supplied. | −$48.6M |
 
 ## Lives and injuries
 

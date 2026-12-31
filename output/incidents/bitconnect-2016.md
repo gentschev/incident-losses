@@ -51,7 +51,7 @@ The cost of courts, lawyers and liquidators was not looked up. The other large f
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Money taken less payouts | The share paid out by OneCoin is applied to BitConnect. | No figure exists for BitConnect. | Take off nothing. *Disputed:* A reviewer would say that a share from another scheme says little about this one. | +$525M |
+| Money taken less payouts | The share paid out by OneCoin is applied to BitConnect. | No figure exists for BitConnect. | Take off nothing. *Disputed:* A reviewer would say that a share from another scheme says little about this one. | +$527M |
 | Money taken less payouts | The central amount is the midpoint. | It is not known how much earlier investors were paid. |  |  |
 
 ## Lives and injuries

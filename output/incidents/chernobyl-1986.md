@@ -107,7 +107,7 @@ Standard values from `data/cost_model.toml`: `margin_other` = 0.4, `range_estima
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Land not used and power not made | The national figures are cut to 40 percent. | They are output values, and only the margin is lost. | Take the published values in full. | +$92.3B |
+| Land not used and power not made | The national figures are cut to 40 percent. | They are output values, and only the margin is lost. | Take the published values in full. | +$92.4B |
 | Land not used and power not made | Ukraine's $67.3B for its ban on new reactors is left out. | It is a later policy. |  |  |
 | Clean-up and resettlement after 1990 | For Ukraine the United Nations budget figure is used and not the larger national count. | The national count starts in 1986, so $12.6B of Soviet spending would partly be counted twice. The United Nations figure starts in 1992. | Use the national count without payments to people. It repeats part of the first row. *Disputed:* A reviewer would ask for the spending of 1990 and 1991, which neither row covers. | +$19.5B |
 | Social payments to people affected | Shown beside the loss. | They are payments to people for harm and go from one budget to another. |  |  |

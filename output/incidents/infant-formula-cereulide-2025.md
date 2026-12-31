@@ -88,8 +88,8 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Recalled and destroyed formula | The other makers together lost 19 percent of what Nestlé lost. | They recalled less, and Danone had few returns because most of its formula had been used. They gave no figure for the recall itself. | Nestlé alone. | −$40.7M |
-| Lost margin on formula | 60 percent of the lost sales was margin. | Formula earns more than most food. | The standard margin for other business, 40 percent. | −$90.9M |
+| Recalled and destroyed formula | The other makers together lost 19 percent of what Nestlé lost. | They recalled less, and Danone had few returns because most of its formula had been used. They gave no figure for the recall itself. | Nestlé alone. | −$40.4M |
+| Lost margin on formula | 60 percent of the lost sales was margin. | Formula earns more than most food. | The standard margin for other business, 40 percent. | −$90.6M |
 | Lost margin on formula | Sales lost after September 2026 are not counted. | Nestlé expects sales to have largely recovered by the end of 2026. | Add the last quarter once it is published. | not worked out |
 
 ## Lives and injuries

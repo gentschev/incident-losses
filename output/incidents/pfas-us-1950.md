@@ -84,8 +84,8 @@ Standard values from `data/cost_model.toml`: `range_estimate_low` = 0.6.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Medical care | Only the five diseases of the main estimate count. | The study puts the others in its upper figure because the evidence is weaker. | All disease links in the study. | +$20B |
-| Lower earnings after low birth weight | Only low birth weight counts. | It is the only item of lost work in the main estimate. | All disease links in the study. | +$13.2B |
+| Medical care | Only the five diseases of the main estimate count. | The study puts the others in its upper figure because the evidence is weaker. | All disease links in the study. | +$33.2B |
+| Lower earnings after low birth weight | Only low birth weight counts. | It is the only item of lost work in the main estimate. | All disease links in the study. | +$33.2B |
 | the whole record | The components are one year. | The study covers one year of exposure, 2018. | Add up all years. | not worked out |
 | the whole record | Settlements are left out. | They pay for the clean-up that is counted here. |  |  |
 | Water treatment and soil clean-up | The EPA figure is the central one for drinking water. | It was made for the final rule, after the utilities had sent in their own figures. | The middle of EPA and utilities. *Disputed:* A reviewer would treat this and the removal of asbestos from buildings by one rule. | +$1.24B |

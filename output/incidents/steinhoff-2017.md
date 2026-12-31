@@ -92,9 +92,9 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 | Creditors, less fees | Creditors' loss is measured on principal and not on the debt with interest. | Interest added after the collapse is not money lent. | Start from what was owed in June 2023. *Disputed:* A reviewer would say that payments labelled as interest are taken off the principal, so the loss is too low. | +$4.01B |
 | Creditors, less fees | Assets still in hand count as paid. | They belong to the creditors and are being sold. | Do not count them. | +$3.88B |
 | Buyers of new shares | Only shares sold for cash are counted. | Their buyers paid money in on false accounts. Shares given in exchange for companies are left out. |  |  |
-| Buyers of new shares | The settlement with claimants is taken off. | It came from the company, which did the wrong. | Do not take it off. | +$2.08B |
+| Buyers of new shares | The settlement with claimants is taken off. | It came from the company, which did the wrong. | Do not take it off. | +$2.07B |
 | the whole record | The fall in the share price and the €6.5 billion of false transactions are not counted. | The first is a fall in market value. The second is the size of the false accounts. |  |  |
-| Advisers and investigators | The total for all years comes from a news report that added up the annual reports. | We read only the first three years ourselves. They fit the total. | Count only those three years. | −$169M |
+| Advisers and investigators | The total for all years comes from a news report that added up the annual reports. | We read only the first three years ourselves. They fit the total. | Count only those three years. | none |
 
 ## Lives and injuries
 

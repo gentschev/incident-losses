@@ -63,10 +63,10 @@ To 2025 US dollars: divide by 0.8755 EUR for a dollar, then multiply by 1.2439 (
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Banks and bond holders, less costs | The debts to banks and bond holders are the central amount. Other claims are left out. | They are in the administrator's report. The other claims were filed but not accepted. | Count all claims except those of shareholders. | +$4.97B |
+| Banks and bond holders, less costs | The debts to banks and bond holders are the central amount. Other claims are left out. | They are in the administrator's report. The other claims were filed but not accepted. | Count all claims except those of shareholders. | +$5.26B |
 | Banks and bond holders, less costs | Shareholders' losses are left out. | They are falls in a price that rested on false accounts. The court ruled in 2025 that shareholders do not rank as ordinary creditors. |  |  |
 | Banks and bond holders, less costs | The 650 million euros in the estate is taken off only in the low amount. | Nothing had been paid out by September 2026. | Take it off. *Disputed:* A reviewer would take it off, because the money is there and will be paid to creditors. | −$924M |
-| Administrator and lawyers | The costs are set at 15 percent of the money collected. | No figure was found. Costs are paid out of what is collected, so a share of that fits better than a share of the debts. | Take everything that was collected and is no longer in the estate. | +$284M |
+| Administrator and lawyers | The costs are set at 15 percent of the money collected. | No figure was found. Costs are paid out of what is collected, so a share of that fits better than a share of the debts. | Take everything that was collected and is no longer in the estate. | none |
 
 ## Lives and injuries
 

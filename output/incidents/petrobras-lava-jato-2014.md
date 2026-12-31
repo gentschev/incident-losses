@@ -66,7 +66,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Overcharging less money returned | The audit court's estimate for 24 firms is the central amount. | Estimates run from 6 to 42 billion reais. This one covers the firms in the cartel and leaves out later contract changes. | Use the company's own estimate, before returns. *Disputed:* A reviewer would say that the choice of estimate decides the result and that no source settles it. | +$54.3M |
+| Overcharging less money returned | The audit court's estimate for 24 firms is the central amount. | Estimates run from 6 to 42 billion reais. This one covers the firms in the cartel and leaves out later contract changes. | Use the company's own estimate, before returns. *Disputed:* A reviewer would say that the choice of estimate decides the result and that no source settles it. | +$49.9M |
 | Overcharging less money returned | Money returned is taken off after bringing it to 2014 prices. | It was returned by the firms that overcharged, over several years of high inflation. | Take it off at face value. | −$1.07B |
 | the whole record | Lost jobs and output in Brazilian construction are left out. | They are debated and followed from the enforcement of the law. |  |  |
 | the whole record | The fine and the class action are not counted. | They are transfers. The class action was paid by the company to its own past shareholders. |  |  |

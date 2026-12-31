@@ -99,7 +99,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost profit of dairies and farmers | Sanlu counts at the value that its part owner wrote off, and farmers at the state's aid. | Both are published. Nothing was found for the eighteen smaller makers, so they are left out. | Only the three listed companies. | −$462M |
+| Lost profit of dairies and farmers | Sanlu counts at the value that its part owner wrote off, and farmers at the state's aid. | Both are published. Nothing was found for the eighteen smaller makers, so they are left out. | Only the three listed companies. | −$461M |
 | Lost profit of dairies and farmers | For Mengniu the fall in profit counts, for Yili and Bright Dairy the loss of the year. | No reason on record. | The fall in profit for all three. The profit of the other two in 2007 is not on record. | not worked out |
 | Treatment and checks of children | 15,000 yuan for a hospital stay, 1,500 for other sick children and 50 for a check. | The state paid and no total was found. | A cost from Chinese hospital statistics. | not worked out |
 | Lost profit of dairies and farmers | The lasting switch of parents to foreign formula is not a loss to society. | It moves sales from one maker to another. |  |  |

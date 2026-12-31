@@ -62,8 +62,8 @@ To 2025 US dollars: multiply by 1.1881 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Business loan and grant fraud | Central value is the geometric mean of the two offices | The two offices of one agency differ by a factor of 5.5 on the same loans, and nothing on record shows which is closer. | Use the arithmetic mean | +$29.7B |
-| Business loan and grant fraud | Take the seized or returned $30 billion off the high figure only | The basis gives it for the Inspector General's figure. It does not say whether the agency's $36 billion is before or after returns. | Take it off neither figure | +$8.14B |
+| Business loan and grant fraud | Central value is the geometric mean of the two offices | The two offices of one agency differ by a factor of 5.5 on the same loans, and nothing on record shows which is closer. | Use the arithmetic mean | +$29.4B |
+| Business loan and grant fraud | Take the seized or returned $30 billion off the high figure only | The basis gives it for the Inspector General's figure. It does not say whether the agency's $36 billion is before or after returns. | Take it off neither figure | +$7.87B |
 | Unemployment insurance fraud, less recoveries | Use the midpoint of the range | The source gives a range from a sample and no central value. | Use the low end | −$20.8B |
 | Unemployment insurance fraud, less recoveries | Deduct only the $1.2 billion recovered by states to March 2023 | It is the only recovery figure read for these claims. | Also deduct later recoveries, which were not looked up | not worked out |
 | the whole record | Leave out the auditors' figure of $233 to $521 billion a year for fraud in all federal spending | It covers all programmes in 2018 to 2022 and overlaps with this record. It must not be added. |  |  |

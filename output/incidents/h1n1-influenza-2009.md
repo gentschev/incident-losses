@@ -93,10 +93,10 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7, `range
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Work lost through illness worldwide | Two national studies stand for the world. | No study of world output in 2009 was found. | Use the lower share alone. *Disputed:* A reviewer would add that much lost work is made up later, so lost output is smaller than lost working time. | −$25.8B |
+| Work lost through illness worldwide | Two national studies stand for the world. | No study of world output in 2009 was found. | Use the lower share alone. *Disputed:* A reviewer would add that much lost work is made up later, so lost output is smaller than lost working time. | −$25.7B |
 | Work lost through illness worldwide | The often quoted $45B to $55B is not used. | No source with a method was found. |  |  |
 | Fewer visitors to Mexico | Half is a loss to society. | Visitors went elsewhere. |  |  |
-| Vaccine and public response | Vaccine that was not used is counted. | It was bought because of the outbreak and is a cost of the response. | Count the United States alone. *Disputed:* A reviewer would treat it like the swine flu programme of 1976, where vaccination counts as prevention. | −$7.79B |
+| Vaccine and public response | Vaccine that was not used is counted. | It was bought because of the outbreak and is a cost of the response. | Count the United States alone. *Disputed:* A reviewer would treat it like the swine flu programme of 1976, where vaccination counts as prevention. | −$7.78B |
 | Treatment of the sick | Not measured. | No figure for the whole epidemic was found. |  |  |
 
 ## Lives and injuries

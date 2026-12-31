@@ -71,9 +71,9 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Treatment of cancer | Left without an amount. | Whether talc causes ovarian cancer is disputed, and no number of attributable cases exists. | Count mesothelioma only. | not worked out |
-| Defence and lawyers of claimants | The company's documented defence cost is added to a quarter of the payments. | The company reports its own defence and nobody reports the claimants' lawyers. | Let a quarter of the payments cover both sides. | −$1.85B |
-| Defence and lawyers of claimants | Defence is taken to have gone on at the monthly rate of 2021 for five years. | No later figure was found. | Stop in 2021. | −$888M |
-| Settlements, awards and reserve | The reserve of the third quarter of 2026 is used. | It is the latest. It swung by $8B in a year on legal strategy. | Leave the reserve out, as in the low case. | −$8.67B |
+| Defence and lawyers of claimants | The company's documented defence cost is added to a quarter of the payments. | The company reports its own defence and nobody reports the claimants' lawyers. | Let a quarter of the payments cover both sides. | −$1.84B |
+| Defence and lawyers of claimants | Defence is taken to have gone on at the monthly rate of 2021 for five years. | No later figure was found. | Stop in 2021. | −$870M |
+| Settlements, awards and reserve | The reserve of the third quarter of 2026 is used. | It is the latest. It swung by $8B in a year on legal strategy. | Leave the reserve out, as in the low case. | −$2.17B |
 
 ## Lives and injuries
 

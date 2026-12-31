@@ -133,13 +133,13 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7, `range
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Removal of damaged asbestos | Removal is split. Damaged material is loss, material in good condition is a reaction. | Damaged asbestos is the harmful product itself. Material in good condition could have stayed in place. | No removal in the loss. *Disputed:* A reviewer would treat this and the cleaning of PFAS from drinking water by one rule. | −$35.7B |
-| Removal of damaged asbestos | Buildings with significantly damaged material, 43 percent, give the split. | The basis assumes that spending followed the number of buildings. | Buildings with any damage, 68 percent. | +$21B |
-| Care of cancer patients | $50,000 of care for each cancer. | From a Canadian study, raised for US prices. | The Canadian cost as it is. | −$4.76B |
-| Care of cancer patients | Deaths forecast in 1982 by Nicholson stand for the number of cases, and Walker 1983 is the low. Asbestosis is left out. | No reason on record. | The forecast of Walker 1983. | −$13.4B |
+| Removal of damaged asbestos | Removal is split. Damaged material is loss, material in good condition is a reaction. | Damaged asbestos is the harmful product itself. Material in good condition could have stayed in place. | No removal in the loss. *Disputed:* A reviewer would treat this and the cleaning of PFAS from drinking water by one rule. | −$35.9B |
+| Removal of damaged asbestos | Buildings with significantly damaged material, 43 percent, give the split. | The basis assumes that spending followed the number of buildings. | Buildings with any damage, 68 percent. | +$20.8B |
+| Care of cancer patients | $50,000 of care for each cancer. | From a Canadian study, raised for US prices. | The Canadian cost as it is. | −$4.75B |
+| Care of cancer patients | Deaths forecast in 1982 by Nicholson stand for the number of cases, and Walker 1983 is the low. Asbestosis is left out. | No reason on record. | The forecast of Walker 1983. | −$17.3B |
 | the whole record | The record ends in 2002. | The RAND study of the court cases ends there. | Add later years. Spending on cases and care went on. | not worked out |
 | Payments to claimants | Payments to claimants are not in the loss. | Payments for illness and death never count. | Count what reached the claimants. | not worked out |
-| Lawyers on both sides | The yearly amounts of RAND are brought to dollars of 2002. The sum for the 1960s to 1982 is priced as 1980. | Most of that sum was paid shortly before 1982. The choice moves the total by less than 1 percent. | The totals in dollars of each year, as RAND prints them. | −$14.5B |
+| Lawyers on both sides | The yearly amounts of RAND are brought to dollars of 2002. The sum for the 1960s to 1982 is priced as 1980. | Most of that sum was paid shortly before 1982. The choice moves the total by less than 1 percent. | The totals in dollars of each year, as RAND prints them. | −$14.6B |
 | Lawyers on both sides | High takes the narrower standard range of booked costs. | The two sets of claim values in the RAND study differ by less than 1 percent and Milliman is 7 percent lower. | The range for estimates. | not worked out |
 
 ## Lives and injuries

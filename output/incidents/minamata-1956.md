@@ -155,7 +155,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 |---|---|---|---|---|
 | Medical care and nursing | A fifth of the payments to certified patients is taken as medical care and nursing. | The payments also cover distress and income. No split is on record; the fifth is assumed. | Take a third. | +$323M |
 | Medical care and nursing | Half of the public medical programmes counts. | The patients are old and would need part of this care anyway. | Count all of it. | +$976M |
-| Lost catch of fishermen | Payments to fishermen stand in for the lost catch, and half is a loss to society. | The value of the lost catch was not found. | Use the payments without raising them for prices. | −$82M |
+| Lost catch of fishermen | Payments to fishermen stand in for the lost catch, and half is a loss to society. | The value of the lost catch was not found. | Use the payments without raising them for prices. | −$82.7M |
 | the whole record | The ministry's total of 378.9B yen is not used. | No reason on record. |  |  |
 | Payments to certified patients | The total of March 2001 is used. | No reason on record. It covers both companies. Chisso alone reports 168.9B yen to 2,284 people by March 2023, which was not used. | Use the later total of Chisso. | not worked out |
 

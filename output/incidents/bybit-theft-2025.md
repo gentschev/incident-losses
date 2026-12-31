@@ -47,7 +47,7 @@ To 2025 US dollars: multiply by 1.0000 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Coins taken less coins returned | Coins that are frozen but not returned still count as lost. | Courts must release them first. | Take them off. | −$30.9M |
+| Coins taken less coins returned | Coins that are frozen but not returned still count as lost. | Courts must release them first. | Take them off. | −$30.5M |
 | Coins taken less coins returned | The whole amount is a loss to those harmed and nothing is a loss to society. | The thieves gained what Bybit lost. This is the rule for all thefts. |  |  |
 
 ## Lives and injuries

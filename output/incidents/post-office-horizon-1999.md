@@ -11,8 +11,10 @@ Faults in the Horizon accounting system led to sub-postmasters being wrongly acc
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $649M | $1.46B | $2.34B |
-| Loss to society | $242M | $348M | $501M |
+| Loss to society | at least $242M | at least $348M | at least $501M |
 | Loss to those harmed, lives and injuries priced | $649M | $1.53B | $2.52B |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 
@@ -97,10 +99,10 @@ To 2025 US dollars: divide by 0.7595 GBP for a dollar, then multiply by 0.9666 (
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Money losses of sub-postmasters | Payments are split into money losses and distress with the published heads of loss of the main scheme. | It is the only scheme that publishes the split. Money losses are 89 percent of what was offered. |  |  |
-| Money losses of sub-postmasters | People who took the fixed 75,000 pounds are given the average assessed money loss of 39,000 pounds. | Most took the fixed sum because their own claim was smaller, but nobody has published their losses. | Count all of the fixed payments at the 89 percent share, as in the high case. *Disputed:* A reviewer would say that people who chose the fixed sum lost less than the average, so the amount is too high. | +$725M |
+| Money losses of sub-postmasters | People who took the fixed 75,000 pounds are given the average assessed money loss of 39,000 pounds. | Most took the fixed sum because their own claim was smaller, but nobody has published their losses. | Count all of the fixed payments at the 89 percent share, as in the high case. *Disputed:* A reviewer would say that people who chose the fixed sum lost less than the average, so the amount is too high. | +$600M |
 | Money losses of sub-postmasters | Half of the 392 million pounds paid to people who had been convicted counts as lost money. | Our assumption. No split is published. | Count three quarters. | +$125M |
 | Money losses of sub-postmasters | False shortfalls that were repaid are taken off. | That money is no longer lost. | Leave them in. | +$45.9M |
-| Payments for distress and lost liberty | Recorded beside the loss. | Payments for distress are not a loss of money. | Add them to the loss, which gives everything that was paid. | +$1.16B |
+| Payments for distress and lost liberty | Recorded beside the loss. | Payments for distress are not a loss of money. | Add them to the loss, which gives everything that was paid. | +$1.04B |
 | Lawyers and public inquiry | Past prosecutions are left out. The group action of 2019 is only in the high amount. | No amount is on record for prosecutions. The main law firm's other work since the group action began cost 91 million pounds, and part of it may have nothing to do with the case. |  |  |
 
 ## Lives and injuries

@@ -118,8 +118,8 @@ To 2025 US dollars: multiply by 1.5970 (US consumer prices).
 |---|---|---|---|---|
 | Lost national output | The wide estimate of lost output is the central case. It is about 73 percent of the total. | It is a synthesis of eight studies and is net of spending that moved to other goods and places. | Count only the interruption of the tenants. The total would be about $64B in 2025 prices. *Disputed:* A reviewer would show the direct case beside the main result, because over 80 percent of the wide estimate is fear of flying and travelling. | −$101B |
 | Buildings, contents, infrastructure, aircraft | The towers count at book value and not at the cost of rebuilding. | Property counts at its value before the loss. | Use the cost of rebuilding. | +$5.82B |
-| Buildings, contents, infrastructure, aircraft | The other items stay at the cost of repair or replacement. | No source gives their age. | Use the figure of the Bureau of Economic Analysis for all assets. | −$4.36B |
-| Health care of responders and residents | Spending of the health programme to 2024 counts in full. | The programme treats illnesses from the site. The low case takes half, because some would have come anyway. | Add ten more years. | +$11.2B |
+| Buildings, contents, infrastructure, aircraft | The other items stay at the cost of repair or replacement. | No source gives their age. | Use the figure of the Bureau of Economic Analysis for all assets. | −$4.37B |
+| Health care of responders and residents | Spending of the health programme to 2024 counts in full. | The programme treats illnesses from the site. The low case takes half, because some would have come anyway. | Add ten more years. | +$11.1B |
 | the whole record | Extra security spending, about $690B in ten years, and the wars are left out. | They are reactions to the attack. |  |  |
 | the whole record | The lost earnings of the dead are left out, and settlements with rescue workers are not costed. | Deaths are counted apart. |  |  |
 

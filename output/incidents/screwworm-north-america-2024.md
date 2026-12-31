@@ -83,7 +83,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7, `range
 |---|---|---|---|---|
 | Cattle that could not cross the border | About 40 percent of the value of missed exports is counted. | The animals were sold in Mexico at lower prices or fattened there. | Count the missed exports in full. | +$1.62B |
 | Cattle that could not cross the border | Half is a loss to society. | Part is a lower price that Mexican buyers gained. |  |  |
-| Sterile flies, surveillance and control | The new fly factory in Texas is left out. | It is mostly prevention. | Count US spending without the factory and nothing for Mexico. *Disputed:* A reviewer would also separate surveillance and preventive work from the response. | −$141M |
+| Sterile flies, surveillance and control | The new fly factory in Texas is left out. | It is mostly prevention. | Count US spending without the factory and nothing for Mexico. *Disputed:* A reviewer would also separate surveillance and preventive work from the response. | −$142M |
 | the whole record | The forecast of $1.8B for an outbreak across Texas is not used. | It is a scenario scaled from the 1970s. By 19 December 2026 there were 311 confirmed animal cases in the US. |  |  |
 
 ## Lives and injuries

@@ -49,7 +49,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_low` = 0.6.
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | All losses, one published figure | A figure without a build-up is used. | It is the only value in money. Soviet accounts are not available. |  |  |
-| All losses, one published figure | The price put on deaths is taken out. | Lives are priced apart in this data set. | Keep the published total. | +$855M |
+| All losses, one published figure | The price put on deaths is taken out. | Lives are priced apart in this data set. | Keep the published total. | +$854M |
 
 ## Lives and injuries
 

@@ -1,6 +1,6 @@
-# Tesla Autopilot fatal crash (Benavides) and verdict
+# Tesla Autopilot fatal crash at Key Largo and verdict
 
-`tesla-autopilot-benavides-2019` · ai_automation · started 2019-04-25 · confidence low
+`tesla-autopilot-key-largo-2019` · ai_automation · started 2019-04-25 · confidence low
 
 A Model S on Autopilot hit a parked car, killing one person and seriously injuring another; a 2025 jury found Tesla 33% at fault.
 
@@ -77,14 +77,14 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Care and lost work of the survivor | Care and lost work are an assumed amount. The jury award to the survivor is not used. | The award also covers pain. | Take the whole award as an upper value. | +$75.6M |
+| Care and lost work of the survivor | Care and lost work are an assumed amount. The jury award to the survivor is not used. | The award also covers pain. | Take the whole award as an upper value. | +$57.4M |
 | Jury award without the punitive part | The verdict counts although Tesla has appealed. | No reason on record. | Wait for the appeal. | not worked out |
 
 ## Lives and injuries
 
 Deaths: 1 / 1 / 1 (low / central / high). This crash. Across all Autopilot/FSD crashes: NHTSA cites at least 13 fatal crashes; tesladeaths.com counts 65 to 91 deaths.
 
-Serious injuries: 1 / 1 / 1 (low / central / high). Dillon Angulo.
+Serious injuries: 1 / 1 / 1 (low / central / high). One survivor with lasting injuries.
 
 Priced at 33.6 healthy life-years for a death, $150,000 for each, and $400,000 for a serious injury (central values).
 

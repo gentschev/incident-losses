@@ -62,8 +62,8 @@ To 2025 US dollars: multiply by 1.0263 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost income of customers | The model figure for the Fortune 500 is scaled up by the US share of CrowdStrike's sales. | No measured global figure exists. | Use the $15 billion that the same firm said at the time. *Disputed:* A reviewer would say that this treats Fortune 500 firms as if they were all US customers of CrowdStrike, so smaller US firms are left out. | +$4.78B |
-| Lost income of customers | 66 percent of the total is lost income. | That is the share in the figures of Delta, the only large firm that published both parts. | Take all of it as lost income. *Disputed:* A reviewer would say that one airline does not stand for banks, hospitals and shops. | +$2.77B |
+| Lost income of customers | The model figure for the Fortune 500 is scaled up by the US share of CrowdStrike's sales. | No measured global figure exists. | Use the $15 billion that the same firm said at the time. *Disputed:* A reviewer would say that this treats Fortune 500 firms as if they were all US customers of CrowdStrike, so smaller US firms are left out. | +$7.24B |
+| Lost income of customers | 66 percent of the total is lost income. | That is the share in the figures of Delta, the only large firm that published both parts. | Take all of it as lost income. *Disputed:* A reviewer would say that one airline does not stand for banks, hospitals and shops. | none |
 | Lost income of customers | Half of the lost income is a loss to society. | Many rivals were down at the same time and much work was caught up later. |  |  |
 | Lost income of customers | No margin is applied. | The Parametrix figure is a financial loss and not lost sales. |  |  |
 | the whole record | The $500 million that Delta claims is not added. | Delta is one of the Fortune 500. |  |  |

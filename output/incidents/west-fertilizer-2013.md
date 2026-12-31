@@ -94,7 +94,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Damage to homes, schools and the plant | Use the insured losses for the central value | The Chemical Safety Board gives them. They may include some lost trade and medical claims. | Use all losses | +$27.6M |
-| Payments to victims | Build the payments from assumed amounts per person | The settlements are confidential. The seller carried only $1 million of liability insurance, and the makers of the fertiliser paid the rest. | Count the deaths alone | −$87.2M |
+| Payments to victims | Build the payments from assumed amounts per person | The settlements are confidential. The seller carried only $1 million of liability insurance, and the makers of the fertiliser paid the rest. | Count the deaths alone | −$21.8M |
 
 ## Lives and injuries
 

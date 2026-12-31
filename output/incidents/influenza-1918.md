@@ -50,7 +50,7 @@ To 2025 US dollars: multiply by 2.4640 (US consumer prices).
 |---|---|---|---|---|
 | World output below the path without influenza | The middle of two published shares is used and not the larger one alone. | The regression is sensitive to a few countries. Monthly data for the United States show a short fall that was soon made up; Velde (2020) finds the same. | Use the regression of Barro and co-authors alone. *Disputed:* A reviewer would give more weight to the regression, because it covers many countries and the United States had a low death rate. | +$331B |
 | World output below the path without influenza | World output of 1918 is read between 1913 and 1950 at constant growth. | The table of Maddison has no year in between. The war and the 1930s make the true path uneven. |  |  |
-| World output below the path without influenza | The effect counts once, for one year. | The paper gives one drop for the period 1918 to 1920, and the monthly data show that it was short. | The effect lasts for the three years 1918 to 1920. | +$1.24T |
+| World output below the path without influenza | The effect counts once, for one year. | The paper gives one drop for the period 1918 to 1920, and the monthly data show that it was short. | The effect lasts for the three years 1918 to 1920. | +$244B |
 | the whole record | International dollars of 1990 are raised with US consumer prices. | It is the rule for every record. It understates the size today: a share of world output would be far larger. |  |  |
 
 ## Lives and injuries

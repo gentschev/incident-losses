@@ -1,4 +1,4 @@
-# Air Canada chatbot misstatement (Moffatt)
+# Air Canada chatbot misstatement
 
 `air-canada-chatbot-2022` · ai_automation · started 2022-11 · confidence high
 

@@ -71,7 +71,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Seized money never paid back | People who did not register are given the same average loss as those who did. | Their losses are not published. | Leave them out and count the hardship awards alone. | −$8.45M |
+| Seized money never paid back | People who did not register are given the same average loss as those who did. | Their losses are not published. | Leave them out and count the hardship awards alone. | −$8.5M |
 
 ## Lives and injuries
 

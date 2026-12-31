@@ -1,7 +1,7 @@
 # Money lost in AI incidents
 
 `data/ai/` records how much money was lost in AI incidents, keyed to the [AI Incident Database](https://incidentdatabase.ai) (AIID). AIID describes what happened
-and has no loss amounts. We read the reports behind all 1,899 incidents in its 21 December 2026 snapshot, then searched for large losses it does not list.
+and has a loss amount for only three of its incidents. We read the reports behind all 1,899 incidents in its 21 December 2026 snapshot, then searched for large losses it does not list.
 
 Computed results: [output/ai_analysis.md](../output/ai_analysis.md). All amounts here are in 2025 US dollars, with no price on lives.
 
@@ -9,8 +9,8 @@ Computed results: [output/ai_analysis.md](../output/ai_analysis.md). All amounts
 
 **Most AI incidents have no loss amount.** 175 of the 1,899 (9%) have one. In another 244 somebody lost money or property and no source says how much.
 
-**Known losses are small, and a few are large.** The table has 88 single losses where a court, the police, a regulator, the company or a technical analysis says that machine learning or generative AI was involved.
-The median is about $325,000. 35 reach $1M, 23 reach $10M, 8 reach $100M and 2 reach $1B.
+**Known losses are small, and a few are large.** The table has 86 single losses where a court, the police, a regulator, the company or a technical analysis says that machine learning or generative AI was involved.
+The median is about $325,000. 34 reach $1M, 22 reach $10M, 8 reach $100M and 2 reach $1B.
 
 **No loss with a central estimate above $1B is shown to have depended mainly on AI.** Two that large involved it:
 
@@ -20,10 +20,10 @@ The median is about $325,000. 35 reach $1M, 23 reach $10M, 8 reach $100M and 2 r
 **The largest losses from an AI system's own error are $82M to $674M.** They are Zillow's house-buying model ($674M, part of which home sellers gained), Cruise's service halt after a robotaxi dragged a
 pedestrian ($561M), IBM's cancer adviser at a Texas hospital ($83M) and Unity's advertising model ($82M). None of them involved generative AI.
 
-**In most cases nobody can say whether AI made the difference.** We judge that more than half of the money depended on the AI in 23 of the 88 losses ($686M together) and that it did not in 16. For the other 49 it cannot be told.
-One judgement carries most of the first figure: Cruise is 82% of it, and part of that loss came from how the company dealt with the regulator afterwards. For generative AI alone, 16 losses depended mainly on it, $33M together, the largest $21M.
+**In most cases nobody can say whether AI made the difference.** We judge that more than half of the money depended on the AI in 22 of the 86 losses ($686M together) and that it did not in 16. For the other 48 it cannot be told.
+One judgement carries most of the first figure: Cruise is 82% of it, and part of that loss came from how the company dealt with the regulator afterwards. For generative AI alone, 15 losses depended mainly on it, $33M together, the largest $21M.
 
-**By count, generative AI losses are mostly fraud.** The largest are two US Medicare billing schemes with AI-made recordings of patients' consent ($418M and $232M), which would have worked without AI, and a ring accused of using cloned executives'
+**By count, generative AI losses are mostly fraud.** The largest are two US Medicare billing schemes with AI-made recordings of patients' consent ($418M and $232M), which would have worked without AI and may share some claims, and a ring accused of using cloned executives'
 voices to take $125M. No loss caused by an error of a generative model has passed $25M. The largest is the review OpenAI ran after its test agents broke into other companies' systems, about $21M by our arithmetic.
 
 **Nobody has counted a yearly total.** Official and survey figures that separate AI:
@@ -54,7 +54,7 @@ The counts leave out these groups, which stay in the table:
 | Fixed rules, or unknown type of system | Boeing 737 MAX, $23.3B; Australia's Robodebt, $689M |
 | AI only claimed, or irrelevant | The DAO |
 | Cancelled investments | Argo AI, $2.8B; the Cruise robotaxi programme, $1.2B |
-| Yearly totals, sums of unrelated cases, and model estimates | FBI total; RealPage rents, $4.0B in 2023, a government model that the defendants dispute |
+| Yearly totals, sums of unrelated cases, model estimates and our own allowances | FBI total; RealPage rents, $4.0B in 2023, a government model that the defendants dispute |
 
 A fraud ring that used AI as a regular tool is counted whole. If it used AI only now and then, it is not counted. We do not guess what share of a campaign was due to AI. That question has its own columns:
 
@@ -89,7 +89,8 @@ A fraud ring that used AI as a regular tool is counted whole. If it used AI only
 | `loss_low/central/high`, `currency`, `price_year`, `basis` | Loss to those harmed, less what was returned. Blank means unknown |
 | `calc` | How the central loss follows from the published amounts, if it is not one of them. `basis` says what the numbers are |
 | `society_share` | Share of it that is a loss to society. 0 for theft and for payments between parties |
-| `loss_evidence` | counted, stand_in, modelled |
+| `loss_evidence` | counted, stand_in, modelled (a model, or our own allowance where nothing was measured) |
+| `may_overlap` | Another loss that may contain part of the same money. The analysis gives the totals with and without it |
 | `deaths`, `serious_injuries` | Counted, never priced. Entries can overlap, so do not add them up |
 
 `ai_loss_amounts.csv`: every published amount, with its kind, the words that contain it, a link and the AIID report number.

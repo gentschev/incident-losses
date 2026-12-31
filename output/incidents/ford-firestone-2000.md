@@ -107,7 +107,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | Vehicles wrecked in crashes | One vehicle per death or injury, rounded to 1,000. | No count of crashes was used. |  |  |
 | Settlements with victims | Payments to victims are built from deaths and injured times a typical settlement. | No total was published. All deaths and injuries on the federal list are taken as paid, which may be too many. |  |  |
 | Tyre replacement at both firms | The $240 million that Bridgestone paid Ford in 2005 is not added. | It moves a cost that is already counted at Ford. |  |  |
-| Settlements with victims | The $800 million that Firestone set aside is a check and not the amount. | It covers one of the two firms and may hold more than injury claims. | Take it as the total for both. | −$1.49B |
+| Settlements with victims | The $800 million that Firestone set aside is a check and not the amount. | It covers one of the two firms and may hold more than injury claims. | Take it as the total for both. | −$373M |
 
 ## Lives and injuries
 

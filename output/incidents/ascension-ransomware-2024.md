@@ -63,8 +63,8 @@ To 2025 US dollars: multiply by 1.0263 (US consumer prices).
 |---|---|---|---|---|
 | Lost patient revenue | All lost revenue counts as lost profit. | Costs stayed almost fixed: operating expenses grew 0.4 percent in the year against 0.5 percent before the attack. |  |  |
 | Lost patient revenue | Half is a loss to society. | Some patients went to other hospitals or came later. |  |  |
-| Care given but not billed or paid | STAT's $1.3 billion is taken as the total, and what lost volume does not explain is treated as unbilled care. | Ascension states no figure. Its revenue growth of 5.2 percent before the attack and 0.7 percent for the year supports the reading. | Count only the lost volume. *Disputed:* A reviewer would say this record is not independent of the published figure, because it splits that figure in two. | −$847M |
-| Care given but not billed or paid | It is money moved, with no loss to society. | Insurers and patients kept it. | Assume it was billed later, as in the low case. | −$847M |
+| Care given but not billed or paid | STAT's $1.3 billion is taken as the total, and what lost volume does not explain is treated as unbilled care. | Ascension states no figure. Its revenue growth of 5.2 percent before the attack and 0.7 percent for the year supports the reading. | Count only the lost volume. *Disputed:* A reviewer would say this record is not independent of the published figure, because it splits that figure in two. | −$845M |
+| Care given but not billed or paid | It is money moved, with no loss to society. | Insurers and patients kept it. | Assume it was billed later, as in the low case. | −$845M |
 | the whole record | Repair costs are not added. | They are inside the operating result. |  |  |
 | the whole record | Harm to patients is left out. | It is not measured. |  |  |
 

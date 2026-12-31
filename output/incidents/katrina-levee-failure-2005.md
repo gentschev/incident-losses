@@ -80,7 +80,7 @@ To 2025 US dollars: multiply by 1.6485 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Property and public works | Half of the loss is put down to the failed levees and floodwalls. | It is the finding of the task force of the Army Corps. | Use the external review panel of the American Society of Civil Engineers. It found that $10B, less than half of the loss, would have come without the failures. | +$4.12B |
+| Property and public works | Half of the loss is put down to the failed levees and floodwalls. | It is the finding of the task force of the Army Corps. | Use the external review panel of the American Society of Civil Engineers. It found that $10B, less than half of the loss, would have come without the failures. | +$6.59B |
 | Lost output in New Orleans | The shares found for property are also used for lost output and for emergency aid. | No separate evidence was found for them. | Leave the output row out. *Disputed:* A reviewer would accept the property row and say that the other rows only inherit its share. | −$4.95B |
 | Emergency response | Half of the emergency aid counts as real extra cost. | The rest is cash aid that overlaps the property loss. | Leave the row out until the aid can be divided. The total would be about $25.6B in 2025 prices. *Disputed:* A reviewer would leave emergency spending out until it can be divided into purchases, cash aid and ordinary storm response. | −$7.42B |
 | Property and public works | The repair of the levees, about $1B, is not added. | It may be inside the figure for public works. | Add $1B. | +$1.65B |

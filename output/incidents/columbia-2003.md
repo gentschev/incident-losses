@@ -85,10 +85,10 @@ The fleet stood still for 29 months while most of its fixed cost went on. Nobody
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Orbiter | The orbiter counts at the share of its design flights still left. | Property counts at its value before the loss. | Count by years of service left. | −$2.84B |
+| Orbiter | The orbiter counts at the share of its design flights still left. | Property counts at its value before the loss. | Count by years of service left. | −$2.85B |
 | Orbiter | The price of the orbiter built after Challenger stands for its value. | Columbia was not replaced, so it has no price of its own. |  |  |
-| Repair of tank foam and heat shield | The $2.2B counts as repair of a defective product. | The tank and the heat shield were faulty. | Treat it as an improvement. The total would be about $4.9B in 2025 prices. | −$3.75B |
-| Debris search and inquiry | Regular wages of about $150M are left out of the central case. | They would have been paid without the accident. | Include them. | +$219M |
+| Repair of tank foam and heat shield | The $2.2B counts as repair of a defective product. | The tank and the heat shield were faulty. | Treat it as an improvement. The total would be about $4.9B in 2025 prices. | −$3.78B |
+| Debris search and inquiry | Regular wages of about $150M are left out of the central case. | They would have been paid without the accident. | Include them. | +$263M |
 | Fleet standing still for 29 months | The row is left blank, so the total is a floor. | Nobody has measured it. |  |  |
 
 ## Lives and injuries

@@ -108,7 +108,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Medical care | Long-term care doubles the first cost. | Assumed. | No long-term care. | −$16.8M |
+| Medical care | Long-term care doubles the first cost. | Assumed. | No long-term care. | −$16.7M |
 | Decontamination and police raids | The demolition of the chemical plant of the cult counts as response. | The plant made the poison and had to be taken down safely. | Leave it out. | not worked out |
 
 ## Lives and injuries

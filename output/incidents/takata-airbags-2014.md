@@ -92,7 +92,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | the whole record | What the car makers booked is the measure of the cost. | They paid for the recalls, because Takata went bankrupt. The cost is then counted once. | Use the estimate of Takata for all makers, $24B. | not worked out |
 | the whole record | The debts of Takata to car makers are not added. | They repay the same costs. |  |  |
 | Recalls of Japanese car makers | The total of Nikkei is used and not the sum of single makers. | It covers all Japanese makers. |  |  |
-| Recalls of other car makers | Later charges of Stellantis, 2024 to 2026, are in the central case. | The recalls continue, and the charges are for the same inflators. | Leave them out with BMW, as the low case does. | −$2.22B |
+| Recalls of other car makers | Later charges of Stellantis, 2024 to 2026, are in the central case. | The recalls continue, and the charges are for the same inflators. | Leave them out with BMW, as the low case does. | −$2.21B |
 | the whole record | The $12B in an article of the insolvency association INSOL Europe is not used. | It is taken from press reports. |  |  |
 | Lawyers | The settlements with car owners are the measure for lawyers and are not a loss themselves. | They are money moved from makers to owners. |  |  |
 

@@ -68,7 +68,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 |---|---|---|---|---|
 | Treatment of lymphoma | Left without an amount. | Most regulators find no cancer risk, and no number of attributable cases exists. | Count a share of the payments as medical cost. | not worked out |
 | Lawyers and court | A quarter of the payments covers all lawyers. | Bayer does not itemise its own defence. | Use a third. | +$1.65B |
-| Settlements and awards | The amount paid by late 2025 is added to the provision of December 2025. | Payments of early 2026 come out of the provision, so the $11B paid by May 2026 would count them twice. | Use only the amount paid by May 2026, as in the low case. | −$9.96B |
+| Settlements and awards | The amount paid by late 2025 is added to the provision of December 2025. | Payments of early 2026 come out of the provision, so the $11B paid by May 2026 would count them twice. | Use only the amount paid by May 2026, as in the low case. | −$2.49B |
 
 ## Lives and injuries
 

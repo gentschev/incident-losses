@@ -164,12 +164,12 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Bridge and ship | The first estimate for a like bridge is used and not the current $4.3B to $5.2B. | The new bridge is longer, higher and protected against ships. That is better than what was lost. | Use the current estimate. *Disputed:* A reviewer would use the cost of replacing the same service and show the improvement apart. The central value was changed to that. | +$3.03B |
-| Bridge and ship | Nothing is taken off for the age of the bridge in the central case. | No source values the old bridge. | Take off half. | −$926M |
+| Bridge and ship | Nothing is taken off for the age of the bridge in the central case. | No source values the old bridge. | Take off half. | −$924M |
 | Closure of the port | Less than half of the model result is counted. | The model assumes that no cargo moves to other ports, and much of it did. | Use the model result. | +$1.07B |
-| Extra time of car drivers | The delay of the first six months is carried on until late 2030. | No later count was found. The low case takes half. | Take half. | −$560M |
+| Extra time of car drivers | The delay of the first six months is carried on until late 2030. | No later count was found. The low case takes half. | Take half. | none |
 | Extra time of car drivers | Drivers' time is shown beside the loss. | It is their own time and not money lost. |  |  |
-| Cargo delay and lawyers | The parts are estimated one by one and not taken as what is left of the $2.8B insured loss. | The insured loss and the settlements are large rounded sums. What is left between them says nothing about a small part. | Leave the cargo out and count only the lawyers. | −$44.9M |
-| Bridge and ship | The settlements with the state and the insurer, $2.6B together, do not set the value of the bridge. | They also cover tolls, the environment and other losses, and they are a compromise. | Use them. | +$790M |
+| Cargo delay and lawyers | The parts are estimated one by one and not taken as what is left of the $2.8B insured loss. | The insured loss and the settlements are large rounded sums. What is left between them says nothing about a small part. | Leave the cargo out and count only the lawyers. | −$44.5M |
+| Bridge and ship | The settlements with the state and the insurer, $2.6B together, do not set the value of the bridge. | They also cover tolls, the environment and other losses, and they are a compromise. | Use them. | +$521M |
 
 ## Lives and injuries
 

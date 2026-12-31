@@ -110,9 +110,9 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Payments for injury, death and distress | $32M is assumed for one death and 22 people taken to hospital. | The company settled with the family and with injured people for amounts that are not public. | Count no settlements outside the class settlement. | −$40.9M |
+| Payments for injury, death and distress | $32M is assumed for one death and 22 people taken to hospital. | The company settled with the family and with injured people for amounts that are not public. | Count no settlements outside the class settlement. | +$40.3M |
 | Damaged homes, streets, heaters and lost sales | The $80M paid to three towns counts as damage. | It paid for roads ($57.1M), expenses of the towns and their claims (https://www.nbcboston.com/news/local/merrimack-valley-officials-reveal-details-of-settlement-over-explosions/66180). It is inside the $1,041M. |  |  |
-| Damaged homes, streets, heaters and lost sales | What is left of the claims after fine, injury and lawyers counts as damage. | The company does not publish the parts. | Take off only the distress part of the class settlement and its lawyers. | +$50M |
+| Damaged homes, streets, heaters and lost sales | What is left of the claims after fine, injury and lawyers counts as damage. | The company does not publish the parts. | Take off only the distress part of the class settlement and its lawyers. | +$40.3M |
 | New gas pipes | Half of the cost of new pipes counts. | The old pipes were due for replacement. | Count all of it. | +$162M |
 | Payments for injury, death and distress | Half of the class settlement is distress. | It covers homes, businesses and distress, and no split was published. | Count a quarter. | not worked out |
 

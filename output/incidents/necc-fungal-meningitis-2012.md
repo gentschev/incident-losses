@@ -110,7 +110,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Treatment of patients | The cost of a hospital stay for other serious fungal infections stands in for the cost of each patient. | No study of the cost of this outbreak was found. | Use the higher of the two costs of a stay. | +$9.26M |
+| Treatment of patients | The cost of a hospital stay for other serious fungal infections stands in for the cost of each patient. | No study of the cost of this outbreak was found. | Use the higher of the two costs of a stay. | +$9.23M |
 
 ## Lives and injuries
 

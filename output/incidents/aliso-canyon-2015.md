@@ -119,7 +119,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 | Well control, lost gas, cause study, methane offsets | The company estimate of 2018 is used and not its later total of $3,486M. | The later total includes the settlements and penalties. |  |  |
 | Well control, lost gas, cause study, methane offsets | $172M is taken off for legal work to 2018. | It is inside the $376.5M counted with the lawyers. The company does not give the amount by year, so it is spread evenly. | Take nothing off for legal work. | +$221M |
 | Treatment of residents | Illness near the leak has no amount. | No count of attributable cases or cost was found. | Use part of the settlement as a stand-in. | not worked out |
-| Temporary homes and cleaning of houses | The company share of 54 percent is used and not the $461.8M of the regulator. | The company figure includes the cleaning of houses and labour. | Use the regulator's figure. | −$139M |
+| Temporary homes and cleaning of houses | The company share of 54 percent is used and not the $461.8M of the regulator. | The company figure includes the cleaning of houses and labour. | Use the regulator's figure. | none |
 
 ## Lives and injuries
 

@@ -65,7 +65,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7.
 |---|---|---|---|---|
 | Hole in the balance sheet | The hole that the central bank found is used and not the damages set in London. | The London case covered only part of the loans. | Use the damages set by the English court. *Disputed:* A reviewer would say that only the smaller sum was proved in court. | −$5.01B |
 | Hole in the balance sheet | Nothing is taken off for recoveries. | Nothing had been collected by November 2026. |  |  |
-| Lawyers on both sides | The defendants' costs are assumed equal to the bank's. | They are not published. | Count only the bank's costs. | −$100M |
+| Lawyers on both sides | The defendants' costs are assumed equal to the bank's. | They are not published. | Count only the bank's costs. | −$101M |
 | Hole in the balance sheet | Nothing in this row counts as a loss to society. | The money went to the owners' companies. |  |  |
 
 ## Lives and injuries

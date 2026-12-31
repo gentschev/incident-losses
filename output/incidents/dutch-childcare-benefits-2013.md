@@ -11,8 +11,10 @@ Tax authorities wrongly treated tens of thousands of parents as fraudsters, help
 | 2025 US dollars | Low | Central | High |
 |---|---|---|---|
 | Loss to those harmed | $2.42B | $2.83B | $6.42B |
-| Loss to society | $2.42B | $2.49B | $4.08B |
+| Loss to society | at least $2.42B | at least $2.49B | at least $4.08B |
 | Loss to those harmed, lives and injuries priced | $2.42B | $2.83B | $6.42B |
+
+The loss to society is a minimum. For a part of the loss nobody knows how much of it others gained, and that part is left out of it.
 
 ## Components
 
@@ -106,7 +108,7 @@ To 2025 US dollars: divide by 0.9248 EUR for a dollar, then multiply by 1.0566 (
 | Follow-on money damage to parents | The rule of 25 percent for material damage stands for the follow-on money damage. | No other amount exists. | Use the whole budget for extra damage payments. *Disputed:* A reviewer would say that the average of 27,000 euros comes from what parents remember and may be too high. | +$2B |
 | Follow-on money damage to parents | The reclaimed benefit itself is not counted. | It was repaid with interest. | Count it as lost. | +$1.36B |
 | Lost jobs, homes and relationships | The row is left blank. | No source gives an amount. Statistics Netherlands ended its study of the effects on children in October 2025. |  |  |
-| Payments for distress | Recorded beside the loss. | Payments for distress are not a loss of money. | Count everything paid to victims. | +$1.7B |
+| Payments for distress | Recorded beside the loss. | Payments for distress are not a loss of money. | Count everything paid to victims. | +$3.1B |
 | the whole record | Waived debts of 1.07 billion euros are left out. | They are transfers between the state, creditors and parents. |  |  |
 | the whole record | All costs are counted although the risk model picked only about 5,500 of the parents. | The record covers the whole affair. Being picked does not show that the model caused the harm. | *Disputed:* A reviewer would say that this is a failure of law and administration and not of software. | not worked out |
 

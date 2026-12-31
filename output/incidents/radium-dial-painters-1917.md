@@ -77,7 +77,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `leg
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Clean-up of the sites | Each part is priced in the middle of its years. | The yearly amounts were not found. | The four sums added as printed, as dollars of 2010. | −$94.5M |
+| Clean-up of the sites | Each part is priced in the middle of its years. | The yearly amounts were not found. | The four sums added as printed, as dollars of 2010. | −$94M |
 | Payments to the workers | About 100 severe cases. | No count was found; about 4,000 women painted dials. |  |  |
 
 ## Lives and injuries

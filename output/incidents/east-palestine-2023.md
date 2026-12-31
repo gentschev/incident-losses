@@ -137,7 +137,7 @@ Standard values from `data/cost_model.toml`: `legal_injury_central` = 0.25, `ran
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost use and value of homes | Half of the household payments is for homes, half for distress. | The plan gives equal shares by distance and does not separate the two. | All of it for homes. *Disputed:* A reviewer would separate clean-up, homes, lawyers and injury. The rows now do that. | +$133M |
+| Lost use and value of homes | Half of the household payments is for homes, half for distress. | The plan gives equal shares by distance and does not separate the two. | All of it for homes. *Disputed:* A reviewer would separate clean-up, homes, lawyers and injury. The rows now do that. | +$132M |
 | Lawyers and administration | The railway's own lawyers are put at a quarter of the $600M it paid. | The railway does not itemise them. | The charges of the railway that no document explains, about $419M. | +$269M |
 | Aid to evacuated families | Of $107M of community support only the $21.4M paid to families counts. | No reason on record. | All of it. | +$90.4M |
 | the whole record | What insurers paid to the railway, about $1.1B, does not reduce the loss. | The loss moves to the insurers. |  |  |

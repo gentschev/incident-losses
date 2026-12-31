@@ -60,7 +60,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Studies, clean-up and buying out families | The $400M given in 2004 is used and not the $275M of 1990. | The clean-up went on for nine more years after 1990. One magazine says that $400M was the total cost of the company with its suits, but the newspaper of 2004 and later accounts give it as the cost of the clean-up. | Use the amount of 1990. | −$308M |
+| Studies, clean-up and buying out families | The $400M given in 2004 is used and not the $275M of 1990. | The clean-up went on for nine more years after 1990. One magazine says that $400M was the total cost of the company with its suits, but the newspaper of 2004 and later accounts give it as the cost of the clean-up. | Use the amount of 1990. | −$317M |
 | Lawyers and court | 3 percent of the clean-up cost stands in for the legal cost. | The legal cost was not found. The settlements with the state and the federal government repaid the clean-up. About $20M went to former residents in 1983 (https://www.ebsco.com/research-starters/law/love-canal-residents-sue-chemical-company). | Add a quarter of the payments to residents. | not worked out |
 
 ## Lives and injuries

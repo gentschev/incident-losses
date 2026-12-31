@@ -63,7 +63,7 @@ Standard values from `data/cost_model.toml`: `legal_other_high` = 0.1.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Harm to rights holders left unpaid | Nothing is counted for the books themselves. | Rights holders were paid about $3,000 a work, more than any published price of the copies. | Count the settlement as compensation for harm. | +$1.5B |
+| Harm to rights holders left unpaid | Nothing is counted for the books themselves. | Rights holders were paid about $3,000 a work, more than any published price of the copies. | Count the settlement as compensation for harm. | +$1.38B |
 | Court costs of the settlement | The fee actually awarded is the central case. The defendant's own lawyers are left out. | Their cost is not known. | Use the lawyers' hours at normal rates. *Disputed:* A reviewer would use one method for real legal costs across all cases, including those about AI. | −$74.5M |
 
 ## Lives and injuries

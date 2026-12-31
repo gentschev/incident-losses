@@ -96,7 +96,7 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Payments to families | The whole reserve less aircraft and recovery is treated as payments. | The reserve also covers counselling and transport; no split is published. |  |  |
-| Aircraft destroyed | Market value is used, not the insured value. | One method for the crash records. | Use the insured value. | +$2.23M |
+| Aircraft destroyed | Market value is used, not the insured value. | One method for the crash records. | Use the insured value. | +$2.22M |
 
 ## Lives and injuries
 

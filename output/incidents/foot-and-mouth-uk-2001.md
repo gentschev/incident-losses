@@ -78,10 +78,10 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25, `rang
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Slaughtered animals | Compensation stands for the value of the animals. | The payments followed valuations. The National Audit Office says that these were too high, so nothing is added for undervaluation. | Add the farm losses that were not paid for here and take them out of the third row. | +$929M |
-| Lost income of tourism firms and farms | The £2.7bn to £3.2bn is taken as value added, so no further 60 percent is applied. | It is about 60 percent of the £4.5bn to £5.4bn of lost revenue given by the National Audit Office. | Treat it as spending. | −$3.08B |
+| Slaughtered animals | Compensation stands for the value of the animals. | The payments followed valuations. The National Audit Office says that these were too high, so nothing is added for undervaluation. | Add the farm losses that were not paid for here and take them out of the third row. | none |
+| Lost income of tourism firms and farms | The £2.7bn to £3.2bn is taken as value added, so no further 60 percent is applied. | It is about 60 percent of the £4.5bn to £5.4bn of lost revenue given by the National Audit Office. | Treat it as spending. | −$3.09B |
 | Lost income of tourism firms and farms | Half is a loss to society. | Domestic visitors spent elsewhere, and national output fell by less than 0.2 percent, about £2bn. |  |  |
-| Lost income of tourism firms and farms | The £8bn of the National Audit Office is not used. | It adds public cost to private losses before spending that moved elsewhere, and compensation overlaps with the losses of farmers. | Use its private loss of £5bn, which includes farms. | +$4.45B |
+| Lost income of tourism firms and farms | The £8bn of the National Audit Office is not used. | It adds public cost to private losses before spending that moved elsewhere, and compensation overlaps with the losses of farmers. | Use its private loss of £5bn, which includes farms. | +$4.44B |
 
 ## Lives and injuries
 

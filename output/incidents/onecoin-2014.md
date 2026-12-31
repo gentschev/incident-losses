@@ -51,7 +51,7 @@ The cost of courts, lawyers and liquidators was not looked up. The other large f
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Money taken less payouts | The central amount is the midpoint between counting all the money taken and taking off a third. | It is not known how many members ended ahead. | Take off the whole third. | −$895M |
+| Money taken less payouts | The central amount is the midpoint between counting all the money taken and taking off a third. | It is not known how many members ended ahead. | Take off the whole third. | −$897M |
 | Money taken less payouts | The third that went on costs is treated as commissions paid back to members. | The complaint says that the costs were mostly commissions to other members. The scheme's own books are the only source. |  |  |
 | Money taken less payouts | The more than $40 million available for victims in 2026 is not taken off. | No reason on record. |  |  |
 

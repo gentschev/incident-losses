@@ -123,9 +123,9 @@ To 2025 US dollars: divide by 4.513 FRF for a dollar, then multiply by 4.9353 (U
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Clean-up | The study of 1983 is used and not the higher $134M. | It lists the costs item by item. The higher figure includes what towns spent and is the high value. | Use the higher figure. | +$150M |
-| Tanker and cargo | The middle of two values for the ship is used. | The study says that the true cost was probably between them. | Use the insured value. | −$20.8M |
+| Tanker and cargo | The middle of two values for the ship is used. | The study says that the true cost was probably between them. | Use the insured value. | −$20.2M |
 | Lost income of tourist firms in Brittany | It is a loss to those harmed and not to society. | The study finds that visitors went elsewhere and that the net loss to the world was zero. | Count only what locally owned firms lost. | −$6.56M |
-| Spoiled beaches | Lost enjoyment without a market price is counted, at the geometric mean of two methods. | The study gives two methods that differ by six times and prefers neither. | Use the middle of the two. | +$68.3M |
+| Spoiled beaches | Lost enjoyment without a market price is counted, at the geometric mean of two methods. | The study gives two methods that differ by six times and prefers neither. | Use the middle of the two. | +$68.7M |
 | Oysters, fish and other sea products | All of it is a loss to society. | Beds and stocks were destroyed. |  |  |
 
 ## Lives and injuries

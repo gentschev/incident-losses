@@ -7,11 +7,11 @@ Writes output/incident_losses.csv (one row per incident, 2025 USD), output/recon
 """
 import sqlite3
 from common import *
+from workings import BESIDE
 
 M = load_model()
 P = Prices(M["price_year"])
 Q = ("low", "central", "high")
-BESIDE = ("induced_response", "death_injury_compensation", "time_loss")   # recorded with an incident but not part of its loss
 
 
 def losses(inc, comp):
@@ -22,7 +22,7 @@ def losses(inc, comp):
     for r in inc:
         eco, soc = dict.fromkeys(Q, 0.0), dict.fromkeys(Q, 0.0)          # loss to those harmed; the part that is a loss to society
         beside = {b: dict.fromkeys(Q) for b in BESIDE}
-        parts, missing, taken, measured = {}, [], 0.0, False
+        parts, missing, taken, measured, whole = {}, [], 0.0, False, True
         for c in by.get(r["id"], []):
             name = c["component"]
             v = {q: P.to_target(num(c[q]), c["currency"], c["price_year"]) for q in Q}
@@ -34,7 +34,7 @@ def losses(inc, comp):
                 continue
             measured = True
             share = num(c["society_share"])
-            if share is None: missing.append(f"society share of {name}")
+            if share is None: missing.append(f"society share of {name}"); whole = False   # the society figure is then a minimum
             for q in Q:
                 eco[q] += v[q]
                 soc[q] += v[q] * (share or 0.0)
@@ -56,6 +56,7 @@ def losses(inc, comp):
             "id": r["id"], "name": r["name"], "category": r["category"], "cause": r["cause"], "natural_trigger": r.get("natural_trigger", ""), "unit": r["unit"],
             "record_type": r["record_type"], "year": year, "confidence": r["confidence"],
             **{f"economic_{q}": eco[q] for q in Q}, **{f"society_{q}": soc[q] for q in Q}, "welfare_central": welfare,
+            "society_complete": "" if not measured else "true" if whole else "false",
             "deaths_central": d["central"], "serious_injuries_central": s["central"], "life_years_per_death": ly,
             "lives_complete": "true" if d["central"] is not None and s["central"] is not None else "false",
             "life_and_injury_central": lives("central", "central"),

@@ -67,8 +67,8 @@ Standard values from `data/cost_model.toml`: `range_allowance_high` = 2.5, `rang
 | Damage and lost trade paid for | Count the whole sum as a loss to society | It includes some lost trade of about 1,600 firms. The source does not separate it. | Give the lost trade its own row with a share below 1 | not worked out |
 | Payments for injuries | Assume 15,000 euros for each injury file | The split between property and injury payments was not published in what was read. | Use a court or insurance average for minor injuries | not worked out |
 | Damage and lost trade paid for | Use the owner's latest total of payments for the central value | They are payments made, counted in 2017. The insurers' figure is an early estimate and is used for the low value. | Use the count of January 2009 | −$586M |
-| Damage and lost trade paid for | Leave the owner's own plant out of the central value | The payments went to other people. The Marsh figure may hold part of the same damage, so adding it could count it twice. | Add the plant to the central value | +$813M |
-| Damage and lost trade paid for | Treat the payments as 2002 prices | 85 percent were made by January 2009, but the last ones ran for more than ten years. | Price them at 2005 | −$275M |
+| Damage and lost trade paid for | Leave the owner's own plant out of the central value | The payments went to other people. The Marsh figure may hold part of the same damage, so adding it could count it twice. | Add the plant to the central value | +$782M |
+| Damage and lost trade paid for | Treat the payments as 2002 prices | 85 percent were made by January 2009, but the last ones ran for more than ten years. | Price them at 2005 | +$739M |
 
 ## Lives and injuries
 

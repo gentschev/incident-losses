@@ -112,7 +112,7 @@ Standard values from `data/cost_model.toml`: `range_estimate_high` = 1.7, `range
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Buildings, contents and public works | Nothing is taken off for age. | The insured part was paid on the insured basis, and the age of the rest is not published. |  |  |
-| Buildings, contents and public works | Money paid is added up. The study total of $652 million is only used for the high case. | The study was made one month after the bomb to support a request for aid. By December insurers had paid much less than first expected. | Take the study's figures, as in the high case. *Disputed:* yes | +$481M |
+| Buildings, contents and public works | Money paid is added up. The study total of $652 million is only used for the high case. | The study was made one month after the bomb to support a request for aid. By December insurers had paid much less than first expected. | Take the study's figures, as in the high case. *Disputed:* yes | +$441M |
 | Private lost business | Half is a loss to society. | Other places took part of the trade. |  |  |
 | the whole record | The Insurance Commissioner's $1 billion is not used. | The newspaper itself called it nonscientific. |  |  |
 | Rescue, investigation and relocation | Trials and the lawyers of the accused are counted as response. | They are costs to the state that the bomb caused. There is no separate row for them. |  |  |

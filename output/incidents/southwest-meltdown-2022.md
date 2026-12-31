@@ -80,10 +80,10 @@ To 2025 US dollars: multiply by 1.2439 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lost revenue | Lost revenue is counted in full, without a margin. | Savings on fuel and other costs are already taken off in the expense line. | Apply the airline margin. | −$441M |
-| Lost revenue | Revenue lost on the three storm days is left out. | Southwest told the US Senate that a weather event turned into a crew scheduling event by 24 December. | Leave it in. *Disputed:* A reviewer would say that later cancellations also came partly from the storm. | +$72.6M |
+| Lost revenue | Lost revenue is counted in full, without a margin. | Savings on fuel and other costs are already taken off in the expense line. | Apply the airline margin. | −$442M |
+| Lost revenue | Revenue lost on the three storm days is left out. | Southwest told the US Senate that a weather event turned into a crew scheduling event by 24 December. | Leave it in. *Disputed:* A reviewer would say that later cancellations also came partly from the storm. | +$71.8M |
 | Lost revenue | Half of the lost revenue is a loss to society. | Other airlines could carry only part of the passengers in the holiday week. |  |  |
-| Time lost by passengers | Recorded beside the loss. | Lost time is not a loss of money. | Add it at half the hours. | −$859M |
+| Time lost by passengers | Recorded beside the loss. | Lost time is not a loss of money. | Add it at half the hours. | +$860M |
 | the whole record | What passengers paid and Southwest did not repay is left out. | No amount is known. |  |  |
 
 ## Lives and injuries

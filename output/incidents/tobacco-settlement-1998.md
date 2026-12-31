@@ -66,7 +66,7 @@ Standard values from `data/cost_model.toml`: `range_reported_low` = 0.8.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Fees awarded to lawyers in arbitration | Use the documented fees in place of the usual 3 percent of the settlement | A documented cost comes before the rule. 3 percent of the $206 billion settlement gives a similar sum. | Use the general rule | +$148M |
+| Fees awarded to lawyers in arbitration | Use the documented fees in place of the usual 3 percent of the settlement | A documented cost comes before the rule. 3 percent of the $206 billion settlement gives a similar sum. | Use the general rule | −$1.06B |
 | Fees awarded to lawyers in arbitration | Price the arbitration fees at 2010 | Payments are capped each year and spread over about 25 years, so a middle year stands in for them. | Price them at 1998, which gives a higher figure in 2025 dollars | not worked out |
 | the whole record | Count only the 46-state settlement | Four states settled earlier on separate terms. With them the fees came to $14.25 billion. | Count the fees of all states, $14.25 billion | not worked out |
 | the whole record | Leave out the $206 billion settlement | It moves money from the companies, and through higher prices from smokers, to the states. The harm from smoking is in another record. |  |  |

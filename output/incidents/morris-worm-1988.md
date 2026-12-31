@@ -49,7 +49,7 @@ Standard values from `data/cost_model.toml`: `machine_server_central` = 530, `ma
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
 | Cleaning infected computers | Machines are priced as servers. | They were shared computers run by administrators. |  |  |
-| Cleaning infected computers | 6,000 machines centrally, the upper count. | No reason on record. | Use 3,000. | −$1.61M |
+| Cleaning infected computers | 6,000 machines centrally, the upper count. | No reason on record. | Use 3,000. | −$1.59M |
 
 ## Lives and injuries
 

@@ -63,7 +63,7 @@ Standard values from `data/cost_model.toml`: `range_reported_high` = 1.25.
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Lower prices paid to pig farmers | The middle of the published range is used. | The review names no method for either end, and the union assumes that prices would have risen without the disease. | Use the figure of the farmers' union. | +$188M |
+| Lower prices paid to pig farmers | The middle of the published range is used. | The review names no method for either end, and the union assumes that prices would have risen without the disease. | Use the figure of the farmers' union. | +$174M |
 | Lower prices paid to pig farmers | It is a loss to farmers and not to society. | No farm was infected, and buyers in Spain and abroad paid less. | Count the part gained by foreign buyers as a loss to Spain. *Disputed:* A reviewer would fix one boundary for who is counted and keep the whole price effect for that group. | not worked out |
 
 ## Lives and injuries

@@ -92,14 +92,14 @@ Standard values from `data/cost_model.toml`: `legal_other_central` = 0.03, `lega
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Property | Reported insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Use the middle of the range for property lost. | −$3.5B |
-| Property | Lost trade of firms in the area, about $0.5B, is not added. | Insured loss already includes insured loss of business. | Add it. *Disputed:* A reviewer would see an overlap if it were added. It was taken out for that reason. | +$481M |
+| Property | Reported insured loss is raised by 1.32 to get the whole loss. | Munich Re reports about this ratio for three California fires. No better measure of uninsured loss was found. | Use the middle of the range for property lost. | −$3.48B |
+| Property | Lost trade of firms in the area, about $0.5B, is not added. | Insured loss already includes insured loss of business. | Add it. *Disputed:* A reviewer would see an overlap if it were added. It was taken out for that reason. | +$500M |
 | Property | Nothing is taken off for the age of the houses. | Insurance payments are capped by the policy, and no source gives the age of the houses. |  |  |
 | the whole record | Totals of $24B to $45B in the press are not used. | They include wider effects. |  |  |
 | Debris removal | The contract is divided by properties cleared. | No source gives the cost by fire. | Divide it equally. | −$160M |
 | the whole record | The cost of fighting the fire is left out. | No figure was found. | *Disputed:* A reviewer would add a blank row for it. | not worked out |
 | Property | Insured loss is what insurers reported on claims, not the estimate of Aon. | Claims reported by insurers exist for all six fires in this data set, so the fires are treated alike. The figures of Aon are early estimates and lie above the reports for each of the five fires in the United States. | Start from the figure of Aon. | +$10.2B |
-| Property | The part of the loss not yet paid is taken from the fire on Maui. | The regulator publishes only payments for this fire. Maui is the one fire with both figures at about the same age. | Use the middle of the range of Verisk, $8B to $10B. | −$1.02B |
+| Property | The part of the loss not yet paid is taken from the fire on Maui. | The regulator publishes only payments for this fire. Maui is the one fire with both figures at about the same age. | Use the middle of the range of Verisk, $8B to $10B. | −$1B |
 
 ## Lives and injuries
 

@@ -86,11 +86,11 @@ To 2025 US dollars: multiply by 1.3134 (US consumer prices).
 
 | About | What we decided | Why | What else would be reasonable | Effect on the central loss |
 |---|---|---|---|---|
-| Health care and treatment | The CDC study is used and not that of the actuaries. | No reason on record. The record for 1999 to 2023 takes the mean of the two. | Use the actuaries. | +$27.2B |
-| Lost work of living users and prisoners | The CDC study is used and not that of the actuaries. | No reason on record. | Use the actuaries. | −$8.29B |
+| Health care and treatment | The CDC study is used and not that of the actuaries. | No reason on record. The record for 1999 to 2023 takes the mean of the two. | Use the actuaries. | +$18.9B |
+| Lost work of living users and prisoners | The CDC study is used and not that of the actuaries. | No reason on record. | Use the actuaries. | +$18.9B |
 | Lost work of living users and prisoners | Lost earnings of the dead, $68.7B, are left out. | Deaths are counted separately. |  |  |
 | the whole record | The larger published totals of $504B to $2.7T are not used. | Most of them is priced lives and lost quality of life. They are listed as outside estimates. |  |  |
-| Police, courts, prisons and property crime | Property lost to crime counts as a loss to society. | No reason on record. | Leave it out as a transfer. *Disputed:* A reviewer would treat stolen property as a transfer. | −$457M |
+| Police, courts, prisons and property crime | Property lost to crime counts as a loss to society. | No reason on record. | Leave it out of both totals, as a transfer. *Disputed:* A reviewer would treat stolen property as a transfer. | −$456M |
 | the whole record | The record covers the one year 2017. | It is an annual figure and must not be compared with single events. |  |  |
 
 ## Lives and injuries
